@@ -130,8 +130,9 @@ export function ScholarshipDetail({
 
       <dl className="mt-8 overflow-hidden rounded-3xl border border-hair bg-sheet">
         {table.map((f) => (
-          <div key={f.label} className="flex gap-4 border-b border-hair px-5 py-3 last:border-b-0">
-            <dt className="w-36 shrink-0 font-mono text-xs uppercase tracking-wider text-soft sm:w-44">{f.label}</dt>
+          <div key={f.label} className="flex flex-col gap-0.5 border-b border-hair px-5 py-3 last:border-b-0 sm:flex-row sm:gap-4">
+            {/* On a phone the label sits above its value, so the value gets the full width. */}
+            <dt className="shrink-0 font-mono text-xs uppercase tracking-wider text-soft sm:w-44 sm:pt-1">{f.label}</dt>
             <dd className="min-w-0 font-medium">{f.value}</dd>
           </div>
         ))}
@@ -195,7 +196,7 @@ export function ScholarshipDetail({
         {row.url ? (
           <>
             Official page:{" "}
-            <a href={row.url} rel="noopener noreferrer nofollow" className="underline underline-offset-4">
+            <a href={row.url} target="_blank" rel="noopener noreferrer nofollow" className="underline underline-offset-4">
               {row.url}
             </a>
           </>

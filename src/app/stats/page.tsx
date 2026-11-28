@@ -25,16 +25,16 @@ async function Totals() {
       {items.map((it) => (
         <div key={it.label}>
           <dd className="nums font-display text-[clamp(1.6rem,5vw,3.5rem)] font-extrabold leading-none tracking-tight">
-            {it.n.toLocaleString()}
+            {it.n.toLocaleString("en-US")}
           </dd>
           <dt className="mt-2 font-mono text-xs uppercase tracking-wider text-soft">{it.label}</dt>
         </div>
       ))}
     </dl>
     <p className="mt-6 max-w-3xl text-soft">
-      {scholarships.toLocaleString()} are offered by {schools.toLocaleString()} colleges to their own students, and{" "}
-      {any.total.toLocaleString()} come from {any.providers.toLocaleString()} foundations and are open to students at any
-      school. Of those, {open.toLocaleString()} and {any.open.toLocaleString()} have a deadline that has not passed yet;
+      {scholarships.toLocaleString("en-US")} are offered by {schools.toLocaleString("en-US")} colleges to their own students, and{" "}
+      {any.total.toLocaleString("en-US")} come from {any.providers.toLocaleString("en-US")} foundations and are open to students at any
+      school. Of those, {open.toLocaleString("en-US")} and {any.open.toLocaleString("en-US")} have a deadline that has not passed yet;
       many of the rest list no date at all.
     </p>
     </>
@@ -44,7 +44,7 @@ async function Totals() {
 async function TopSchools() {
   const schools = await getTopSchools(12);
   return (
-    <ul className="grid gap-px border border-rule bg-rule sm:grid-cols-2 lg:grid-cols-3">
+    <ul className="grid grid-cols-1 gap-px border border-rule bg-rule sm:grid-cols-2 lg:grid-cols-3">
       {schools.map((s) => (
         <li key={s.unitid} className="bg-sheet">
           <SchoolLink
@@ -54,7 +54,7 @@ async function TopSchools() {
             className="row-hover flex items-baseline justify-between gap-3 px-4 py-3"
           >
             <span className="min-w-0 truncate font-medium">{s.name}</span>
-            <span className="nums shrink-0 font-mono text-xs text-soft">{s.open.toLocaleString()} open</span>
+            <span className="nums shrink-0 font-mono text-xs text-soft">{s.open.toLocaleString("en-US")} open</span>
           </SchoolLink>
         </li>
       ))}

@@ -16,10 +16,10 @@ async function List() {
   const [initial, totals] = await Promise.all([getInitialList("open"), getAnySchoolTotals()]);
   return (
     <>
-      <header className="py-8 lg:py-10">
+      <header className="pb-3 pt-2 sm:py-8 lg:py-10">
         <h1 className="font-display text-2xl font-bold tracking-tight sm:text-3xl">Open to any school</h1>
-        <p className="mt-1 max-w-2xl text-soft">
-          {totals.total.toLocaleString()} scholarships from {totals.providers.toLocaleString()} foundations and
+        <p className="mt-1 max-w-2xl text-soft max-sm:hidden">
+          {totals.total.toLocaleString("en-US")} scholarships from {totals.providers.toLocaleString("en-US")} foundations and
           organizations. Many are for one town, county or state, so search yours.
         </p>
       </header>

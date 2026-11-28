@@ -103,7 +103,7 @@ export function Finder() {
     router.prefetch(`/schools/${s.slug}`);
     act(
       "happy",
-      s.open > 0 ? `${s.open.toLocaleString()} open there right now!` : `${s.total.toLocaleString()} on file there.`,
+      s.open > 0 ? `${s.open.toLocaleString("en-US")} open there right now!` : `${s.total.toLocaleString("en-US")} on file there.`,
     );
     setTimeout(() => setStep(1), 650);
   }

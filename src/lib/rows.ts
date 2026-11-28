@@ -338,7 +338,9 @@ export function filterRows(
     for (const hint of row.hints ? row.hints.split("|") : []) {
       if (hint.startsWith("st:")) {
         const code = hint.slice(3);
-        if (filters.st !== code) needs.push(`~may be limited to ${STATE_NAME.get(code) ?? code}`);
+        // Only a guess, so it warns. For someone outside the US a state-bound award is out either way.
+        if (filters.st === "zz") out = true;
+        else if (filters.st !== code) needs.push(`~may be limited to ${STATE_NAME.get(code) ?? code}`);
       } else if (hint.startsWith("col:")) {
         const name = hint.slice(4);
         if (!schoolName || !sameCollege(name)) needs.push(`~may be limited to students at ${titleCase(name)}`);

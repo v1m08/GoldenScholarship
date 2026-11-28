@@ -21,21 +21,23 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${display.variable} ${body.variable} ${mono.variable} h-full antialiased`}>
-      <body className="flex min-h-full flex-col">
-        <header className="mx-auto flex w-full max-w-6xl items-baseline justify-between px-5 pb-3 pt-5">
+      <body className="flex min-h-full flex-col overflow-x-clip">
+        <header className="mx-auto flex w-full max-w-6xl items-center justify-between gap-3 px-5 pb-1 pt-3">
           {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
-          <a href="/" aria-label={site.name} className="font-display text-xl font-extrabold lowercase tracking-tight">
+          <a href="/" aria-label={site.name} className="whitespace-nowrap py-2 font-display text-xl font-extrabold lowercase tracking-tight">
             {/* The logo: "golden" under rough highlighter strokes. */}
             <span className="scratch">golden</span>scholarship
           </a>
-          <nav className="flex items-baseline gap-4 font-mono text-xs uppercase tracking-wider text-soft sm:gap-6">
-            <Link href="/stats" className="hover:text-ink">
+          {/* Each link is padded to a full-height tap target; the negative margin keeps the text on the page edge. */}
+          <nav className="-mr-1.5 flex flex-wrap items-center justify-end font-mono text-xs uppercase tracking-wide text-soft sm:-mr-2 sm:gap-2 sm:tracking-wider">
+            {/* The narrowest phones have room for two links beside the logo, not three. */}
+            <Link href="/stats" className="px-1.5 py-3.5 hover:text-ink max-[359px]:hidden sm:px-2">
               Stats
             </Link>
-            <Link href="/why" className="hover:text-ink">
+            <Link href="/why" className="px-1.5 py-3.5 hover:text-ink sm:px-2">
               Why
             </Link>
-            <Link href="/scholarships" className="hover:text-ink">
+            <Link href="/scholarships" className="px-1.5 py-3.5 hover:text-ink sm:px-2">
               Directory
             </Link>
           </nav>

@@ -19,11 +19,11 @@ export async function generateMetadata({ params }: PageProps<"/schools/[slug]">)
   return {
     title:
       school.total > 0
-        ? `${school.name} Scholarships: ${school.total.toLocaleString()} awards and deadlines`
+        ? `${school.name} Scholarships: ${school.total.toLocaleString("en-US")} awards and deadlines`
         : `${school.name} Scholarships`,
     description:
       school.total > 0
-        ? `${school.total.toLocaleString()} scholarships offered at ${school.name}, ${school.open.toLocaleString()} open now. Deadlines and direct links to each official page. No signup.`
+        ? `${school.total.toLocaleString("en-US")} scholarships offered at ${school.name}, ${school.open.toLocaleString("en-US")} open now. Deadlines and direct links to each official page. No signup.`
         : `We have not collected ${school.name}'s scholarships yet.`,
     alternates: { canonical: `/schools/${school.slug}`, types: { "text/markdown": `/schools/${school.slug}/llms.txt` } },
     // Thin pages stay out of search results.
@@ -69,7 +69,7 @@ async function School({ params }: { params: Promise<{ slug: string }> }) {
   if (!school) notFound();
 
   const header = (
-    <header className="py-8 lg:py-10">
+    <header className="pb-3 pt-2 sm:py-8 lg:py-10">
       <h1 className="font-display text-2xl font-bold tracking-tight sm:text-3xl">
         {school.name}
       </h1>
@@ -123,8 +123,8 @@ async function School({ params }: { params: Promise<{ slug: string }> }) {
       {viewed}
       {header}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
-      <p className="-mt-3 mb-8 max-w-3xl text-soft lg:-mt-5">
-        {school.name} has {school.total.toLocaleString()} scholarships listed here, {school.open.toLocaleString()} of them open
+      <p className="mb-4 max-w-3xl text-sm text-soft sm:-mt-3 sm:mb-8 sm:text-base lg:-mt-5">
+        {school.name} has {school.total.toLocaleString("en-US")} scholarships listed here, {school.open.toLocaleString("en-US")} of them open
         now.
         {next
           ? ` The next to close is ${next.name}${money(next) ? ` (${money(next)})` : ""}, due ${longDate(next.deadline)}.`
@@ -155,7 +155,7 @@ function PlainList({ data, base }: { data: Result; base: string }) {
   return (
     <section className="pb-16">
       <h2 className="font-display text-4xl font-extrabold tracking-tight">
-        <span className="nums text-blue">{data.total.toLocaleString()}</span> scholarships
+        <span className="nums text-blue">{data.total.toLocaleString("en-US")}</span> scholarships
       </h2>
       <ul className="mt-6 overflow-hidden rounded-3xl border border-hair bg-sheet">
         {data.rows.map((s) => (

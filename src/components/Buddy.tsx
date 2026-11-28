@@ -84,10 +84,13 @@ export function BuddyStage({
   cue,
   size = 150,
   className = "",
+  quiet = false,
 }: {
   cue: Cue;
   size?: number;
   className?: string;
+  // On a phone, leave out the speech bubble and the room kept for it.
+  quiet?: boolean;
 }) {
   const root = useRef<HTMLDivElement>(null);
   const [poke, setPoke] = useState<{ cue: number; n: number }>({ cue: -1, n: 0 });
@@ -138,7 +141,7 @@ export function BuddyStage({
   return (
     <div className={`flex flex-col items-center ${className}`} aria-hidden="true">
       {/* A minimum height so short lines do not shift the page; long ones grow it. */}
-      <div className="flex min-h-16 items-end">
+      <div className={`min-h-16 items-end ${quiet ? "hidden sm:flex" : "flex"}`}>
         {cue.say && (
           <p
             key={cue.say}
@@ -148,7 +151,7 @@ export function BuddyStage({
           </p>
         )}
       </div>
-      <div ref={root} className="mt-2">
+      <div ref={root} className={quiet ? "sm:mt-2" : "mt-2"}>
         <button
           type="button"
           tabIndex={-1}

@@ -15,9 +15,9 @@ async function Facts() {
     { big: "$100M", small: "in scholarships goes unclaimed every year, by one estimate." },
     totals
       ? {
-          big: (totals.scholarships + (open?.total ?? 0)).toLocaleString(),
-          small: `scholarships from ${totals.schools.toLocaleString()} schools${
-            open ? ` and ${open.providers.toLocaleString()} foundations` : ""
+          big: (totals.scholarships + (open?.total ?? 0)).toLocaleString("en-US"),
+          small: `scholarships from ${totals.schools.toLocaleString("en-US")} schools${
+            open ? ` and ${open.providers.toLocaleString("en-US")} foundations` : ""
           }, in one place.`,
         }
       : { big: "Your school", small: "Its own scholarships, pulled from pages nobody links to." },
@@ -56,12 +56,12 @@ async function About() {
         </p>
         <p>
           {totals
-            ? `We hold ${totals.scholarships.toLocaleString()} scholarships from ${totals.schools.toLocaleString()} US colleges, and `
+            ? `We hold ${totals.scholarships.toLocaleString("en-US")} scholarships from ${totals.schools.toLocaleString("en-US")} US colleges, and `
             : "We also hold "}
           <Link href="/scholarships" className={link}>
-            {any.total.toLocaleString()} scholarships open to students at any school
+            {any.total.toLocaleString("en-US")} scholarships open to students at any school
           </Link>
-          , offered by {any.providers.toLocaleString()} community foundations and other organizations. Many of those
+          , offered by {any.providers.toLocaleString("en-US")} community foundations and other organizations. Many of those
           are for students from one town, county or state, so they draw few applicants.
         </p>
         <p>
@@ -78,13 +78,14 @@ async function About() {
       {top.length > 0 && (
         <>
           <h3 className="mt-10 font-display text-xl font-bold tracking-tight">Schools with the most open right now</h3>
-          <ul className="mt-4 grid gap-x-8 gap-y-2 sm:grid-cols-2">
+          {/* One fixed column on a phone: an unsized column grows to fit the longest name and widens the page. */}
+          <ul className="mt-4 grid grid-cols-1 gap-x-8 gap-y-1 sm:grid-cols-2">
             {top.map((s) => (
               <li key={s.unitid} className="flex items-baseline justify-between gap-3">
-                <SchoolLink slug={s.slug} unitid={s.unitid} source="top_schools" className={`min-w-0 truncate ${link}`}>
+                <SchoolLink slug={s.slug} unitid={s.unitid} source="top_schools" className={`min-w-0 truncate py-1.5 ${link}`}>
                   {s.name} scholarships
                 </SchoolLink>
-                <span className="nums shrink-0 font-mono text-xs text-soft">{s.open.toLocaleString()} open</span>
+                <span className="nums shrink-0 font-mono text-xs text-soft">{s.open.toLocaleString("en-US")} open</span>
               </li>
             ))}
           </ul>

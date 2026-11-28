@@ -317,3 +317,16 @@ body {
   margin: 0 0.02em 0 -0.12em;
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23ffc93c' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 29Q8 18 14 7Q17 20 21 33Q28 19 35 5Q38 20 43 35Q50 21 57 8Q60 20 64 32Q71 18 79 5Q82 19 86 34Q91 22 97 10' stroke-width='9' opacity='.9'/%3E%3Cpath d='M8 34Q14 22 20 9Q24 21 29 31Q36 20 44 8Q47 19 52 33Q59 21 66 10Q69 20 74 31Q81 21 89 9' stroke-width='4.5' opacity='.6'/%3E%3C/g%3E%3C/svg%3E") center 58% / 108% 72% no-repeat;
 }
+
+/* The bar across the top of the screen while a scholarship's page is on its way. */
+.nav-bar {
+  animation: nav-bar 4s cubic-bezier(0.1, 0.7, 0.2, 1) both;
+}
+@keyframes nav-bar {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(0.9);
+  }
+}

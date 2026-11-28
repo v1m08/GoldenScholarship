@@ -103,12 +103,18 @@ const SECOND_HAND = /external|outside|lookup|databank|resource-(guide|center)|se
 const NOT_A_NAME =
   /^(this (scholarship|award|fund|is|\$)|these awards?|to (be eligible|retain|provide|maintain|formally|request)|applicants? (must|for the|to the)|we (offer|award|also offer)|criteria for|please note|if awarded|visit (our|the)|prior to|offers scholarships|students must)\b|\b(must|includes?|granted to|the following|awards are)\s*:?$/i;
 
-const tidy = { renamed: 0, notNames: 0, noLink: 0, secondHand: 0, duplicates: 0 };
+// A news headline about a scholarship in place of the scholarship: "Law Firm
+// Announces Newest $1,500 Winner of ...", "... Scholarship Press Release".
+const NEWS = /\bannounces?\b.*\b(winners?|recipients?|finalists?)\b|\b(winners?|recipients?) of\b|\bpress release\b/i;
+
+const tidy = { renamed: 0, notNames: 0, news: 0, noLink: 0, secondHand: 0, duplicates: 0 };
 {
   const key = (v) => String(v ?? "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
   const shared = new Map(); // provider + page -> how many listings point at it
   for (const r of rows) {
     r.notName = NOT_A_NAME.test(String(r.name ?? "").trim());
+    // Names typed in capitals come out as "Women'S Club": the letter after an apostrophe stays small.
+    if (r.provider_name) r.provider_name = r.provider_name.replace(/([a-z])'S\b/g, "$1's");
     const name = tidyName(r.name);
     if (name !== r.name) {
       tidy.renamed += 1;
@@ -126,6 +132,10 @@ const tidy = { renamed: 0, notNames: 0, noLink: 0, secondHand: 0, duplicates: 0 
     const anySchool = r.school_unitid === null;
     if (r.notName) {
       tidy.notNames += 1;
+      continue;
+    }
+    if (NEWS.test(String(r.name ?? ""))) {
+      tidy.news += 1;
       continue;
     }
     // Open to any school but with nowhere to apply: a foundation's tax filing and nothing found on the web.
@@ -607,7 +617,7 @@ await writeFile(
 await writeFile("src/generated/school-ids.json", JSON.stringify(schools.map((s) => s.unitid)));
 
 console.log(
-  `build-data: tidied: ${tidy.renamed} names cleaned; left out ${tidy.notNames} that are not names, ${tidy.noLink.toLocaleString()} with no link, ` +
+  `build-data: tidied: ${tidy.renamed} names cleaned; left out ${tidy.notNames} that are not names, ${tidy.news} news headlines, ${tidy.noLink.toLocaleString()} with no link, ` +
     `${tidy.secondHand.toLocaleString()} from other organizations' lists, ${tidy.duplicates.toLocaleString()} duplicates`,
 );
 console.log(

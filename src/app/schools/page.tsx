@@ -36,16 +36,16 @@ export default async function Schools() {
       {states.map((st) => (
         <section key={st} id={st} className="mt-10 scroll-mt-6 border-t border-hair pt-6">
           <h2 className="font-display text-2xl font-bold tracking-tight">{st}</h2>
-          <ul className="mt-3 grid gap-x-8 gap-y-1.5 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-3 grid grid-cols-1 gap-x-8 gap-y-1.5 sm:grid-cols-2 lg:grid-cols-3">
             {byState
               .get(st)!
               .sort((a, b) => a.name.localeCompare(b.name))
               .map((s) => (
                 <li key={s.unitid} className="flex items-baseline justify-between gap-3">
-                  <Link href={`/schools/${s.slug}`} prefetch={false} className="hover:text-blue hover:underline">
+                  <Link href={`/schools/${s.slug}`} prefetch={false} className="min-w-0 hover:text-blue hover:underline">
                     {s.name}
                   </Link>
-                  <span className="nums font-mono text-xs text-soft">{s.total.toLocaleString("en-US")}</span>
+                  <span className="nums shrink-0 font-mono text-xs text-soft">{s.total.toLocaleString("en-US")}</span>
                 </li>
               ))}
           </ul>

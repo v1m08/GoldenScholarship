@@ -122,7 +122,7 @@ export function SchoolJump({ label, query }: { label: string; query: string }) {
                 </span>
               </span>
               <span className={`nums shrink-0 font-mono text-xs ${i === active ? "text-white/85" : "text-soft"}`}>
-                {s.total > 0 ? s.total.toLocaleString() : "not yet"}
+                {s.total > 0 ? s.total.toLocaleString("en-US") : "not yet"}
               </span>
             </li>
           ))}
