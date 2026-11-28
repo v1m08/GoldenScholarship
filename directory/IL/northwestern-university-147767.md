@@ -1,12 +1,11 @@
 # Northwestern University scholarships
 
-Evanston, IL · 10 open · 9 with no date listed · 2 closed (not shown)
+Evanston, IL · 9 open · 9 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/northwestern-university-147767)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Student Enrichment Services (SES) Winter Gear Program](https://northwestern.academicworks.com/opportunities/2773) | $300 | Nov 27, 2026 |
 | [Northwestern Career Advancement - Career Development Fund (CDF): Graduate/Professional School Test Prep and Application Fee Support](https://northwestern.academicworks.com/opportunities/2797) | $550 | Nov 29, 2026 |
 | [Northwestern Career Advancement - Career Development Fund (CDF): Interview Suit Application for internship or full-time job opportunities and career-related events](https://northwestern.academicworks.com/opportunities/2801) | $300 | Nov 29, 2026 |
 | [Medill Local Travel Reimbursement](https://northwestern.academicworks.com/opportunities/2785) | $150 | Dec 13, 2026 |

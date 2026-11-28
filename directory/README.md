@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 48,994 scholarships open now · updated Nov 27, 2026
+2,258 schools · 48,991 scholarships open now · updated Nov 28, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
@@ -631,7 +631,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | School | Open | No date |
 | --- | ---: | ---: |
 | [Southern Illinois University-Carbondale](IL/southern-illinois-university-carbondale-149222.md) | 997 | 2 |
-| [Eastern Illinois University](IL/eastern-illinois-university-144892.md) | 593 | 4 |
+| [Eastern Illinois University](IL/eastern-illinois-university-144892.md) | 592 | 4 |
 | [Northern Illinois University](IL/northern-illinois-university-147703.md) | 310 | 7 |
 | [Waubonsee Community College](IL/waubonsee-community-college-149727.md) | 179 | 8 |
 | [Southern Illinois University Edwardsville](IL/southern-illinois-university-edwardsville-149231.md) | 114 | 41 |
@@ -644,8 +644,8 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Northeastern Illinois University](IL/northeastern-illinois-university-147776.md) | 12 | 57 |
 | [Western Illinois University](IL/western-illinois-university-149772.md) | 12 | 3 |
 | [Loyola University Chicago](IL/loyola-university-chicago-146719.md) | 10 | 40 |
-| [Northwestern University](IL/northwestern-university-147767.md) | 10 | 9 |
 | [Lake Forest College](IL/lake-forest-college-146481.md) | 9 | 17 |
+| [Northwestern University](IL/northwestern-university-147767.md) | 9 | 9 |
 | [University of Illinois Urbana-Champaign](IL/university-of-illinois-urbana-champaign-145637.md) | 8 | 79 |
 | [Dominican University](IL/dominican-university-148496.md) | 7 | 10 |
 | [Illinois State University](IL/illinois-state-university-145813.md) | 7 | 85 |
@@ -1201,7 +1201,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Missouri Southern State University](MO/missouri-southern-state-university-178341.md) | 353 | 21 |
 | [Saint Louis Community College](MO/saint-louis-community-college-179308.md) | 126 | 2 |
 | [State Fair Community College](MO/state-fair-community-college-179539.md) | 97 | 0 |
-| [Saint Louis University](MO/saint-louis-university-179159.md) | 25 | 29 |
+| [Saint Louis University](MO/saint-louis-university-179159.md) | 24 | 29 |
 | [Concordia Seminary](MO/concordia-seminary-177092.md) | 14 | 8 |
 | [Bolivar Technical College](MO/bolivar-technical-college-490203.md) | 12 | 12 |
 | [Midwestern Baptist Theological Seminary](MO/midwestern-baptist-theological-seminary-178208.md) | 11 | 17 |

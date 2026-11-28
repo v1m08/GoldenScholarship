@@ -1,6 +1,6 @@
 # Open to students at any school
 
-32,984 scholarships from 11,964 foundations and organizations · 6,801 open with a date · 24,211 with no date listed
+32,984 scholarships from 11,964 foundations and organizations · 6,794 open with a date · 24,211 with no date listed
 
 Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F) to search for yours.
 
@@ -10,13 +10,6 @@ Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [SEMCA Scholarship](https://www.semcaschool.org/scholarships) | Construction Education Trust |  | Nov 27, 2026 |
-| [Future of Connectivity Essay Scholarship](https://www.zipitwireless.com/scholarship) | Zipit Wireless | $2,500 | Nov 27, 2026 |
-| [Compeer Financial High School Senior Scholarship](https://www.compeer.com/investing-in-rural-communities/giving-back/scholarships/high-school-senior-scholarships) | Compeer Financial | $2,000 | Nov 27, 2026 |
-| [NEWH Cincinnati Region Scholarship](https://newh.org/scholarships/available/page/2/) | NEWH, Inc. - The Hospitality Industry Network | $10,000 | Nov 27, 2026 |
-| [NEWH \| Cincinnati Chapter Scholarship](https://newh.org/directory/newh-cincinnati-region-scholarship/) | NEWH: The Hospitality Industry Network - Cincinnati Chapter | $7,500 | Nov 27, 2026 |
-| [Future of Connectivity Scholarship](https://www.accesslex.org/databank) | Accesslex Institute | $2,500 | Nov 27, 2026 |
-| [Farm House Excellence in Horsemanship Scholarship](https://www.farmhousetack.com/pages/equestrian-scholarship?srsltid=AfmBOooUCc-vpI9NEq1i6aucTNK6r6OiWCit_4OR8lW081dqCf588tKM) | Farm House Tack | $2,000 | Nov 27, 2026 |
 | [Allen Tittle's Medical Malpractice Scholarship](https://www.accesslex.org/databank) | Tittle & Perlmuter |  | Nov 28, 2026 |
 | [Winter Program Fee Scholarship](https://www.sswsc.org/parent-athlete-resources/program-fee-scholarships/) | Steamboat Springs Winter Sports Club Inc |  | Nov 28, 2026 |
 | [MASOT Conney W. Berger Jr., PhD, DABT, Memorial Graduate Student Award](https://www.sallie.com/scholarships/scholly/masot-conney-w-berger-jr-phd-dabt-memorial-graduate-student-award) | Nitro | $2,000 | Nov 29, 2026 |

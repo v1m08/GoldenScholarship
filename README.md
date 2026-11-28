@@ -28,11 +28,11 @@
       <td align="center"><b>151,331</b><br /><sub>scholarships</sub></td>
       <td align="center"><b>2,258</b><br /><sub>schools</sub></td>
       <td align="center"><b>11,964</b><br /><sub>foundations</sub></td>
-      <td align="center"><b>55,795</b><br /><sub>open right now</sub></td>
+      <td align="center"><b>55,785</b><br /><sub>open right now</sub></td>
     </tr>
   </table>
 
-  <sub>Listings updated Nov 27, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
+  <sub>Listings updated Nov 28, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
 </div>
 
 ## Contents
@@ -69,8 +69,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | School | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Connie Grossman - Dental Hygiene Scholarship](https://cscc.academicworks.com/opportunities/8386) | [Columbus State Community College](directory/OH/columbus-state-community-college-202222.md) | $500 | Nov 28, 2026 |
-| [The Jerry and Mary Keating Endowed Scholarship in Statistics](https://utsa.academicworks.com/opportunities/13656) | [The University of Texas at San Antonio](directory/TX/university-of-texas-at-san-antonio-229027.md) |  | Nov 28, 2026 |
 | [Master of Science in International Real Estate Scholarships](https://business.fiu.edu/academics/graduate/international-real-estate/scholarships/index.html) | [Florida International University](directory/FL/florida-international-university-133951.md) | $7,500 | Nov 29, 2026 |
 | [Michael E. Hurst Scholarship](https://fiu.academicworks.com/opportunities/22976) | [Florida International University](directory/FL/florida-international-university-133951.md) |  | Nov 29, 2026 |
 | [William Dienstein Library Work Scholarship](https://fresnostate.academicworks.com/opportunities/32565) | [California State University-Fresno](directory/CA/california-state-university-fresno-110556.md) |  | Nov 29, 2026 |
@@ -169,6 +167,8 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Sociology Department Scholarship Awards](https://csun.academicworks.com/opportunities/7596) | [California State University-Northridge](directory/CA/california-state-university-northridge-110608.md) | $250–$500 | Nov 30, 2026 |
 | [Fall and Spring awards](https://www.cmich.edu/offices-departments/office-scholarships-financial-aid/scholarships/scholarship-universe/scholarship-universe-assistance) | [Central Michigan University](directory/MI/central-michigan-university-169248.md) |  | Nov 30, 2026 |
 | [Lafayette Fellowship](https://urds.uoregon.edu/Lafayette) | [University of Oregon](directory/OR/university-of-oregon-209551.md) |  | Nov 30, 2026 |
+| [Justice in Family Law Scholarship](https://law.mc.edu/admissions/tuition-financial-aid/scholarships) | [Mississippi College](directory/MS/mississippi-college-176053.md) |  | Nov 30, 2026 |
+| [Robert Adam Erk Memorial Endowed Scholarship](https://msstate.academicworks.com/opportunities/86583) | [Mississippi State University](directory/MS/mississippi-state-university-176080.md) |  | Nov 30, 2026 |
 
 </details>
 
@@ -177,8 +177,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Allen Tittle's Medical Malpractice Scholarship](https://www.accesslex.org/databank) | Tittle & Perlmuter |  | Nov 28, 2026 |
-| [Winter Program Fee Scholarship](https://www.sswsc.org/parent-athlete-resources/program-fee-scholarships/) | Steamboat Springs Winter Sports Club Inc |  | Nov 28, 2026 |
 | [MASOT Conney W. Berger Jr., PhD, DABT, Memorial Graduate Student Award](https://www.sallie.com/scholarships/scholly/masot-conney-w-berger-jr-phd-dabt-memorial-graduate-student-award) | Nitro | $2,000 | Nov 29, 2026 |
 | [GS(cor)P Scholarship](https://www.thecorp.org/scholarships) | Students of Georgetown Inc |  | Nov 29, 2026 |
 | [Deb & John Quirk Memorial Scholarship](https://www.hastingscommunityfoundation.org/scholarships) | Hastings Community Foundation | $40,000 | Nov 29, 2026 |
@@ -217,6 +215,8 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | Miriam E Alsobrooks Educational Scholarship | Miriam E Alsobrooks Educational |  | Nov 30, 2026 |
 | [Shelly Leeke Law Firm Scholarship](https://www.accesslex.org/databank) | Shelly Leeke Law Firm, LLC |  | Nov 30, 2026 |
 | [American Welding Society Scholarship](https://www.kish.edu/admission-aid/paying/financial-aid/scholarships/) | Kishwaukee College Foundation |  | Nov 30, 2026 |
+| [Larry Wagenknecht Leadership Scholarship](https://michiganpharmacyfoundation.org/mpf-initiatives/scholarships/) | Michigan Pharmacy Foundation | $3,500 | Nov 30, 2026 |
+| [Safe Cycling Scholarship](https://felixgonzalezlaw.com/2026-safe-cycling-scholarship/) | Felix Gonzalez Law Firm | $1,000 | Nov 30, 2026 |
 
 [All 32,984 open to any school →](directory/any-school.md)
 
@@ -248,7 +248,7 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Florida State University](directory/FL/florida-state-university-134097.md) | FL | 666 |
 | [University of Central Missouri](directory/MO/university-of-central-missouri-176965.md) | MO | 661 |
 | [Texas Woman's University](directory/TX/texas-woman-s-university-229179.md) | TX | 615 |
-| [Eastern Illinois University](directory/IL/eastern-illinois-university-144892.md) | IL | 593 |
+| [Eastern Illinois University](directory/IL/eastern-illinois-university-144892.md) | IL | 592 |
 | [University of Colorado Boulder](directory/CO/university-of-colorado-boulder-126614.md) | CO | 572 |
 | [University of Wisconsin-Platteville](directory/WI/university-of-wisconsin-platteville-240462.md) | WI | 562 |
 | [University of Memphis](directory/TN/university-of-memphis-220862.md) | TN | 529 |

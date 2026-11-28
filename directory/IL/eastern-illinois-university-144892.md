@@ -1,12 +1,11 @@
 # Eastern Illinois University scholarships
 
-Charleston, IL · 593 open · 4 with no date listed · 3 closed (not shown)
+Charleston, IL · 592 open · 4 with no date listed · 4 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/eastern-illinois-university-144892)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Ellucian PATH Scholarship](https://eiu.academicworks.com/opportunities/22819) |  | Nov 27, 2026 |
 | [David Coon Memorial Scholarship](https://eiu.academicworks.com/opportunities/20870) |  | Dec 1, 2026 |
 | [Rural King Full-Ride Scholarship](https://eiu.academicworks.com/opportunities/21475) | $2,000 | Dec 1, 2026 |
 | [Rural King Local Scholarship](https://eiu.academicworks.com/opportunities/21473) | $2,000 | Dec 1, 2026 |
