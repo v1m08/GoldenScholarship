@@ -219,9 +219,10 @@ export function ScholarshipDetail({
           <ul className="mt-4 overflow-hidden rounded-3xl border border-hair bg-sheet">
             {related.map((r) => (
               <li key={r.id} className="border-b border-hair last:border-b-0">
-                <Link href={scholarshipPath(base, r)} className="row-hover flex items-baseline justify-between gap-4 px-5 py-3">
-                  <span className="min-w-0 font-medium">{r.name}</span>
-                  <span className="nums shrink-0 font-mono text-xs text-soft">
+                <Link href={scholarshipPath(base, r)} className="row-hover flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4 sm:py-3">
+                  <span className="min-w-0 font-medium leading-snug">{r.name}</span>
+                  {/* Under the name on a phone, where the two cannot share a line. */}
+                  <span className="nums font-mono text-xs text-soft sm:shrink-0">
                     {[money(r), r.deadline ? `due ${longDate(r.deadline)}` : null].filter(Boolean).join(" · ")}
                   </span>
                 </Link>
