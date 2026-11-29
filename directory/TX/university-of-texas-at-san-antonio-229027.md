@@ -1,12 +1,11 @@
 # The University of Texas at San Antonio scholarships
 
-San Antonio, TX · 220 open · 3 with no date listed · 241 closed (not shown)
+San Antonio, TX · 219 open · 3 with no date listed · 242 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-texas-at-san-antonio-229027)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [The Jerry and Mary Keating Endowed Scholarship in Statistics](https://utsa.academicworks.com/opportunities/13656) |  | Nov 28, 2026 |
 | [Honors Experiential Learning Award](https://utsa.academicworks.com/opportunities/12962) | $500 | Dec 1, 2026 |
 | [Terry Scholars Program Scholarship - UTSA](https://honors.utsa.edu/terryscholars/) | $2,000 | Dec 1, 2026 |
 | [Terry Scholars® at The University of Texas at San Antonio](https://utsa.academicworks.com/opportunities/13044) |  | Dec 1, 2026 |

@@ -1,6 +1,6 @@
 # Open to students at any school
 
-32,984 scholarships from 11,964 foundations and organizations · 6,794 open with a date · 24,211 with no date listed
+32,984 scholarships from 11,964 foundations and organizations · 6,792 open with a date · 24,211 with no date listed
 
 Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F) to search for yours.
 
@@ -10,8 +10,6 @@ Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Allen Tittle's Medical Malpractice Scholarship](https://www.accesslex.org/databank) | Tittle & Perlmuter |  | Nov 28, 2026 |
-| [Winter Program Fee Scholarship](https://www.sswsc.org/parent-athlete-resources/program-fee-scholarships/) | Steamboat Springs Winter Sports Club Inc |  | Nov 28, 2026 |
 | [MASOT Conney W. Berger Jr., PhD, DABT, Memorial Graduate Student Award](https://www.sallie.com/scholarships/scholly/masot-conney-w-berger-jr-phd-dabt-memorial-graduate-student-award) | Nitro | $2,000 | Nov 29, 2026 |
 | [GS(cor)P Scholarship](https://www.thecorp.org/scholarships) | Students of Georgetown Inc |  | Nov 29, 2026 |
 | [Deb & John Quirk Memorial Scholarship](https://www.hastingscommunityfoundation.org/scholarships) | Hastings Community Foundation | $40,000 | Nov 29, 2026 |

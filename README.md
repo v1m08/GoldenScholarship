@@ -28,11 +28,11 @@
       <td align="center"><b>151,331</b><br /><sub>scholarships</sub></td>
       <td align="center"><b>2,258</b><br /><sub>schools</sub></td>
       <td align="center"><b>11,964</b><br /><sub>foundations</sub></td>
-      <td align="center"><b>55,785</b><br /><sub>open right now</sub></td>
+      <td align="center"><b>55,781</b><br /><sub>open right now</sub></td>
     </tr>
   </table>
 
-  <sub>Listings updated Nov 28, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
+  <sub>Listings updated Nov 29, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
 </div>
 
 ## Contents
@@ -69,23 +69,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | School | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Master of Science in International Real Estate Scholarships](https://business.fiu.edu/academics/graduate/international-real-estate/scholarships/index.html) | [Florida International University](directory/FL/florida-international-university-133951.md) | $7,500 | Nov 29, 2026 |
-| [Michael E. Hurst Scholarship](https://fiu.academicworks.com/opportunities/22976) | [Florida International University](directory/FL/florida-international-university-133951.md) |  | Nov 29, 2026 |
-| [William Dienstein Library Work Scholarship](https://fresnostate.academicworks.com/opportunities/32565) | [California State University-Fresno](directory/CA/california-state-university-fresno-110556.md) |  | Nov 29, 2026 |
-| [CSCMP & Master in Logistics & Supply Chain Management Program Scholarship](https://fiu.academicworks.com/opportunities/22824) | [Florida International University](directory/FL/florida-international-university-133951.md) | $5,000 | Nov 29, 2026 |
-| [Student Research Grants Competition - Conference Presentation Funds](https://wisc.academicworks.com/opportunities/114641) | [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | $600–$1,500 | Nov 29, 2026 |
-| [Dan Kelly Memorial Scholarship](https://slu.academicworks.com/opportunities/23297) | [Saint Louis University](directory/MO/saint-louis-university-179159.md) | $1,500 | Nov 29, 2026 |
-| [Astronaut Scholarship](https://students.tufts.edu/academic-advising-and-undergraduate-studies/scholarship-and-research/prestigious-nationally-competitive-awards) | [Tufts University](directory/MA/tufts-university-168148.md) |  | Nov 29, 2026 |
-| [Juris Master General Scholarships](https://fsu.academicworks.com/opportunities/43073) | [Florida State University](directory/FL/florida-state-university-134097.md) |  | Nov 29, 2026 |
-| [Schaberg Entrepreneurship Scholar Program FY27 A21610](https://msu.academicworks.com/opportunities/59443) | [Michigan State University](directory/MI/michigan-state-university-171100.md) | $2,500 | Nov 29, 2026 |
-| [Student Research Grants Competition - Research Travel Funds](https://wisc.academicworks.com/opportunities/114643) | [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | $600–$1,500 | Nov 29, 2026 |
-| [Dr. No-Hee Park Award for Excellence](https://ucla.academicworks.com/opportunities/129202) | [University of California-Los Angeles](directory/CA/university-of-california-los-angeles-110662.md) |  | Nov 29, 2026 |
-| [Leadership Scholarship](https://www.olivet.edu/leadership-scholarship/) | [Olivet Nazarene University](directory/IL/olivet-nazarene-university-147828.md) |  | Nov 29, 2026 |
-| [Key Lime Festival Scholarship](https://cfk.academicworks.com/opportunities/3680) | [The College of the Florida Keys](directory/FL/college-of-the-florida-keys-133960.md) | $1,550 | Nov 29, 2026 |
-| [Northwestern Career Advancement - Career Development Fund (CDF): Graduate/Professional School Test Prep and Application Fee Support](https://northwestern.academicworks.com/opportunities/2797) | [Northwestern University](directory/IL/northwestern-university-147767.md) | $550 | Nov 29, 2026 |
-| [Phi Eta Sigma Scholarship](https://salisbury.academicworks.com/opportunities/5824) | [Salisbury University](directory/MD/salisbury-university-163851.md) | $250–$400 | Nov 29, 2026 |
-| [L&S Honors Conference Travel Grant](https://wisc.academicworks.com/opportunities/106390) | [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | $500 | Nov 29, 2026 |
-| [Northwestern Career Advancement - Career Development Fund (CDF): Interview Suit Application for internship or full-time job opportunities and career-related events](https://northwestern.academicworks.com/opportunities/2801) | [Northwestern University](directory/IL/northwestern-university-147767.md) | $300 | Nov 29, 2026 |
 | [UAW Terry Lint Memorial Scholarship](https://grcc.academicworks.com/opportunities/9794) | [Grand Rapids Community College](directory/MI/grand-rapids-community-college-170055.md) |  | Nov 30, 2026 |
 | [Gallatin College MSU Scholarship (Spring)](https://montana.academicworks.com/opportunities/26303) | [Montana State University](directory/MT/montana-state-university-180461.md) |  | Nov 30, 2026 |
 | [Kugelman Honors Program Scholarship](https://uwf.academicworks.com/opportunities/9120) | [University of West Florida](directory/FL/university-of-west-florida-138354.md) | $1,000 | Nov 30, 2026 |
@@ -101,16 +84,20 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [LARK Culinary Arts Scholarship](https://montana.academicworks.com/opportunities/27932) | [Montana State University](directory/MT/montana-state-university-180461.md) |  | Nov 30, 2026 |
 | Robert R Meyer Jr Memorial Scholarship Fund | [Princeton University](directory/NJ/princeton-university-186131.md) |  | Nov 30, 2026 |
 | [Chris and Debbie Smith Pharmacy Scholarship Endowment](https://siue.academicworks.com/opportunities/19457) | [Southern Illinois University Edwardsville](directory/IL/southern-illinois-university-edwardsville-149231.md) | $6,000 | Nov 30, 2026 |
+| [Wisconsin 4-H Horse Association Scholarship](https://4h.extension.wisc.edu/opportunities/wisconsin-4-h-scholarships/) | [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) |  | Nov 30, 2026 |
 | [CFA Student Scholarships](https://www.elon.edu/u/academics/business/finance/cfa-student-scholarships/) | [Elon University](directory/NC/elon-university-198516.md) | $1,000 | Nov 30, 2026 |
 | [Rick Dudley Scholarship Fund for Graduate Students with Disabilities](https://salisbury.academicworks.com/opportunities/5317) | [Salisbury University](directory/MD/salisbury-university-163851.md) | $750 | Nov 30, 2026 |
+| [UWS Sedano's Family 1st Generation Scholarship](https://fiu.academicworks.com/opportunities/22984) | [Florida International University](directory/FL/florida-international-university-133951.md) |  | Nov 30, 2026 |
 | [AARP - Erickson School Scholarship](https://umbc.academicworks.com/opportunities/9197) | [University of Maryland-Baltimore County](directory/MD/university-of-maryland-baltimore-county-163268.md) |  | Nov 30, 2026 |
 | [Chester and Helen Carkoski Scholarship](https://mnsu.academicworks.com/opportunities/23272) | [Minnesota State University-Mankato](directory/MN/minnesota-state-university-mankato-173920.md) | $1,000 | Nov 30, 2026 |
 | [Presidential Scholarship](https://financialaid.buffalostate.edu/scholarships-fall-2024-and-prior) | [SUNY Buffalo State University](directory/NY/suny-buffalo-state-university-196130.md) |  | Nov 30, 2026 |
+| [BMI Eminent Scholars Program Scholarship](https://fiu.academicworks.com/opportunities/22957) | [Florida International University](directory/FL/florida-international-university-133951.md) | $6,000 | Nov 30, 2026 |
 | [Erickson School Graduate Fellowship Fund](https://umbc.academicworks.com/opportunities/9203) | [University of Maryland-Baltimore County](directory/MD/university-of-maryland-baltimore-county-163268.md) |  | Nov 30, 2026 |
 | [Dr. Prem S. Virdi M.D. Health Sciences and Nursing Scholarship](https://www.unitypoint.org/quadcities/apply-for-a-scholarship.aspx) | [Trinity College of Nursing & Health Sciences](directory/IL/trinity-college-of-nursing-and-health-sciences-146755.md) |  | Nov 30, 2026 |
 | [Competitive Scholarships](https://wheeling.edu/admissions/financial-aid/scholarships-grants/competitive-scholarships/) | [Wheeling University](directory/WV/wheeling-university-238078.md) |  | Nov 30, 2026 |
 | [Academic Excellence Scholarship for San Francisco State Scholars Program in Accounting](https://sfsu.academicworks.com/opportunities/23865) | [San Francisco State University](directory/CA/san-francisco-state-university-122597.md) | $1,000 | Nov 30, 2026 |
 | [Applied Ethics and National Security Endowed Scholarship](https://towson.academicworks.com/opportunities/10308) | [Towson University](directory/MD/towson-university-164076.md) | $2,000 | Nov 30, 2026 |
+| [The Grant Cardone Foundation First Generation Scholarship](https://fiu.academicworks.com/opportunities/22765) | [Florida International University](directory/FL/florida-international-university-133951.md) |  | Nov 30, 2026 |
 | [The Frances M. Webb Endowed Scholarship for Student-Parents](https://hostos.academicworks.com/opportunities/5525) | [CUNY Hostos Community College](directory/NY/cuny-hostos-community-college-190585.md) | $500 | Nov 30, 2026 |
 | [The Honorable Hector L. Diaz Scholarship](https://hostos.academicworks.com/opportunities/5537) | [CUNY Hostos Community College](directory/NY/cuny-hostos-community-college-190585.md) | $2,500 | Nov 30, 2026 |
 | [School Social Work Scholarship](https://www.bethel.edu/adult-undergrad/financial-aid/types/grants-scholarships/) | [Bethel University](directory/MN/bethel-university-173160.md) | $15,000 | Nov 30, 2026 |
@@ -122,6 +109,7 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Helen Beuker & Barb LaBelle Scholarship](https://grcc.academicworks.com/opportunities/9366) | [Grand Rapids Community College](directory/MI/grand-rapids-community-college-170055.md) | $2,000 | Nov 30, 2026 |
 | [Officer Robert Doeden Policing Studies Equipment Fund](https://mnsu.academicworks.com/opportunities/24628) | [Minnesota State University-Mankato](directory/MN/minnesota-state-university-mankato-173920.md) | $1,000 | Nov 30, 2026 |
 | [Chancellor's Scholarships for Entering First-Year](https://fas.ucsd.edu/types/scholarships/chancellors-scholarships-for-entering-freshmen.html) | [University of California-San Diego](directory/CA/university-of-california-san-diego-110680.md) | $5,000 | Nov 30, 2026 |
+| [Wayne Pferdehirt Memorial Scholarship](https://wisc.academicworks.com/opportunities/114564) | [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | $2,600 | Nov 30, 2026 |
 | [Ralph, Marian and Pamela Erk Memorial Endowed Scholarship](https://msstate.academicworks.com/opportunities/86585) | [Mississippi State University](directory/MS/mississippi-state-university-176080.md) |  | Nov 30, 2026 |
 | [Charles County "Commissioners Care" Scholarship](https://csmd.academicworks.com/opportunities/7464) | [College of Southern Maryland](directory/MD/college-of-southern-maryland-162122.md) | $1,000 | Nov 30, 2026 |
 | [Larry and Brenda Thompson Graduate Scholarship](https://slu.academicworks.com/opportunities/23053) | [Saint Louis University](directory/MO/saint-louis-university-179159.md) | $12,500 | Nov 30, 2026 |
@@ -134,6 +122,7 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Jack Rettig International Scholarship](https://lsu.academicworks.com/opportunities/45136) | [Louisiana State University and Agricultural & Mechanical College](directory/LA/louisiana-state-university-and-agricultural-and-mechanical-college-159391.md) |  | Nov 30, 2026 |
 | [EOF Child Care Grant 2026-2027](https://ku.academicworks.com/opportunities/49931) | [University of Kansas](directory/KS/university-of-kansas-155317.md) |  | Nov 30, 2026 |
 | [Provost Scholarship](https://financialaid.buffalostate.edu/scholarships-fall-2024-and-prior) | [SUNY Buffalo State University](directory/NY/suny-buffalo-state-university-196130.md) | $2,000 | Nov 30, 2026 |
+| [Sea Gull Sibling Scholarship](https://salisbury.academicworks.com/opportunities/6009) | [Salisbury University](directory/MD/salisbury-university-163851.md) |  | Nov 30, 2026 |
 | [First Community Credit Union Scholarship](https://www.myfccu.com/services/member-benefits.html) | [Cankdeska Cikana Community College](directory/ND/cankdeska-cikana-community-college-200208.md) | $1,250 | Nov 30, 2026 |
 | [Haub School of Environment and Natural Resources Student Research and Creative Activities Grant](https://uwyo.academicworks.com/opportunities/51422) | [University of Wyoming](directory/WY/university-of-wyoming-240727.md) | $1,000 | Nov 30, 2026 |
 | [James Hansen Memorial Endowment Fund](https://buffalo.academicworks.com/opportunities/26771) | [University at Buffalo](directory/NY/university-at-buffalo-196088.md) |  | Nov 30, 2026 |
@@ -144,6 +133,7 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Bronstad, Joseph A Study Abroad Scholarship](https://umassd.scholarships.ngwebsolutions.com/Scholarships/Search) | [University of Massachusetts-Dartmouth](directory/MA/university-of-massachusetts-dartmouth-167987.md) |  | Nov 30, 2026 |
 | [Shannon Marie & Louis Porter Smith Foundation Scholarship](https://www.uwsp.edu/wausau/wausau-scholarships/) | [University of Wisconsin-Stevens Point](directory/WI/university-of-wisconsin-stevens-point-240480.md) | $1,000 | Nov 30, 2026 |
 | [UK HealthCare Enterprise Scholarship Program](https://ukhealthcare.uky.edu/about/scholarships) | [University of Kentucky](directory/KY/university-of-kentucky-157085.md) | $667 | Nov 30, 2026 |
+| [Dr. Robert M. and Alice K. Senty Enhancement Fund - CPC](https://wisc.academicworks.com/opportunities/107642) | [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) |  | Nov 30, 2026 |
 | [The Manuel Gonzalo Coballes Scholarship Fund for Allied Health Students](https://hostos.academicworks.com/opportunities/5541) | [CUNY Hostos Community College](directory/NY/cuny-hostos-community-college-190585.md) | $500 | Nov 30, 2026 |
 | [In-state scholarships at UIdaho](https://www.uidaho.edu/financial-aid/scholarships/in-state-scholarship) | [University of Idaho](directory/ID/university-of-idaho-142285.md) | $4,000 | Nov 30, 2026 |
 | [The Dr. Delores Kelley Endowed Scholarship](https://coppin.academicworks.com/opportunities/4395) | [Coppin State University](directory/MD/coppin-state-university-162283.md) |  | Nov 30, 2026 |
@@ -169,6 +159,16 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Lafayette Fellowship](https://urds.uoregon.edu/Lafayette) | [University of Oregon](directory/OR/university-of-oregon-209551.md) |  | Nov 30, 2026 |
 | [Justice in Family Law Scholarship](https://law.mc.edu/admissions/tuition-financial-aid/scholarships) | [Mississippi College](directory/MS/mississippi-college-176053.md) |  | Nov 30, 2026 |
 | [Robert Adam Erk Memorial Endowed Scholarship](https://msstate.academicworks.com/opportunities/86583) | [Mississippi State University](directory/MS/mississippi-state-university-176080.md) |  | Nov 30, 2026 |
+| [Alvin College Health Information Management Department Scholarship](https://alvincollege.academicworks.com/opportunities/2810) | [Alvin Community College](directory/TX/alvin-community-college-222567.md) | $500 | Nov 30, 2026 |
+| [Matt Winn EHSS Memorial Scholarship](https://csun.academicworks.com/opportunities/7573) | [California State University-Northridge](directory/CA/california-state-university-northridge-110608.md) | $2,500–$10,000 | Nov 30, 2026 |
+| [College of Arts and Sciences Study Abroad Awards - Summer Semester Abroad](https://fsu.academicworks.com/opportunities/43754) | [Florida State University](directory/FL/florida-state-university-134097.md) | $4,000 | Nov 30, 2026 |
+| [Emery Reddy Legal Studies Scholarship (Annual Scholarship)](https://www.mckendree.edu/offices/financial-aid/undergraduate/first-year/additional-scholarships.php) | [McKendree University](directory/IL/mckendree-university-147013.md) | $1,000 | Nov 30, 2026 |
+| [Critical Language Scholarship](https://uged.ucsb.edu/national-scholarships) | [University of California-Santa Barbara](directory/CA/university-of-california-santa-barbara-110705.md) |  | Nov 30, 2026 |
+| [Griswold Home Care Annual Scholarship](https://apps.thomasmore.edu/WebApps/Scholarships/?id=176) | [Thomas More University](directory/KY/thomas-more-university-157809.md) | $1,000 | Nov 30, 2026 |
+| [Winton H Buddington Reading Scholarship](https://potsdam.academicworks.com/opportunities/12355) | [SUNY College at Potsdam](directory/NY/suny-college-at-potsdam-196200.md) |  | Nov 30, 2026 |
+| [CSN Mission Graduation Scholarship](https://www.csn.edu/commencement/mission-graduation-scholarship) | [College of Southern Nevada](directory/NV/college-of-southern-nevada-182005.md) | $500 | Nov 30, 2026 |
+| [Dr. Robert Richard Erk Memorial Endowed Scholarship](https://msstate.academicworks.com/opportunities/48625) | [Mississippi State University](directory/MS/mississippi-state-university-176080.md) |  | Nov 30, 2026 |
+| [Skelton Honors Scholarship](https://vt.academicworks.com/opportunities/75584) | [Virginia Polytechnic Institute and State University](directory/VA/virginia-polytechnic-institute-and-state-university-233921.md) |  | Nov 30, 2026 |
 
 </details>
 
@@ -177,10 +177,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [MASOT Conney W. Berger Jr., PhD, DABT, Memorial Graduate Student Award](https://www.sallie.com/scholarships/scholly/masot-conney-w-berger-jr-phd-dabt-memorial-graduate-student-award) | Nitro | $2,000 | Nov 29, 2026 |
-| [GS(cor)P Scholarship](https://www.thecorp.org/scholarships) | Students of Georgetown Inc |  | Nov 29, 2026 |
-| [Deb & John Quirk Memorial Scholarship](https://www.hastingscommunityfoundation.org/scholarships) | Hastings Community Foundation | $40,000 | Nov 29, 2026 |
-| [Arizona School Counselors Association High School Student Scholarship](https://www.azsca.org/i4a/pages/index.cfm?pageid=3317) | Arizona School Counselors Association | $2,000 | Nov 29, 2026 |
 | [Timothy P O'Shaughnessy Foundation](https://timposhfoundation.org/) | Timothy P O'Shaughnessy Foundation |  | Nov 30, 2026 |
 | [Daniel J. and Robert E. Klein Scholarship](https://www.npmapestworld.org/content-pages/scholarships/daniel-j-and-robert-e-klein-scholarship/) | National Pest Management Association (NPMA) | $1,000 | Nov 30, 2026 |
 | [$1,500 Easy Scholarship: Offline Mode](https://dosomething.org/action/offline-mode) | DoSomething | $1,500 | Nov 30, 2026 |
@@ -217,6 +213,10 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [American Welding Society Scholarship](https://www.kish.edu/admission-aid/paying/financial-aid/scholarships/) | Kishwaukee College Foundation |  | Nov 30, 2026 |
 | [Larry Wagenknecht Leadership Scholarship](https://michiganpharmacyfoundation.org/mpf-initiatives/scholarships/) | Michigan Pharmacy Foundation | $3,500 | Nov 30, 2026 |
 | [Safe Cycling Scholarship](https://felixgonzalezlaw.com/2026-safe-cycling-scholarship/) | Felix Gonzalez Law Firm | $1,000 | Nov 30, 2026 |
+| [Focused Driver Scholarship](https://www.lafrattalaw.com/2026-focused-driver-scholarship/) | La Fratta Law Firm | $1,000 | Nov 30, 2026 |
+| Korean Senior Citizens Association of San Fernando Valley Scholarship | Korean Senior Citizens Association of San Fernando Valley |  | Nov 30, 2026 |
+| [Joe Thomas Endowed Scholarship](https://www.npmapestworld.org/content-pages/scholarships/joe-thomas-scholarship/) | National Pest Management Association (NPMA) | $1,000 | Nov 30, 2026 |
+| [Andrew Flusche Scholarship Contest](https://www.andrewflusche.com/scholarship/) | Andrew Flusche, PLC | $500 | Nov 30, 2026 |
 
 [All 32,984 open to any school →](directory/any-school.md)
 

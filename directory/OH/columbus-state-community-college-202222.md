@@ -1,12 +1,11 @@
 # Columbus State Community College scholarships
 
-Columbus, OH · 3 open · 75 with no date listed · 0 closed (not shown)
+Columbus, OH · 2 open · 75 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/columbus-state-community-college-202222)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Connie Grossman - Dental Hygiene Scholarship](https://cscc.academicworks.com/opportunities/8386) | $500 | Nov 28, 2026 |
 | [A National Science Foundation Scholarship Program](https://www.cscc.edu/academics/departments/computer-it/national-science-foundation-scholarship.shtml) |  | Aug 24, 2027 |
 | [National Science Foundation Scholarships in STEM](https://www.cscc.edu/academics/departments/computer-it/national-science-foundation-scholarship.shtml) |  | Aug 24, 2027 |
 | [Accounting & Finance Scholarship](https://www.cscc.edu/services/financial-aid/scholarship-criteria.shtml) |  | not listed |

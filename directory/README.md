@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 48,991 scholarships open now · updated Nov 28, 2026
+2,258 schools · 48,989 scholarships open now · updated Nov 29, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
@@ -1731,7 +1731,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Rosedale Bible College](OH/rosedale-bible-college-439899.md) | 4 | 11 |
 | [Cedarville University](OH/cedarville-university-201654.md) | 3 | 45 |
 | [Cincinnati State Technical and Community College](OH/cincinnati-state-technical-and-community-college-201928.md) | 3 | 4 |
-| [Columbus State Community College](OH/columbus-state-community-college-202222.md) | 3 | 75 |
 | [John Carroll University](OH/john-carroll-university-203368.md) | 3 | 11 |
 | [Ohio Northern University](OH/ohio-northern-university-204635.md) | 3 | 2 |
 | [The College of Wooster](OH/college-of-wooster-206589.md) | 3 | 4 |
@@ -1741,6 +1740,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Central State University](OH/central-state-university-201690.md) | 2 | 23 |
 | [Cleveland Clinic Health System-School of Diagnostic Imaging](OH/cleveland-clinic-health-system-school-of-diagnostic-imaging-411754.md) | 2 | 0 |
 | [Columbus College of Art & Design](OH/columbus-college-of-art-and-design-202170.md) | 2 | 1 |
+| [Columbus State Community College](OH/columbus-state-community-college-202222.md) | 2 | 75 |
 | [Franklin University](OH/franklin-university-202806.md) | 2 | 3 |
 | [Heidelberg University](OH/heidelberg-university-203085.md) | 2 | 5 |
 | [James A. Rhodes State College](OH/james-a-rhodes-state-college-203678.md) | 2 | 7 |
@@ -2189,7 +2189,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Texas Woman's University](TX/texas-woman-s-university-229179.md) | 615 | 9 |
 | [South Plains College](TX/south-plains-college-228158.md) | 347 | 6 |
 | [Tyler Junior College](TX/tyler-junior-college-229355.md) | 318 | 4 |
-| [The University of Texas at San Antonio](TX/university-of-texas-at-san-antonio-229027.md) | 220 | 3 |
+| [The University of Texas at San Antonio](TX/university-of-texas-at-san-antonio-229027.md) | 219 | 3 |
 | [Paris Junior College](TX/paris-junior-college-227401.md) | 180 | 2 |
 | [Vernon College](TX/vernon-college-229504.md) | 145 | 0 |
 | [The University of Texas Medical Branch at Galveston](TX/university-of-texas-medical-branch-at-galveston-228653.md) | 53 | 32 |
