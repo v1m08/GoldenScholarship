@@ -1,12 +1,11 @@
 # The College of the Florida Keys scholarships
 
-Key West, FL · 4 open · 11 with no date listed · 0 closed (not shown)
+Key West, FL · 3 open · 11 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/college-of-the-florida-keys-133960)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Key Lime Festival Scholarship](https://cfk.academicworks.com/opportunities/3680) | $1,550 | Nov 29, 2026 |
 | [The James Robert and Eleanor Ryan Parce Scholarship for Nursing](https://cfk.academicworks.com/opportunities/3685) | $4,000 | Jan 14, 2027 |
 | [Board of Trustees Scholarship for Monroe County High School Graduates](https://cfk.academicworks.com/opportunities/3755) |  | Apr 4, 2027 |
 | [Hemingway Look-Alike Society Kermit "Shine" Forbes Scholarship](https://cfk.academicworks.com/opportunities/3572) | $2,500 | Apr 11, 2027 |

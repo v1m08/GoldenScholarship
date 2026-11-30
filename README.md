@@ -28,11 +28,11 @@
       <td align="center"><b>151,331</b><br /><sub>scholarships</sub></td>
       <td align="center"><b>2,258</b><br /><sub>schools</sub></td>
       <td align="center"><b>11,964</b><br /><sub>foundations</sub></td>
-      <td align="center"><b>55,781</b><br /><sub>open right now</sub></td>
+      <td align="center"><b>55,744</b><br /><sub>open right now</sub></td>
     </tr>
   </table>
 
-  <sub>Listings updated Nov 29, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
+  <sub>Listings updated Nov 30, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
 </div>
 
 ## Contents
@@ -69,106 +69,106 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | School | Amount | Deadline |
 | --- | --- | --- | --- |
-| [UAW Terry Lint Memorial Scholarship](https://grcc.academicworks.com/opportunities/9794) | [Grand Rapids Community College](directory/MI/grand-rapids-community-college-170055.md) |  | Nov 30, 2026 |
-| [Gallatin College MSU Scholarship (Spring)](https://montana.academicworks.com/opportunities/26303) | [Montana State University](directory/MT/montana-state-university-180461.md) |  | Nov 30, 2026 |
-| [Kugelman Honors Program Scholarship](https://uwf.academicworks.com/opportunities/9120) | [University of West Florida](directory/FL/university-of-west-florida-138354.md) | $1,000 | Nov 30, 2026 |
-| [Paul Wiese Memorial Scholarship](https://sfsu.academicworks.com/opportunities/23874) | [San Francisco State University](directory/CA/san-francisco-state-university-122597.md) | $2,500 | Nov 30, 2026 |
-| [Jane G. and Fred K. Seligman Scholarship](https://uwf.academicworks.com/opportunities/9419) | [University of West Florida](directory/FL/university-of-west-florida-138354.md) | $1,000 | Nov 30, 2026 |
-| [DCHS Cura Student Scholarship](https://slu.academicworks.com/opportunities/23299) | [Saint Louis University](directory/MO/saint-louis-university-179159.md) |  | Nov 30, 2026 |
-| [Presidential High-Impact Learning Experience Awards](https://salisbury.academicworks.com/opportunities/5330) | [Salisbury University](directory/MD/salisbury-university-163851.md) | $1,200 | Nov 30, 2026 |
-| [LABASH '89 Student Development Scholarship Fund](https://lsu.academicworks.com/opportunities/47289) | [Louisiana State University and Agricultural & Mechanical College](directory/LA/louisiana-state-university-and-agricultural-and-mechanical-college-159391.md) |  | Nov 30, 2026 |
-| [Continuing Education Scholarship](https://pgcc.academicworks.com/opportunities/3654) | [Prince George's Community College](directory/MD/prince-george-s-community-college-163657.md) | $250–$500 | Nov 30, 2026 |
-| [COD Succeeds Scholarship](https://cod.academicworks.com/opportunities/7197) | [College of DuPage](directory/IL/college-of-dupage-144865.md) | $500 | Nov 30, 2026 |
-| [Lovgren HVAC-R Scholarship](https://montana.academicworks.com/opportunities/28040) | [Montana State University](directory/MT/montana-state-university-180461.md) |  | Nov 30, 2026 |
-| [The National Association of Black Accountants (NABA) Scholarship](https://sfsu.academicworks.com/opportunities/23392) | [San Francisco State University](directory/CA/san-francisco-state-university-122597.md) | $1,000 | Nov 30, 2026 |
-| [LARK Culinary Arts Scholarship](https://montana.academicworks.com/opportunities/27932) | [Montana State University](directory/MT/montana-state-university-180461.md) |  | Nov 30, 2026 |
-| Robert R Meyer Jr Memorial Scholarship Fund | [Princeton University](directory/NJ/princeton-university-186131.md) |  | Nov 30, 2026 |
-| [Chris and Debbie Smith Pharmacy Scholarship Endowment](https://siue.academicworks.com/opportunities/19457) | [Southern Illinois University Edwardsville](directory/IL/southern-illinois-university-edwardsville-149231.md) | $6,000 | Nov 30, 2026 |
-| [Wisconsin 4-H Horse Association Scholarship](https://4h.extension.wisc.edu/opportunities/wisconsin-4-h-scholarships/) | [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) |  | Nov 30, 2026 |
-| [CFA Student Scholarships](https://www.elon.edu/u/academics/business/finance/cfa-student-scholarships/) | [Elon University](directory/NC/elon-university-198516.md) | $1,000 | Nov 30, 2026 |
-| [Rick Dudley Scholarship Fund for Graduate Students with Disabilities](https://salisbury.academicworks.com/opportunities/5317) | [Salisbury University](directory/MD/salisbury-university-163851.md) | $750 | Nov 30, 2026 |
-| [UWS Sedano's Family 1st Generation Scholarship](https://fiu.academicworks.com/opportunities/22984) | [Florida International University](directory/FL/florida-international-university-133951.md) |  | Nov 30, 2026 |
-| [AARP - Erickson School Scholarship](https://umbc.academicworks.com/opportunities/9197) | [University of Maryland-Baltimore County](directory/MD/university-of-maryland-baltimore-county-163268.md) |  | Nov 30, 2026 |
-| [Chester and Helen Carkoski Scholarship](https://mnsu.academicworks.com/opportunities/23272) | [Minnesota State University-Mankato](directory/MN/minnesota-state-university-mankato-173920.md) | $1,000 | Nov 30, 2026 |
-| [Presidential Scholarship](https://financialaid.buffalostate.edu/scholarships-fall-2024-and-prior) | [SUNY Buffalo State University](directory/NY/suny-buffalo-state-university-196130.md) |  | Nov 30, 2026 |
-| [BMI Eminent Scholars Program Scholarship](https://fiu.academicworks.com/opportunities/22957) | [Florida International University](directory/FL/florida-international-university-133951.md) | $6,000 | Nov 30, 2026 |
-| [Erickson School Graduate Fellowship Fund](https://umbc.academicworks.com/opportunities/9203) | [University of Maryland-Baltimore County](directory/MD/university-of-maryland-baltimore-county-163268.md) |  | Nov 30, 2026 |
-| [Dr. Prem S. Virdi M.D. Health Sciences and Nursing Scholarship](https://www.unitypoint.org/quadcities/apply-for-a-scholarship.aspx) | [Trinity College of Nursing & Health Sciences](directory/IL/trinity-college-of-nursing-and-health-sciences-146755.md) |  | Nov 30, 2026 |
-| [Competitive Scholarships](https://wheeling.edu/admissions/financial-aid/scholarships-grants/competitive-scholarships/) | [Wheeling University](directory/WV/wheeling-university-238078.md) |  | Nov 30, 2026 |
-| [Academic Excellence Scholarship for San Francisco State Scholars Program in Accounting](https://sfsu.academicworks.com/opportunities/23865) | [San Francisco State University](directory/CA/san-francisco-state-university-122597.md) | $1,000 | Nov 30, 2026 |
-| [Applied Ethics and National Security Endowed Scholarship](https://towson.academicworks.com/opportunities/10308) | [Towson University](directory/MD/towson-university-164076.md) | $2,000 | Nov 30, 2026 |
-| [The Grant Cardone Foundation First Generation Scholarship](https://fiu.academicworks.com/opportunities/22765) | [Florida International University](directory/FL/florida-international-university-133951.md) |  | Nov 30, 2026 |
-| [The Frances M. Webb Endowed Scholarship for Student-Parents](https://hostos.academicworks.com/opportunities/5525) | [CUNY Hostos Community College](directory/NY/cuny-hostos-community-college-190585.md) | $500 | Nov 30, 2026 |
-| [The Honorable Hector L. Diaz Scholarship](https://hostos.academicworks.com/opportunities/5537) | [CUNY Hostos Community College](directory/NY/cuny-hostos-community-college-190585.md) | $2,500 | Nov 30, 2026 |
-| [School Social Work Scholarship](https://www.bethel.edu/adult-undergrad/financial-aid/types/grants-scholarships/) | [Bethel University](directory/MN/bethel-university-173160.md) | $15,000 | Nov 30, 2026 |
-| [Joe and Jane Owen Scholarship in Economics](https://depaul.academicworks.com/opportunities/58070) | [DePaul University](directory/IL/depaul-university-144740.md) | $2,500 | Nov 30, 2026 |
-| [Thesis Completion Award](https://graduate.oregonstate.edu/awards/dissertation-completion-award) | [Oregon State University-Cascades Campus](directory/OR/oregon-state-university-cascades-campus-440828.md) |  | Nov 30, 2026 |
-| [Greehey Fellows Scholarship](https://www.stmarytx.edu/academics/business/programs-and-centers/greehey-fellows-scholarship/) | [St. Mary's University](directory/TX/st-mary-s-university-228149.md) | $20,000 | Nov 30, 2026 |
-| [Andrea M. Daugherty Memorial Travel Award in Interior Design](https://lsu.academicworks.com/opportunities/46550) | [Louisiana State University and Agricultural & Mechanical College](directory/LA/louisiana-state-university-and-agricultural-and-mechanical-college-159391.md) |  | Nov 30, 2026 |
-| [Marinus Swets Scholarship](https://grcc.academicworks.com/opportunities/9613) | [Grand Rapids Community College](directory/MI/grand-rapids-community-college-170055.md) |  | Nov 30, 2026 |
-| [Helen Beuker & Barb LaBelle Scholarship](https://grcc.academicworks.com/opportunities/9366) | [Grand Rapids Community College](directory/MI/grand-rapids-community-college-170055.md) | $2,000 | Nov 30, 2026 |
-| [Officer Robert Doeden Policing Studies Equipment Fund](https://mnsu.academicworks.com/opportunities/24628) | [Minnesota State University-Mankato](directory/MN/minnesota-state-university-mankato-173920.md) | $1,000 | Nov 30, 2026 |
-| [Chancellor's Scholarships for Entering First-Year](https://fas.ucsd.edu/types/scholarships/chancellors-scholarships-for-entering-freshmen.html) | [University of California-San Diego](directory/CA/university-of-california-san-diego-110680.md) | $5,000 | Nov 30, 2026 |
-| [Wayne Pferdehirt Memorial Scholarship](https://wisc.academicworks.com/opportunities/114564) | [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | $2,600 | Nov 30, 2026 |
-| [Ralph, Marian and Pamela Erk Memorial Endowed Scholarship](https://msstate.academicworks.com/opportunities/86585) | [Mississippi State University](directory/MS/mississippi-state-university-176080.md) |  | Nov 30, 2026 |
-| [Charles County "Commissioners Care" Scholarship](https://csmd.academicworks.com/opportunities/7464) | [College of Southern Maryland](directory/MD/college-of-southern-maryland-162122.md) | $1,000 | Nov 30, 2026 |
-| [Larry and Brenda Thompson Graduate Scholarship](https://slu.academicworks.com/opportunities/23053) | [Saint Louis University](directory/MO/saint-louis-university-179159.md) | $12,500 | Nov 30, 2026 |
-| [Wampner-Hoffmyer Scholarship](https://www.csl.edu/admissions/financial-aid/scholarships/all-scholarships/) | [Concordia Seminary](directory/MO/concordia-seminary-177092.md) |  | Nov 30, 2026 |
-| [UC Irvine Distinguished Scholarships Category](https://www.ofas.uci.edu/scholarships/applying-for-scholarships.php) | [University of California-Irvine](directory/CA/university-of-california-irvine-110653.md) |  | Nov 30, 2026 |
-| [The Darlene Miller Foundation Merit Scholarship](https://coppin.academicworks.com/opportunities/4398) | [Coppin State University](directory/MD/coppin-state-university-162283.md) | $1,500 | Nov 30, 2026 |
-| [De Anza Academic Awareness Program Scholarship](https://fhda.academicworks.com/opportunities/10651) | [Foothill-De Anza Community College District](directory/CA/foothill-de-anza-community-college-district-114831.md) | $300 | Nov 30, 2026 |
-| [Peggy Searight Memorial Scholarship](https://csun.academicworks.com/opportunities/7575) | [California State University-Northridge](directory/CA/california-state-university-northridge-110608.md) | $1,000 | Nov 30, 2026 |
-| [Dr. Albin O. Kuhn Scholarship Endowment](https://umbc.academicworks.com/opportunities/9201) | [University of Maryland-Baltimore County](directory/MD/university-of-maryland-baltimore-county-163268.md) |  | Nov 30, 2026 |
-| [Jack Rettig International Scholarship](https://lsu.academicworks.com/opportunities/45136) | [Louisiana State University and Agricultural & Mechanical College](directory/LA/louisiana-state-university-and-agricultural-and-mechanical-college-159391.md) |  | Nov 30, 2026 |
-| [EOF Child Care Grant 2026-2027](https://ku.academicworks.com/opportunities/49931) | [University of Kansas](directory/KS/university-of-kansas-155317.md) |  | Nov 30, 2026 |
-| [Provost Scholarship](https://financialaid.buffalostate.edu/scholarships-fall-2024-and-prior) | [SUNY Buffalo State University](directory/NY/suny-buffalo-state-university-196130.md) | $2,000 | Nov 30, 2026 |
-| [Sea Gull Sibling Scholarship](https://salisbury.academicworks.com/opportunities/6009) | [Salisbury University](directory/MD/salisbury-university-163851.md) |  | Nov 30, 2026 |
-| [First Community Credit Union Scholarship](https://www.myfccu.com/services/member-benefits.html) | [Cankdeska Cikana Community College](directory/ND/cankdeska-cikana-community-college-200208.md) | $1,250 | Nov 30, 2026 |
-| [Haub School of Environment and Natural Resources Student Research and Creative Activities Grant](https://uwyo.academicworks.com/opportunities/51422) | [University of Wyoming](directory/WY/university-of-wyoming-240727.md) | $1,000 | Nov 30, 2026 |
-| [James Hansen Memorial Endowment Fund](https://buffalo.academicworks.com/opportunities/26771) | [University at Buffalo](directory/NY/university-at-buffalo-196088.md) |  | Nov 30, 2026 |
-| [David Laude Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) | [The University of Texas at Austin](directory/TX/university-of-texas-at-austin-228778.md) |  | Nov 30, 2026 |
-| [IVC Scholarships](https://www.imperial.edu/about/foundation/scholarships/index.html) | [Imperial Valley College](directory/CA/imperial-valley-college-115861.md) |  | Nov 30, 2026 |
-| [Alexander D. Daunis Memorial Scholarship](https://uri.academicworks.com/opportunities/18144) | [University of Rhode Island](directory/RI/university-of-rhode-island-217484.md) |  | Nov 30, 2026 |
-| [OCC Annual Scholarships](https://orangecoastcollege.edu/services-support/scholarship/occ-scholarships.html) | [Orange Coast College](directory/CA/orange-coast-college-120342.md) |  | Nov 30, 2026 |
-| [Bronstad, Joseph A Study Abroad Scholarship](https://umassd.scholarships.ngwebsolutions.com/Scholarships/Search) | [University of Massachusetts-Dartmouth](directory/MA/university-of-massachusetts-dartmouth-167987.md) |  | Nov 30, 2026 |
-| [Shannon Marie & Louis Porter Smith Foundation Scholarship](https://www.uwsp.edu/wausau/wausau-scholarships/) | [University of Wisconsin-Stevens Point](directory/WI/university-of-wisconsin-stevens-point-240480.md) | $1,000 | Nov 30, 2026 |
-| [UK HealthCare Enterprise Scholarship Program](https://ukhealthcare.uky.edu/about/scholarships) | [University of Kentucky](directory/KY/university-of-kentucky-157085.md) | $667 | Nov 30, 2026 |
-| [Dr. Robert M. and Alice K. Senty Enhancement Fund - CPC](https://wisc.academicworks.com/opportunities/107642) | [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) |  | Nov 30, 2026 |
-| [The Manuel Gonzalo Coballes Scholarship Fund for Allied Health Students](https://hostos.academicworks.com/opportunities/5541) | [CUNY Hostos Community College](directory/NY/cuny-hostos-community-college-190585.md) | $500 | Nov 30, 2026 |
-| [In-state scholarships at UIdaho](https://www.uidaho.edu/financial-aid/scholarships/in-state-scholarship) | [University of Idaho](directory/ID/university-of-idaho-142285.md) | $4,000 | Nov 30, 2026 |
-| [The Dr. Delores Kelley Endowed Scholarship](https://coppin.academicworks.com/opportunities/4395) | [Coppin State University](directory/MD/coppin-state-university-162283.md) |  | Nov 30, 2026 |
-| [Paul Rickard Memorial Academic Scholarship](https://sunyorange.academicworks.com/opportunities/5941) | [Orange County Community College](directory/NY/orange-county-community-college-194240.md) | $1,000 | Nov 30, 2026 |
-| [Bengal Scholarship](https://financialaid.buffalostate.edu/scholarships-fall-2024-and-prior) | [SUNY Buffalo State University](directory/NY/suny-buffalo-state-university-196130.md) | $1,000 | Nov 30, 2026 |
-| [MSW Social Work Scholarship](https://www.bethel.edu/graduate/financial-aid/types/grants-scholarships/) | [Bethel University](directory/MN/bethel-university-173160.md) | $15,000 | Nov 30, 2026 |
-| [Leslie Geraldine Sherman Memorial Scholarship](https://vt.academicworks.com/opportunities/75580) | [Virginia Polytechnic Institute and State University](directory/VA/virginia-polytechnic-institute-and-state-university-233921.md) |  | Nov 30, 2026 |
-| [Social Work Scholarship](https://www.bethel.edu/undergrad/financial-aid/types/scholarships/details/social-work) | [Bethel University](directory/MN/bethel-university-173160.md) | $15,000 | Nov 30, 2026 |
-| [Focused Driver Scholarship](https://www.cuaa.edu/admissions/financial-aid/scholarships-grants.html) | [Concordia University Ann Arbor](directory/MI/concordia-university-ann-arbor-169363.md) | $1,000 | Nov 30, 2026 |
-| [Paul L. & Lynne Taylor Knox Study Abroad Scholarship](https://vt.academicworks.com/opportunities/75582) | [Virginia Polytechnic Institute and State University](directory/VA/virginia-polytechnic-institute-and-state-university-233921.md) |  | Nov 30, 2026 |
-| [Kathleen Yosko Nursing Excellence Scholarship](https://cod.academicworks.com/opportunities/7339) | [College of DuPage](directory/IL/college-of-dupage-144865.md) | $10,000 | Nov 30, 2026 |
-| [Focused Driver Scholarship](https://www.cuw.edu/admissions/financial-aid/scholarships-grants.html) | [Concordia University-Wisconsin](directory/WI/concordia-university-wisconsin-238616.md) | $1,000 | Nov 30, 2026 |
-| [Ph.D. Springboard Grants](https://www.grad.miami.edu/about/costs-fellowships-and-other-funding/fellowships,-financial-aid,-and-other-funding-opportunities/graduate-school-fellowships-and-scholarships/phd-springboard-grants/index.html) | [University of Miami](directory/FL/university-of-miami-135726.md) | $5,000 | Nov 30, 2026 |
-| [Near Completer Carnegie Grant](https://ubalt.academicworks.com/opportunities/3950) | [University of Baltimore](directory/MD/university-of-baltimore-161873.md) |  | Nov 30, 2026 |
-| [40&8 Nurses Training Scholarship](https://frederick.academicworks.com/opportunities/9944) | [Frederick Community College](directory/MD/frederick-community-college-162557.md) | $500 | Nov 30, 2026 |
-| [DAAD Study and RISE Scholarships](https://urds.uoregon.edu/daad-study-and-rise-scholarships) | [University of Oregon](directory/OR/university-of-oregon-209551.md) |  | Nov 30, 2026 |
-| [Mid-Atlantic CIO Forum Scholarship](https://towson.academicworks.com/opportunities/10474) | [Towson University](directory/MD/towson-university-164076.md) |  | Nov 30, 2026 |
-| [The David M. Sperling DREAM Foundation Scholarship](https://ncc.academicworks.com/opportunities/5125) | [Nassau Community College](directory/NY/nassau-community-college-193478.md) | $1,000 | Nov 30, 2026 |
-| [John C. Pace, Jr. Scholars](https://uwf.academicworks.com/opportunities/9055) | [University of West Florida](directory/FL/university-of-west-florida-138354.md) | $3,000 | Nov 30, 2026 |
-| [Regents Scholarships for Entering Freshmen](https://fas.ucsd.edu/types/scholarships/regents-scholarships-for-entering-freshmen.html) | [University of California-San Diego](directory/CA/university-of-california-san-diego-110680.md) | $5,000 | Nov 30, 2026 |
-| [Sociology Department Scholarship Awards](https://csun.academicworks.com/opportunities/7596) | [California State University-Northridge](directory/CA/california-state-university-northridge-110608.md) | $250–$500 | Nov 30, 2026 |
-| [Fall and Spring awards](https://www.cmich.edu/offices-departments/office-scholarships-financial-aid/scholarships/scholarship-universe/scholarship-universe-assistance) | [Central Michigan University](directory/MI/central-michigan-university-169248.md) |  | Nov 30, 2026 |
-| [Lafayette Fellowship](https://urds.uoregon.edu/Lafayette) | [University of Oregon](directory/OR/university-of-oregon-209551.md) |  | Nov 30, 2026 |
-| [Justice in Family Law Scholarship](https://law.mc.edu/admissions/tuition-financial-aid/scholarships) | [Mississippi College](directory/MS/mississippi-college-176053.md) |  | Nov 30, 2026 |
-| [Robert Adam Erk Memorial Endowed Scholarship](https://msstate.academicworks.com/opportunities/86583) | [Mississippi State University](directory/MS/mississippi-state-university-176080.md) |  | Nov 30, 2026 |
-| [Alvin College Health Information Management Department Scholarship](https://alvincollege.academicworks.com/opportunities/2810) | [Alvin Community College](directory/TX/alvin-community-college-222567.md) | $500 | Nov 30, 2026 |
-| [Matt Winn EHSS Memorial Scholarship](https://csun.academicworks.com/opportunities/7573) | [California State University-Northridge](directory/CA/california-state-university-northridge-110608.md) | $2,500–$10,000 | Nov 30, 2026 |
-| [College of Arts and Sciences Study Abroad Awards - Summer Semester Abroad](https://fsu.academicworks.com/opportunities/43754) | [Florida State University](directory/FL/florida-state-university-134097.md) | $4,000 | Nov 30, 2026 |
-| [Emery Reddy Legal Studies Scholarship (Annual Scholarship)](https://www.mckendree.edu/offices/financial-aid/undergraduate/first-year/additional-scholarships.php) | [McKendree University](directory/IL/mckendree-university-147013.md) | $1,000 | Nov 30, 2026 |
-| [Critical Language Scholarship](https://uged.ucsb.edu/national-scholarships) | [University of California-Santa Barbara](directory/CA/university-of-california-santa-barbara-110705.md) |  | Nov 30, 2026 |
-| [Griswold Home Care Annual Scholarship](https://apps.thomasmore.edu/WebApps/Scholarships/?id=176) | [Thomas More University](directory/KY/thomas-more-university-157809.md) | $1,000 | Nov 30, 2026 |
-| [Winton H Buddington Reading Scholarship](https://potsdam.academicworks.com/opportunities/12355) | [SUNY College at Potsdam](directory/NY/suny-college-at-potsdam-196200.md) |  | Nov 30, 2026 |
-| [CSN Mission Graduation Scholarship](https://www.csn.edu/commencement/mission-graduation-scholarship) | [College of Southern Nevada](directory/NV/college-of-southern-nevada-182005.md) | $500 | Nov 30, 2026 |
-| [Dr. Robert Richard Erk Memorial Endowed Scholarship](https://msstate.academicworks.com/opportunities/48625) | [Mississippi State University](directory/MS/mississippi-state-university-176080.md) |  | Nov 30, 2026 |
-| [Skelton Honors Scholarship](https://vt.academicworks.com/opportunities/75584) | [Virginia Polytechnic Institute and State University](directory/VA/virginia-polytechnic-institute-and-state-university-233921.md) |  | Nov 30, 2026 |
+| [Dr. Charles Traina Memorial Scholarship Fund](https://stjohns.academicworks.com/opportunities/13631) | [St. John's University-New York](directory/NY/st-john-s-university-new-york-195809.md) |  | Dec 1, 2026 |
+| [Steven and Ellen DeSanctis Scholarship](https://stjohns.academicworks.com/opportunities/13754) | [St. John's University-New York](directory/NY/st-john-s-university-new-york-195809.md) |  | Dec 1, 2026 |
+| [Prentis Ellis Scholarship](https://parisjc.academicworks.com/opportunities/655) | [Paris Junior College](directory/TX/paris-junior-college-227401.md) |  | Dec 1, 2026 |
+| [Geraldine Toon Clifford Scholarship](https://parisjc.academicworks.com/opportunities/391) | [Paris Junior College](directory/TX/paris-junior-college-227401.md) |  | Dec 1, 2026 |
+| [R.J. Mitchell Math & Science Endowed Schoalrship](https://uhv.academicworks.com/opportunities/1559) | [University of Houston-Victoria](directory/TX/university-of-houston-victoria-225502.md) |  | Dec 1, 2026 |
+| [Shelby Jane Bays Memorial Scholarship](https://ecok.academicworks.com/opportunities/6434) | [East Central University](directory/OK/east-central-university-207041.md) |  | Dec 1, 2026 |
+| [Jared M. Lamb Scholarship](https://ecok.academicworks.com/opportunities/6143) | [East Central University](directory/OK/east-central-university-207041.md) |  | Dec 1, 2026 |
+| [David R. Wilkes Scholarship Fund](https://stjohns.academicworks.com/opportunities/13135) | [St. John's University-New York](directory/NY/st-john-s-university-new-york-195809.md) |  | Dec 1, 2026 |
+| [Giannaris Family Scholarship](https://hagerstowncc.academicworks.com/opportunities/12487) | [Hagerstown Community College](directory/MD/hagerstown-community-college-162690.md) |  | Dec 1, 2026 |
+| [Ralph D. Hochstetter Fund II](https://buffalo.academicworks.com/opportunities/23832) | [University at Buffalo](directory/NY/university-at-buffalo-196088.md) |  | Dec 1, 2026 |
+| [Debbie Myers Scholarship](https://hagerstowncc.academicworks.com/opportunities/12580) | [Hagerstown Community College](directory/MD/hagerstown-community-college-162690.md) |  | Dec 1, 2026 |
+| [James Saied Band Scholarship](https://ecok.academicworks.com/opportunities/877) | [East Central University](directory/OK/east-central-university-207041.md) |  | Dec 1, 2026 |
+| [Hcc Alumni Association Scholarship](https://hagerstowncc.academicworks.com/opportunities/12403) | [Hagerstown Community College](directory/MD/hagerstown-community-college-162690.md) |  | Dec 1, 2026 |
+| [The Peace Scholarship](https://neiu.academicworks.com/opportunities/2701) | [Northeastern Illinois University](directory/IL/northeastern-illinois-university-147776.md) | $2,900 | Dec 1, 2026 |
+| [Great Salt Lake Scholarship](https://financialaid.utah.edu/types-of-aid/scholarships/freshman/great-salt-lake-scholarship.php) | [University of Utah](directory/UT/university-of-utah-230764.md) | $3,000 | Dec 1, 2026 |
+| [Details On the Centennial Center Leadership Scholarship](https://www.hws.edu/admissions/tuition-scholarships-and-aid/centennial-center-leadership-scholarship.aspx) | [Hobart William Smith Colleges](directory/NY/hobart-william-smith-colleges-191630.md) | $10,000 | Dec 1, 2026 |
+| [Amelia J. Bargar Scholarship](https://buffalo.academicworks.com/opportunities/23912) | [University at Buffalo](directory/NY/university-at-buffalo-196088.md) |  | Dec 1, 2026 |
+| [Air Force ROTC Scholarships](https://www.wilkes.edu/admissions/financial-aid/scholarships.aspx) | [Wilkes University](directory/PA/wilkes-university-216931.md) |  | Dec 1, 2026 |
+| [Art and music scholarships](https://www.wsc.edu/scholarships/freshman-scholarships/3) | [Wayne State College](directory/NE/wayne-state-college-181783.md) |  | Dec 1, 2026 |
+| [Harvey Lynn & Patsy Milton Scholarship](https://parisjc.academicworks.com/opportunities/397) | [Paris Junior College](directory/TX/paris-junior-college-227401.md) |  | Dec 1, 2026 |
+| [Art Scholarships](https://www.usd.edu/Academics/Colleges-and-Schools/college-of-fine-arts/Department-of-Art/Art-Scholarships) | [University of South Dakota](directory/SD/university-of-south-dakota-219471.md) |  | Dec 1, 2026 |
+| [Crabtree Diversity of Thought Sales Scholarship](https://salisbury.academicworks.com/opportunities/5959) | [Salisbury University](directory/MD/salisbury-university-163851.md) | $2,500 | Dec 1, 2026 |
+| [Terry Foundation ® Scholarship for First Time in College Students](https://www.depts.ttu.edu/scholarships/terrys/) | [Texas Tech University](directory/TX/texas-tech-university-229115.md) |  | Dec 1, 2026 |
+| [George K. Fraley Scholarship Fund](https://buffalo.academicworks.com/opportunities/25953) | [University at Buffalo](directory/NY/university-at-buffalo-196088.md) |  | Dec 1, 2026 |
+| [Nursing scholarship](https://www.bluffton.edu/nursing/scholarship.aspx) | [Bluffton University](directory/OH/bluffton-university-201371.md) | $5,000 | Dec 1, 2026 |
+| [Boren Scholarships/Fellowships](https://iris.wisc.edu/funding/students/boren/) | [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | $30,000 | Dec 1, 2026 |
+| [K-State Salina Competitive Scholarships](https://www.salina.k-state.edu/admissions/tuition-scholarships-financial-aid/scholarships/salina-competitive/) | [Kansas State University](directory/KS/kansas-state-university-155399.md) | $25,000 | Dec 1, 2026 |
+| [Permalink for Key Club Scholarship](https://www.sfa.msstate.edu/scholarships/details/key-club-scholarship) | [Mississippi State University](directory/MS/mississippi-state-university-176080.md) | $250 | Dec 1, 2026 |
+| [Drug Rehab USA - Mental Health Scholarship](https://www.cerrocoso.edu/enrollment-aid/scholarships/) | [Cerro Coso Community College](directory/CA/cerro-coso-community-college-111896.md) | $2,000 | Dec 1, 2026 |
+| [This award is open to participants in the COLA](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) | [The University of Texas at Austin](directory/TX/university-of-texas-at-austin-228778.md) |  | Dec 1, 2026 |
+| [Uwsp Foundation Scholarships](https://www.uwsp.edu/wausau/wausau-scholarships/) | [University of Wisconsin-Stevens Point](directory/WI/university-of-wisconsin-stevens-point-240480.md) |  | Dec 1, 2026 |
+| [Visit Grant](https://www.tiffin.edu/admissions/financial-aid/grants-scholarships/) | [Tiffin University](directory/OH/tiffin-university-206048.md) | $500–$1,000 | Dec 1, 2026 |
+| [COLA: Bologna Summer Program Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) | [The University of Texas at Austin](directory/TX/university-of-texas-at-austin-228778.md) |  | Dec 1, 2026 |
+| [Texas A&M University-Victoria Staff Council Scholarship](https://uhv.academicworks.com/opportunities/1554) | [University of Houston-Victoria](directory/TX/university-of-houston-victoria-225502.md) | $500 | Dec 1, 2026 |
+| [CMU Scholarships](https://www.cmich.edu/undergraduate/cost-aid-scholarships/scholarships) | [Central Michigan University](directory/MI/central-michigan-university-169248.md) | $5,500 | Dec 1, 2026 |
+| [SMART Scholarship](https://www.atu.edu/scholarships/smart/) | [Arkansas Tech University](directory/AR/arkansas-tech-university-106467.md) | $15,000 | Dec 1, 2026 |
+| [Ruth McGaffey Scholarship](https://uwm.academicworks.com/opportunities/23622) | [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) | $5,000 | Dec 1, 2026 |
+| [HeySunday Eco-Warriors Scholarship](https://www.lsua.edu/admissions/scholarships/) | [Louisiana State University-Alexandria](directory/LA/louisiana-state-university-alexandria-159382.md) | $1,000 | Dec 1, 2026 |
+| [Bob and Lee Zawadzki Endowed Scholarship](https://uhv.academicworks.com/opportunities/1894) | [University of Houston-Victoria](directory/TX/university-of-houston-victoria-225502.md) |  | Dec 1, 2026 |
+| [Presidential Scholarship (Full Tuition)](https://www.kings.edu/cost-aid/types-of-aid/scholarships.html) | [King's College](directory/PA/king-s-college-213321.md) |  | Dec 1, 2026 |
+| [Honors Research Funding Award](https://isu.academicworks.com/opportunities/25702) | [Idaho State University](directory/ID/idaho-state-university-142276.md) |  | Dec 1, 2026 |
+| [STM Scholarship](https://www.uu.edu/admissions/financial-aid/scholarships/details/) | [Union University](directory/TN/union-university-221971.md) | $2,000 | Dec 1, 2026 |
+| [Two-Year College Transfer Grant - Fall Semester](https://jmu.academicworks.com/opportunities/17152) | [James Madison University](directory/VA/james-madison-university-232423.md) |  | Dec 1, 2026 |
+| [Success and Innovation Scholarship](https://jscc.edu/costs-and-aid/types-of-aid/scholarships/) | [Jackson State Community College](directory/TN/jackson-state-community-college-220400.md) |  | Dec 1, 2026 |
+| [David Coon Memorial Scholarship](https://eiu.academicworks.com/opportunities/20870) | [Eastern Illinois University](directory/IL/eastern-illinois-university-144892.md) |  | Dec 1, 2026 |
+| [SMART Scholarship](https://und.edu/academics/national-scholarships/research.html) | [University of North Dakota](directory/ND/university-of-north-dakota-200280.md) | $41,000 | Dec 1, 2026 |
+| [Changemaker Engagement Endowment for the Center for Multicultural Student Services](https://jmu.academicworks.com/opportunities/16128) | [James Madison University](directory/VA/james-madison-university-232423.md) |  | Dec 1, 2026 |
+| [Goodnight Scholarships](https://goodnight.ncsu.edu/first-year/) | [North Carolina State University at Raleigh](directory/NC/north-carolina-state-university-at-raleigh-199193.md) | $25,000 | Dec 1, 2026 |
+| [DeSales Scholarships for Undergraduate Students](https://www.desales.edu/cost-aid-scholarships/scholarships) | [DeSales University](directory/PA/desales-university-210739.md) | $8,000 | Dec 1, 2026 |
+| [Pearl I. Young Scholarship](https://ndspacegrant.und.edu/college-students/scholarships/pearl-i-young.html) | [University of North Dakota](directory/ND/university-of-north-dakota-200280.md) | $2,500 | Dec 1, 2026 |
+| [Cornelius Vanderbilt Scholarship Program](https://www.vanderbilt.edu/scholarships/signature/) | [Vanderbilt University](directory/TN/vanderbilt-university-221999.md) |  | Dec 1, 2026 |
+| [OWU Referral Award](https://www.owu.edu/admission/financial-aid-scholarships-tuition/first-year-students/merit-scholarships-awards/) | [Ohio Wesleyan University](directory/OH/ohio-wesleyan-university-204909.md) | $4,000 | Dec 1, 2026 |
+| [Presidential Scholarship](https://www.bu.edu/admissions/tuition-aid/scholarships-financial-aid/first-year-merit/) | [Boston University](directory/MA/boston-university-164988.md) |  | Dec 1, 2026 |
+| [Horatio Alger Denny Sanford Scholarship](https://www.augie.edu/admission-financial-aid/financial-aid-costs-scholarships/need-based-financial-aid) | [Augustana University](directory/SD/augustana-university-219000.md) | $25,000 | Dec 1, 2026 |
+| [The Lawrence Dana Pinkham Study Abroad Scholarship](https://umass.academicworks.com/opportunities/26671) | [University of Massachusetts-Amherst](directory/MA/university-of-massachusetts-amherst-166629.md) | $1,000 | Dec 1, 2026 |
+| [Jimmy P. Ferris Family Ring Scholarship](https://shsu.academicworks.com/opportunities/48417) | [Sam Houston State University](directory/TX/sam-houston-state-university-227881.md) | $2,000 | Dec 1, 2026 |
+| [College Board National Recognition Program Scholarship Application](https://msstate.academicworks.com/opportunities/97443) | [Mississippi State University](directory/MS/mississippi-state-university-176080.md) | $5,000–$10,000 | Dec 1, 2026 |
+| [Pearl I. Young Distinguished Scholarship](https://ndspacegrant.und.edu/college-students/scholarships/pearl-i-young.html) | [University of North Dakota](directory/ND/university-of-north-dakota-200280.md) | $2,500 | Dec 1, 2026 |
+| [Undergraduate Research, Scholarly and Creative Activity Scholarship](https://uwplatt.academicworks.com/opportunities/11660) | [University of Wisconsin-Platteville](directory/WI/university-of-wisconsin-platteville-240462.md) | $1,000 | Dec 1, 2026 |
+| [Key Club Scholarship](https://msstate.academicworks.com/opportunities/95740) | [Mississippi State University](directory/MS/mississippi-state-university-176080.md) |  | Dec 1, 2026 |
+| [MIT Scholars](https://vt.academicworks.com/opportunities/66663) | [Virginia Polytechnic Institute and State University](directory/VA/virginia-polytechnic-institute-and-state-university-233921.md) | $2,000 | Dec 1, 2026 |
+| [Harolyn Atwater Torain Leadership Scholarship](https://www.usi.edu/financial-aid/manage-your-aid/scholarship-guidelines/harolyn-atwater-torain-leadership-scholarship) | [University of Southern Indiana](directory/IN/university-of-southern-indiana-151306.md) | $5,000 | Dec 1, 2026 |
+| [Ignatian Scholarship](https://www.loyno.edu/admissions/tuition-financial-aid/scholarships) | [Loyola University New Orleans](directory/LA/loyola-university-new-orleans-159656.md) |  | Dec 1, 2026 |
+| [Study Away/Study Abroad Endowment in the College of Education](https://jmu.academicworks.com/opportunities/16904) | [James Madison University](directory/VA/james-madison-university-232423.md) | $1,000 | Dec 1, 2026 |
+| [Tuition Exchange Scholarships at Member Institutions](https://sfs.temple.edu/financial-aid-types/scholarships/scholarship-opportunities-temple/new-incoming-students/tuition-exchange-scholarships) | [Temple University](directory/PA/temple-university-216339.md) |  | Dec 1, 2026 |
+| [Melanson, Philip H. Memorial Scholarship - Graduate](https://umassd.scholarships.ngwebsolutions.com/Scholarships/Search) | [University of Massachusetts-Dartmouth](directory/MA/university-of-massachusetts-dartmouth-167987.md) |  | Dec 1, 2026 |
+| [Southern Experience Scholarship](https://www.flsouthern.edu/admissions-and-aid/undergraduate/financial-aid/scholarships/southern-experience-scholarship.html) | [Florida Southern College](directory/FL/florida-southern-college-134079.md) | $2,000 | Dec 1, 2026 |
+| [3-Way Match Scholarship](https://catalog.swau.edu/3way-match-scholarship) | [Southwestern Adventist University](directory/TX/southwestern-adventist-university-228468.md) | $500 | Dec 1, 2026 |
+| [John Paul Jones Scholarship](https://uwm.academicworks.com/opportunities/24868) | [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) | $500 | Dec 1, 2026 |
+| [John R. Johnson Scholarship](https://uwm.academicworks.com/opportunities/25012) | [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) | $850 | Dec 1, 2026 |
+| [Traditional Student Merit Scholarships](https://www.msj.edu/tuition-aid/financial-aid-grants-loans-scholarships/scholarships/index.html) | [Mount St. Joseph University](directory/OH/mount-st-joseph-university-204200.md) |  | Dec 1, 2026 |
+| [Jesuit Community Scholarship](https://www.slu.edu/financial-aid/types-of-aid/scholarships.php) | [Saint Louis University](directory/MO/saint-louis-university-179159.md) | $5,000 | Dec 1, 2026 |
+| [Boren Awards](https://iris.wisc.edu/funding/students/boren/) | [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | $30,000 | Dec 1, 2026 |
+| [Entering Freshman Scholarships](https://www.utrgv.edu/scholarships/freshman-scholarships/index.htm) | [The University of Texas Rio Grande Valley](directory/TX/university-of-texas-rio-grande-valley-227368.md) |  | Dec 1, 2026 |
+| [Kate Neal Kinley Memorial Fellowship](https://faa.illinois.edu/research/research-funding-resources/kate-neal-kinley-memorial-fellowship/) | [University of Illinois Urbana-Champaign](directory/IL/university-of-illinois-urbana-champaign-145637.md) | $20,000 | Dec 1, 2026 |
+| [Provost's Scholarship](https://financialaid.utah.edu/types-of-aid/scholarships/freshman/provosts-scholarship.php) | [University of Utah](directory/UT/university-of-utah-230764.md) | $8,000 | Dec 1, 2026 |
+| [Look Twice, Save A Life Scholarship](https://www.uaa.alaska.edu/students/financial-aid/types-of-aid/scholarships/) | [University of Alaska Anchorage](directory/AK/university-of-alaska-anchorage-102553.md) |  | Dec 1, 2026 |
+| [Art major scholarships](https://www.bluffton.edu/art/scholarships/index.aspx) | [Bluffton University](directory/OH/bluffton-university-201371.md) | $2,000 | Dec 1, 2026 |
+| [Centenary United Methodist Church - Spring 2016](https://allegany.academicworks.com/opportunities/5416) | [Allegany College of Maryland](directory/MD/allegany-college-of-maryland-161688.md) | $750 | Dec 1, 2026 |
+| [Seminary Merit Scholarship](https://www.bethel.edu/seminary/financial-aid/types/scholarships/) | [Bethel University](directory/MN/bethel-university-173160.md) | $3,000 | Dec 1, 2026 |
+| [Spring NDSU Green and Gold](https://ndsu.academicworks.com/opportunities/39157) | [North Dakota State University-Main Campus](directory/ND/north-dakota-state-university-main-campus-200332.md) |  | Dec 1, 2026 |
+| [Heinz Ahlmeyer, Jr. Emergency Scholarship for Veterans and Returning Military](https://newpaltz.academicworks.com/opportunities/8411) | [State University of New York at New Paltz](directory/NY/state-university-of-new-york-at-new-paltz-196176.md) |  | Dec 1, 2026 |
+| [Education Abroad Grants](https://honors.uky.edu/opportunities/scholarships-grants-and-awards) | [University of Kentucky](directory/KY/university-of-kentucky-157085.md) | $2,000 | Dec 1, 2026 |
+| [COLA: Language and Culture in Santander Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) | [The University of Texas at Austin](directory/TX/university-of-texas-at-austin-228778.md) |  | Dec 1, 2026 |
+| [Atlantic's Annual Full-Tuition Award](https://atlanticactingschool.org/admissions/scholarships/) | [Atlantic Acting School](directory/NY/atlantic-acting-school-499866.md) | $4,000 | Dec 1, 2026 |
+| [Barbara Willey Endowment For International Studies Scholarship Fund](https://plymouth.academicworks.com/opportunities/5259) | [Plymouth State University](directory/NH/plymouth-state-university-183080.md) |  | Dec 1, 2026 |
+| [Insurance Providers - Look Twice, Save A Life Scholarship (Annual Scholarship)](https://www.mckendree.edu/offices/financial-aid/undergraduate/first-year/additional-scholarships.php) | [McKendree University](directory/IL/mckendree-university-147013.md) |  | Dec 1, 2026 |
+| [Academy (El Paso, Texas) or St. Mary's Academy (Denver, Colorado). Three scholarships](https://www.webster.edu/scholarship-applications.php) | [Webster University](directory/MO/webster-university-179894.md) | $15,000 | Dec 1, 2026 |
+| [ANSWER Scholarship](https://answerscholarship.org/) | [Central Piedmont Community College](directory/NC/central-piedmont-community-college-198260.md) | $5,500 | Dec 1, 2026 |
+| [AnBryce Scholarship](https://www.law.nyu.edu/financialaid/jdscholarships/anbryce) | [New York University](directory/NY/new-york-university-193900.md) | $600 | Dec 1, 2026 |
+| [Completing the Dream Scholarship](https://holmescc.edu/financial-aid/grants-scholarships-2/) | [Holmes Community College](directory/MS/holmes-community-college-175810.md) | $2,500 | Dec 1, 2026 |
+| [Sigrid Haugstad Woodward Thornby Student Teacher Scholarship](https://montana.academicworks.com/opportunities/28848) | [Montana State University](directory/MT/montana-state-university-180461.md) |  | Dec 1, 2026 |
+| [OI-Fort Ticonderoga Short-Term Visiting Fellowships](https://oieahc.wm.edu/fellowships/predoctoral/omohundro-institute-fort-ticonderoga-short-term-visiting-fellowships/) | [William & Mary](directory/VA/william-and-mary-231624.md) | $2,500 | Dec 1, 2026 |
+| [Matelich Scholarship](https://www.pugetsound.edu/student-financial-services-current-undergraduate-students/scholarships-grants/scholarships/incoming) | [University of Puget Sound](directory/WA/university-of-puget-sound-236328.md) |  | Dec 1, 2026 |
+| [Ecumenical Scholarship](https://utsnyc.edu/admissions/financial-aid/ecumenical-scholarship/) | [Union Theological Seminary in the City of New York](directory/NY/union-theological-seminary-in-the-city-of-new-york-196884.md) |  | Dec 1, 2026 |
+| [Presidential Fellows Scholarship](https://miamioh.edu/admission-aid/majors-minors-programs/honors-programs/presidential-fellows-program.html) | [Miami University-Oxford](directory/OH/miami-university-oxford-204024.md) |  | Dec 1, 2026 |
+| [Spring Bison Merit](https://ndsu.academicworks.com/opportunities/39162) | [North Dakota State University-Main Campus](directory/ND/north-dakota-state-university-main-campus-200332.md) |  | Dec 1, 2026 |
+| [Rural King Online Scholarship](https://eiu.academicworks.com/opportunities/21471) | [Eastern Illinois University](directory/IL/eastern-illinois-university-144892.md) | $2,000 | Dec 1, 2026 |
+| [Look Twice, Save A Life Scholarship](https://www.uaa.alaska.edu/students/financial-aid/types-of-aid/scholarships/index) | [University of Alaska System of Higher Education](directory/AK/university-of-alaska-system-of-higher-education-103529.md) |  | Dec 1, 2026 |
+| [Billiken Scholarship](https://www.slu.edu/financial-aid/types-of-aid/scholarships.php) | [Saint Louis University](directory/MO/saint-louis-university-179159.md) | $15,500 | Dec 1, 2026 |
 
 </details>
 
@@ -177,46 +177,46 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Timothy P O'Shaughnessy Foundation](https://timposhfoundation.org/) | Timothy P O'Shaughnessy Foundation |  | Nov 30, 2026 |
-| [Daniel J. and Robert E. Klein Scholarship](https://www.npmapestworld.org/content-pages/scholarships/daniel-j-and-robert-e-klein-scholarship/) | National Pest Management Association (NPMA) | $1,000 | Nov 30, 2026 |
-| [$1,500 Easy Scholarship: Offline Mode](https://dosomething.org/action/offline-mode) | DoSomething | $1,500 | Nov 30, 2026 |
-| [Dr. Juan Andrade Scholarship for Young Hispanic Leaders](https://www.bartlesvillescholars.org/scholarship-lookup) | Young Scholars of Bartlesville Inc | $1,000 | Nov 30, 2026 |
-| [Therapy.com Mental Health Scholarship](https://www.bartlesvillescholars.org/scholarship-lookup) | Young Scholars of Bartlesville Inc | $2,250 | Nov 30, 2026 |
-| [PNA Scholarships](https://pnamidsouth.org/pna-scholarship/) | Memphis & Shelby County Council on Aging Inc | $7,000 | Nov 30, 2026 |
-| [TCGIS Capstone Trip Scholarship](https://www.gaimn.org/scholarships) | Germanic-American Institute |  | Nov 30, 2026 |
-| [Cooke Foundation College Scholarship](https://cfcga.org/for-students/other-local-scholarships/) | Community Foundation of Central Georgia |  | Nov 30, 2026 |
-| Cheon Am Scholarship Foundation | Cheon Am Scholarship Foundation | $1,000 | Nov 30, 2026 |
-| Frye Family Foundation | Frye Family Foundation |  | Nov 30, 2026 |
-| [All-American Pest Control STEAM Trailblazer Scholarship](https://www.allamericanpestcontrol.com/steam-scholarship) | All-American Pest Control | $50,000 | Nov 30, 2026 |
-| [Rumba Meats USHLI Scholarship](https://www.bartlesvillescholars.org/scholarship-lookup) | Young Scholars of Bartlesville Inc | $1,000 | Nov 30, 2026 |
-| [Don Quijote Education Scholarship](https://pccf.gives/scholarships/) | Porter County Community Foundation Inc |  | Nov 30, 2026 |
-| [Emily and Hugh Kendrick Family Scholarship](https://www.npmapestworld.org/content-pages/scholarships/emily-and-hugh-kendrick-family-scholarship/) | National Pest Management Association (NPMA) | $1,000 | Nov 30, 2026 |
-| [Future Leadership Scholarship](https://www.jacksoncf.org/scholarships) | Jackson Community Foundation |  | Nov 30, 2026 |
-| [NTGCR Scholarships](https://www.ntgcr.com/scholarships) | National Tribal Gaming Commissioners Regulators | $2,500 | Nov 30, 2026 |
-| [PMI Minnesota Scholarship](https://www.pmi-mn.org/) | Project Management Institute | $2,500 | Nov 30, 2026 |
-| [Boster Bio Scholarship](https://www.kish.edu/admission-aid/paying/financial-aid/scholarships/) | Kishwaukee College Foundation | $1,000 | Nov 30, 2026 |
-| [PNA Scholarships for Post-Undergraduate Studies in Aging](https://pnamidsouth.org/pna-scholarship/) | Memphis & Shelby County Council on Aging Inc | $7,000 | Nov 30, 2026 |
-| [Wisconsin Roofing Contractors Association Scholarship](https://wrcaonline.org/scholarship/) | Wisconsin Roofing Contractors Association (WRCA) | $1,500 | Nov 30, 2026 |
-| [RehabSeekers Scholarship](https://www.kirkwood.edu/get-started/paying-for-college/scholarships/external-scholarships) | RehabSeekers | $2,000 | Nov 30, 2026 |
-| [John Galt Scholarship for Future Supply Chain Leaders](https://johngalt.com/scholarships) | John Galt Solutions | $10,000 | Nov 30, 2026 |
-| [Michele Hudson St. Patrick Preschool Scholarship](https://www.miamicountyfoundation.org/scholarships/current-scholarships) | Miami County Foundation |  | Nov 30, 2026 |
-| [Arrow Exterminators Endowed Scholarship](https://www.npmapestworld.org/content-pages/scholarships/arrow-exterminators-scholarship/) | Arrow Exterminators | $1,000 | Nov 30, 2026 |
-| Lincoln Foundation | Lincoln Foundation |  | Nov 30, 2026 |
-| [All-American Pest Control STEAM Trailblazer Scholarship](https://www.npmapestworld.org/content-pages/scholarships/all-american-pest-control-steam-trailblazer-scholarship/) | National Pest Management Association (NPMA) | $1,000 | Nov 30, 2026 |
-| Diamond Jubilee Fund of Ksb 232 Fam | Diamond Jubilee Fund of Ksb 232 Fam |  | Nov 30, 2026 |
-| [United States Based Academic Scholarships](https://isaca.secure-platform.com/2027awardrecipients/page/ISACAfoundation/aboutscholarships) | Information Systems Audit and Control Association Inc Group |  | Nov 30, 2026 |
-| [Space to Succeed Scholarship](https://thestoragecenter.com/self-storage/scholarship/) | The Storage Center | $8,500 | Nov 30, 2026 |
-| Miner Charitable Foundation Inc | Miner Charitable Foundation Inc |  | Nov 30, 2026 |
-| Charles G Berwind Foundation Inc | Charles G Berwind Foundation Inc |  | Nov 30, 2026 |
-| Miriam E Alsobrooks Educational Scholarship | Miriam E Alsobrooks Educational |  | Nov 30, 2026 |
-| [Shelly Leeke Law Firm Scholarship](https://www.accesslex.org/databank) | Shelly Leeke Law Firm, LLC |  | Nov 30, 2026 |
-| [American Welding Society Scholarship](https://www.kish.edu/admission-aid/paying/financial-aid/scholarships/) | Kishwaukee College Foundation |  | Nov 30, 2026 |
-| [Larry Wagenknecht Leadership Scholarship](https://michiganpharmacyfoundation.org/mpf-initiatives/scholarships/) | Michigan Pharmacy Foundation | $3,500 | Nov 30, 2026 |
-| [Safe Cycling Scholarship](https://felixgonzalezlaw.com/2026-safe-cycling-scholarship/) | Felix Gonzalez Law Firm | $1,000 | Nov 30, 2026 |
-| [Focused Driver Scholarship](https://www.lafrattalaw.com/2026-focused-driver-scholarship/) | La Fratta Law Firm | $1,000 | Nov 30, 2026 |
-| Korean Senior Citizens Association of San Fernando Valley Scholarship | Korean Senior Citizens Association of San Fernando Valley |  | Nov 30, 2026 |
-| [Joe Thomas Endowed Scholarship](https://www.npmapestworld.org/content-pages/scholarships/joe-thomas-scholarship/) | National Pest Management Association (NPMA) | $1,000 | Nov 30, 2026 |
-| [Andrew Flusche Scholarship Contest](https://www.andrewflusche.com/scholarship/) | Andrew Flusche, PLC | $500 | Nov 30, 2026 |
+| [Breeder's Choice Gelbvieh Bull Futurity Scholarship](https://gelbvieh.org/juniors/scholarships) | American Gelbvieh Foundation | $1,000 | Dec 1, 2026 |
+| [FAEMSE EMT and Paramedic Scholarship](https://www.faemsefoundation.org/index.html) | Florida Association of EMS Educators Foundation | $500 | Dec 1, 2026 |
+| [Ronald V. Dellums Memorial SMART Scholarship](https://www.smartscholarship.org/smart?id=kb_article&sys_id=5eb87d811b1f6d504e7ba820f54bcbf7) | United States Department of Defense (DoD) | $46,000 | Dec 1, 2026 |
+| [Glick-Zedak Scholarship](https://www.akroncf.org/students/) | Akron Community Foundation |  | Dec 1, 2026 |
+| [Presidential Scholarship](https://www.neiu.edu/financial-aid/university-and-private-scholarship-opportunities) | Northeastern Illinois University Foundation | $60,000 | Dec 1, 2026 |
+| Phyllis J Mcguire Charitable Foundation | Phyllis J Mcguire Charitable Foundation |  | Dec 1, 2026 |
+| [Out-of-state and international freshman merit scholarships](https://admissions.ku.edu/afford/scholarships) | University of Kansas Center for Research Inc | $64,000 | Dec 1, 2026 |
+| [Military Child of the Year Award](https://operationhomefront.org/military-child-of-the-year/) | Operation Homefront | $10,000 | Dec 1, 2026 |
+| [Mary Szczepanski "Never Give Up" Scholarship Program](https://msscholarship.org/) | Mary J. Szczepanski MS Scholarship Foundation | $500 | Dec 1, 2026 |
+| [Alpha Delta Kappa Xi Education Scholarship](https://cfnil.org/students/scholarships) | Community Foundation of Northern Illinois |  | Dec 1, 2026 |
+| [K-State Salina Competitive Scholarships](https://www.communityfoundation.us/scholarships-other-opportunities.cfm) | The Community Foundation of Dickinson County Inc |  | Dec 1, 2026 |
+| [Rudd Scholarship](https://www.emporia.edu/admissions-costs/admissions-and-costs/scholarships/rudd-scholarship/) | Emporia State University Foundation |  | Dec 1, 2026 |
+| [San Diego Chapter Antique Airplane Association Maintenance Training Scholarship](https://www.aaasdc.org/scholarship-program-info.html) | Antique Airplane Association-San Diego Chapter |  | Dec 1, 2026 |
+| William G Davis Charitable Trust # -7 | William G Davis Charitable Trust # -7 |  | Dec 1, 2026 |
+| [BigFuture Scholarships Official Rules](https://bigfuture.collegeboard.org/pay-for-college/bigfuture-scholarships/official-rules-class-2027) | College Board | $40,000 | Dec 1, 2026 |
+| [Ron Brown Scholarship](https://www.bartlesvillescholars.org/scholarship-lookup) | Young Scholars of Bartlesville Inc | $10,000 | Dec 1, 2026 |
+| [RRLC Scholarships](https://www.rrlc.net/copy-of-about) | Redwood Region Logging Conference | $1,000 | Dec 1, 2026 |
+| [Gerstenkorn Scholarship](https://bartlesvillecf.org/scholarships/gerstenkorn-scholarship/) | Young Scholars of Bartlesville Inc | $5,000 | Dec 1, 2026 |
+| [Shining STAR Scholarship](https://gostar.org/scholarships/) | South Texas Agricultural Roundup |  | Dec 1, 2026 |
+| [Einar and Eva Lund Haugen Memorial Scholarship](https://scandinavianstudy.org/awards-fellowships/haugen-scholarship/) | Norwegian-American Historical Society | $3,000 | Dec 1, 2026 |
+| [Realtor® Member Scholarships](https://gmaronline.com/scholarships) | Greater Metropolitan Assoc of Realtors |  | Dec 1, 2026 |
+| [Barbara Lotze Scholarship](https://www.aapt.org/Programs/grants/lotze.cfm) | American Association of Physics Teachers (AAPT) | $3,000 | Dec 1, 2026 |
+| [Eastern Area Links Finish Line Scholarship](https://tmcf.org/open-scholarships/2026-2027-tmcf-eastern-area-links-finish-line-scholarship/) | TMCF \| Eastern Area Links | $1,500 | Dec 1, 2026 |
+| [Hanlon Family Scholarship Fund](https://www.akroncf.org/students/) | Akron Community Foundation |  | Dec 1, 2026 |
+| [Kansas City Scholarship Program](https://thenextstepstl.org/scholarships/kc/) | The Next Step |  | Dec 1, 2026 |
+| [Leandro Rizzuto Scholarship](https://columbuscitizens.org/scholarships/leandro-rizzuto-scholarship/) | Columbus Citizens Foundation |  | Dec 1, 2026 |
+| The Ralph and Donna Korte Family Charitable Foundation | The Ralph and Donna Korte Family Charitable Foundation |  | Dec 1, 2026 |
+| Mcdavid Foundation | Mcdavid Foundation |  | Dec 1, 2026 |
+| Harris Raymond J Pers Scholarship | Harris Raymond J Pers |  | Dec 1, 2026 |
+| Alfred J Loser Memorial Scholarship Fund | Alfred J Loser Memorial Scholarship Fund |  | Dec 1, 2026 |
+| [Thomas B. McDowell Memorial Scholarship](https://cfsga.net/our-scholarships/) | Community Foundation of South Georgia Inc |  | Dec 1, 2026 |
+| [Educational Scholarships](https://paoes.org/scholarships/) | Grand Chapter of Pennsylvania Order of the Eastern Star Inc |  | Dec 1, 2026 |
+| [Jim Gulmi Genesco Employee Scholarship Fund (USA)](https://www.cfmt.org/scholarships/genesco-scholarship-fund/) | Community Foundation of Middle Tennessee |  | Dec 1, 2026 |
+| [Educational Scholarships Purpose](https://www.wshja.org/scholarships) | Washington State Hunters & Jumpers Association | $750 | Dec 1, 2026 |
+| [Secondary Success and Beyond Scholarship](https://cfnil.org/students/scholarships/secondary-success-and-beyond-scholarship) | Community Foundation of Northern Illinois |  | Dec 1, 2026 |
+| [Golden Apple Scholars](https://www.goldenapple.org/apply) | Golden Apple | $23,000 | Dec 1, 2026 |
+| Phil and Susan Smith Family Foundation Inc | Phil and Susan Smith Family Foundation Inc |  | Dec 1, 2026 |
+| [Nursing Student Scholarship](https://www.courseyenterprises.com/scholarships) | Coursey Enterprises | $250 | Dec 1, 2026 |
+| [TMCF Gap Completion Scholarships](https://langston.edu/popups/open-scholarships/) | TMCF |  | Dec 1, 2026 |
+| [Dian and Harlan Stai Honors Access Scholarship](https://www.sallie.com/scholarships/scholly/dian-and-harlan-stai-honors-access-scholarship) | Nitro | $2,000 | Dec 1, 2026 |
 
 [All 32,984 open to any school →](directory/any-school.md)
 
@@ -238,14 +238,14 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Southern Illinois University-Carbondale](directory/IL/southern-illinois-university-carbondale-149222.md) | IL | 997 |
 | [University of Missouri-Kansas City](directory/MO/university-of-missouri-kansas-city-178402.md) | MO | 910 |
 | [Calvin University](directory/MI/calvin-university-169080.md) | MI | 885 |
-| [California State University-Fresno](directory/CA/california-state-university-fresno-110556.md) | CA | 851 |
+| [California State University-Fresno](directory/CA/california-state-university-fresno-110556.md) | CA | 850 |
 | [University of Arkansas](directory/AR/university-of-arkansas-106397.md) | AR | 745 |
 | [Sam Houston State University](directory/TX/sam-houston-state-university-227881.md) | TX | 742 |
 | [George Washington University](directory/DC/george-washington-university-131469.md) | DC | 729 |
 | [University of Nebraska at Omaha](directory/NE/university-of-nebraska-at-omaha-181394.md) | NE | 710 |
 | [California State University-Sacramento](directory/CA/california-state-university-sacramento-110617.md) | CA | 698 |
 | [University of Northern Colorado](directory/CO/university-of-northern-colorado-127741.md) | CO | 688 |
-| [Florida State University](directory/FL/florida-state-university-134097.md) | FL | 666 |
+| [Florida State University](directory/FL/florida-state-university-134097.md) | FL | 665 |
 | [University of Central Missouri](directory/MO/university-of-central-missouri-176965.md) | MO | 661 |
 | [Texas Woman's University](directory/TX/texas-woman-s-university-229179.md) | TX | 615 |
 | [Eastern Illinois University](directory/IL/eastern-illinois-university-144892.md) | IL | 592 |
@@ -259,7 +259,7 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Arkansas State University](directory/AR/arkansas-state-university-106458.md) | AR | 456 |
 | [Montgomery College](directory/MD/montgomery-college-163426.md) | MD | 453 |
 | [Radford University](directory/VA/radford-university-233277.md) | VA | 453 |
-| [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | WI | 429 |
+| [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | WI | 426 |
 | [Frostburg State University](directory/MD/frostburg-state-university-162584.md) | MD | 419 |
 | [East Central University](directory/OK/east-central-university-207041.md) | OK | 417 |
 | [State University of New York at Cortland](directory/NY/state-university-of-new-york-at-cortland-196149.md) | NY | 411 |
@@ -284,7 +284,7 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Montana State University Billings](directory/MT/montana-state-university-billings-180179.md) | MT | 266 |
 | [Southeastern Oklahoma State University](directory/OK/southeastern-oklahoma-state-university-207847.md) | OK | 262 |
 | [SUNY College of Technology at Canton](directory/NY/suny-college-of-technology-at-canton-196015.md) | NY | 259 |
-| [Salisbury University](directory/MD/salisbury-university-163851.md) | MD | 246 |
+| [Salisbury University](directory/MD/salisbury-university-163851.md) | MD | 245 |
 | [Stockton University](directory/NJ/stockton-university-186876.md) | NJ | 237 |
 | [Hagerstown Community College](directory/MD/hagerstown-community-college-162690.md) | MD | 232 |
 

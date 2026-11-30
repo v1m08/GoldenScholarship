@@ -1,12 +1,11 @@
 # Olivet Nazarene University scholarships
 
-Bourbonnais, IL · 1 open · 547 with no date listed · 0 closed (not shown)
+Bourbonnais, IL · 0 open · 547 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/olivet-nazarene-university-147828)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Leadership Scholarship](https://www.olivet.edu/leadership-scholarship/) |  | Nov 29, 2026 |
 | [A002 - The Lois Ann Allen Scholarship](https://olivet.academicworks.com/opportunities/5203) |  | not listed |
 | [A004 - The Alumni Scholarship](https://olivet.academicworks.com/opportunities/4908) |  | not listed |
 | [A005 - The Fernando G. and Mildred Alvarez Scholarship](https://olivet.academicworks.com/opportunities/4863) |  | not listed |

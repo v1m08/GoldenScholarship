@@ -1,12 +1,11 @@
 # Michigan State University scholarships
 
-East Lansing, MI · 5 open · 101 with no date listed · 1 closed (not shown)
+East Lansing, MI · 4 open · 101 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/michigan-state-university-171100)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Schaberg Entrepreneurship Scholar Program FY27 A21610](https://msu.academicworks.com/opportunities/59443) | $2,500 | Nov 29, 2026 |
 | [Leinweber Software Scholars](https://msu.academicworks.com/opportunities/57467) | $7,000 | Mar 1, 2027 |
 | [Levy Scholarship for Study in Israel](https://jsp.msu.edu/levy-scholarship/) | $500 | Mar 15, 2027 |
 | [Honors Distinction Scholarship regulations](https://admissions.msu.edu/cost-aid/scholarships/first-year/high-achieving/scholarship-regulations) | $20,000 | May 1, 2027 |

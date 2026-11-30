@@ -1,12 +1,11 @@
 # California State University-Fresno scholarships
 
-Fresno, CA · 851 open · 0 with no date listed · 1 closed (not shown)
+Fresno, CA · 850 open · 0 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/california-state-university-fresno-110556)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [William Dienstein Library Work Scholarship](https://fresnostate.academicworks.com/opportunities/32565) |  | Nov 29, 2026 |
 | [Craig School of Business Scholars Program](https://fresnostate.academicworks.com/opportunities/33537) | $6,300 | Jan 15, 2027 |
 | [Lyles College of Engineering Honors Scholarship](https://fresnostate.academicworks.com/opportunities/33524) | $30,294 | Jan 15, 2027 |
 | [ABC30 Journalism Scholarship](https://fresnostate.academicworks.com/opportunities/33411) |  | Mar 2, 2027 |

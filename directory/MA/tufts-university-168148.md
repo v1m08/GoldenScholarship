@@ -1,12 +1,11 @@
 # Tufts University scholarships
 
-Medford, MA · 2 open · 41 with no date listed · 1 closed (not shown)
+Medford, MA · 1 open · 41 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/tufts-university-168148)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Astronaut Scholarship](https://students.tufts.edu/academic-advising-and-undergraduate-studies/scholarship-and-research/prestigious-nationally-competitive-awards) |  | Nov 29, 2026 |
 | [Anne E. Borghesani Memorial Prize](https://as.tufts.edu/ir/research-scholarship/funding-opportunities/anne-e-borghesani-memorial-prize) | $1,000–$3,000 | Feb 14, 2027 |
 | [Albert H. Imlah European History Prize](https://students.tufts.edu/group/46/content/1796) |  | not listed |
 | [Art and Art History Prize](https://students.tufts.edu/group/46/content/1796) |  | not listed |

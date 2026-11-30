@@ -1,14 +1,11 @@
 # University of Wisconsin-Madison scholarships
 
-Madison, WI · 429 open · 67 with no date listed · 501 closed (not shown)
+Madison, WI · 426 open · 67 with no date listed · 504 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-wisconsin-madison-240444)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [L&S Honors Conference Travel Grant](https://wisc.academicworks.com/opportunities/106390) | $500 | Nov 29, 2026 |
-| [Student Research Grants Competition - Conference Presentation Funds](https://wisc.academicworks.com/opportunities/114641) | $600–$1,500 | Nov 29, 2026 |
-| [Student Research Grants Competition - Research Travel Funds](https://wisc.academicworks.com/opportunities/114643) | $600–$1,500 | Nov 29, 2026 |
 | [Dr. Robert M. and Alice K. Senty Enhancement Fund - CPC](https://wisc.academicworks.com/opportunities/107642) |  | Nov 30, 2026 |
 | [Wayne Pferdehirt Memorial Scholarship](https://wisc.academicworks.com/opportunities/114564) | $2,600 | Nov 30, 2026 |
 | [Wisconsin 4-H Horse Association Scholarship](https://4h.extension.wisc.edu/opportunities/wisconsin-4-h-scholarships/) |  | Nov 30, 2026 |

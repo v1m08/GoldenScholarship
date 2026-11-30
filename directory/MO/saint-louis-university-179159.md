@@ -1,12 +1,11 @@
 # Saint Louis University scholarships
 
-Saint Louis, MO · 24 open · 29 with no date listed · 8 closed (not shown)
+Saint Louis, MO · 23 open · 29 with no date listed · 9 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/saint-louis-university-179159)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Dan Kelly Memorial Scholarship](https://slu.academicworks.com/opportunities/23297) | $1,500 | Nov 29, 2026 |
 | [DCHS Cura Student Scholarship](https://slu.academicworks.com/opportunities/23299) |  | Nov 30, 2026 |
 | [Larry and Brenda Thompson Graduate Scholarship](https://slu.academicworks.com/opportunities/23053) | $12,500 | Nov 30, 2026 |
 | [Billiken Scholarship](https://www.slu.edu/financial-aid/types-of-aid/scholarships.php) | $15,500 | Dec 1, 2026 |

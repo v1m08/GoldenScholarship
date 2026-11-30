@@ -1,30 +1,11 @@
 # Florida International University scholarships
 
-Miami, FL · 60 open · 27 with no date listed · 6 closed (not shown)
+Miami, FL · 41 open · 27 with no date listed · 25 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/florida-international-university-133951)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [CSCMP & Master in Logistics & Supply Chain Management Program Scholarship](https://fiu.academicworks.com/opportunities/22824) | $5,000 | Nov 29, 2026 |
-| [Dennis P. Murphy Scholarship](https://fiu.academicworks.com/opportunities/22978) | $1,000 | Nov 29, 2026 |
-| [Doctorate in Business Administration (DBA) Program Scholarship](https://fiu.academicworks.com/opportunities/22801) | $5,000 | Nov 29, 2026 |
-| [Healthcare MBA Academic Affairs Program Scholarship](https://fiu.academicworks.com/opportunities/22819) | $12,000 | Nov 29, 2026 |
-| [Janine Ella Ackerman Scholarship](https://fiu.academicworks.com/opportunities/22060) | $1,500 | Nov 29, 2026 |
-| [Master of International Business Program Scholarship](https://fiu.academicworks.com/opportunities/22799) | $5,000 | Nov 29, 2026 |
-| [Master of Science in Finance- Academic Affairs Program Scholarship](https://fiu.academicworks.com/opportunities/22813) | $5,000 | Nov 29, 2026 |
-| [Master of Science in Human Resources Online-Academic Affairs Program Scholarship](https://fiu.academicworks.com/opportunities/22815) | $5,000 | Nov 29, 2026 |
-| [Master of Science in Information Systems-Academic Affairs Program Scholarship](https://fiu.academicworks.com/opportunities/22821) | $3,500 | Nov 29, 2026 |
-| [Master of Science in International Real Estate Scholarships](https://business.fiu.edu/academics/graduate/international-real-estate/scholarships/index.html) | $7,500 | Nov 29, 2026 |
-| [Master of Science in International Real Estate-Academic Affairs Program Scholarship](https://fiu.academicworks.com/opportunities/22817) | $5,000 | Nov 29, 2026 |
-| [Master of Science in Logistics & SCM (Online) Scholarships](https://business.fiu.edu/academics/graduate/logistics-and-supply-chain-management-online/scholarships/index.html) | $5,000 | Nov 29, 2026 |
-| [Master of Science in Logistics & Supply Chain Management -Academic Affairs Program Scholarship](https://fiu.academicworks.com/opportunities/22809) | $5,000 | Nov 29, 2026 |
-| [Master of Science in Marketing Academic Affairs Program Scholarship](https://fiu.academicworks.com/opportunities/22811) | $5,000 | Nov 29, 2026 |
-| [MBA in Cybersecurity Risk Management Online Program Scholarship](https://fiu.academicworks.com/opportunities/22807) | $5,000 | Nov 29, 2026 |
-| [Michael E. Hurst Scholarship](https://fiu.academicworks.com/opportunities/22976) |  | Nov 29, 2026 |
-| [Nicole & Richard Brilliant Scholarship](https://fiu.academicworks.com/opportunities/22974) |  | Nov 29, 2026 |
-| [Professional MBA Flex Program -Academic Affairs Scholarship](https://fiu.academicworks.com/opportunities/22791) | $8,000 | Nov 29, 2026 |
-| [Professional MBA Online Academic Affairs Program Scholarship](https://fiu.academicworks.com/opportunities/22803) | $5,000 | Nov 29, 2026 |
 | [3M First Generation Scholarship](https://fiu.academicworks.com/opportunities/22953) |  | Nov 30, 2026 |
 | [Alexa M. Duran Memorial First Generation Scholarship](https://fiu.academicworks.com/opportunities/22903) |  | Nov 30, 2026 |
 | [Assurant Group Scholarship](https://fiu.academicworks.com/opportunities/22941) | $1,000 | Nov 30, 2026 |

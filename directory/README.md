@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 48,989 scholarships open now · updated Nov 29, 2026
+2,258 schools · 48,956 scholarships open now · updated Nov 30, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
@@ -137,7 +137,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [California State University-Fresno](CA/california-state-university-fresno-110556.md) | 851 | 0 |
+| [California State University-Fresno](CA/california-state-university-fresno-110556.md) | 850 | 0 |
 | [California State University-Sacramento](CA/california-state-university-sacramento-110617.md) | 698 | 3 |
 | [San Mateo County Community College District Office](CA/san-mateo-county-community-college-district-office-122782.md) | 495 | 0 |
 | [Glendale Community College](CA/glendale-community-college-115001.md) | 351 | 3 |
@@ -145,7 +145,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Western University of Health Sciences](CA/western-university-of-health-sciences-112525.md) | 218 | 1 |
 | [Contra Costa College](CA/contra-costa-college-112826.md) | 96 | 0 |
 | [Diablo Valley College](CA/diablo-valley-college-113634.md) | 92 | 0 |
-| [University of California-Los Angeles](CA/university-of-california-los-angeles-110662.md) | 49 | 809 |
+| [University of California-Los Angeles](CA/university-of-california-los-angeles-110662.md) | 48 | 809 |
 | [Los Medanos College](CA/los-medanos-college-117894.md) | 32 | 0 |
 | [San Francisco State University](CA/san-francisco-state-university-122597.md) | 25 | 44 |
 | [Biola University](CA/biola-university-110097.md) | 21 | 157 |
@@ -403,9 +403,9 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Florida State University](FL/florida-state-university-134097.md) | 666 | 37 |
+| [Florida State University](FL/florida-state-university-134097.md) | 665 | 37 |
 | [Eastern Florida State College](FL/eastern-florida-state-college-132693.md) | 230 | 23 |
-| [Florida International University](FL/florida-international-university-133951.md) | 60 | 27 |
+| [Florida International University](FL/florida-international-university-133951.md) | 41 | 27 |
 | [University of Florida](FL/university-of-florida-134130.md) | 16 | 85 |
 | [Florida Atlantic University](FL/florida-atlantic-university-133669.md) | 12 | 51 |
 | [University of West Florida](FL/university-of-west-florida-138354.md) | 10 | 39 |
@@ -417,9 +417,9 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Rollins College](FL/rollins-college-136950.md) | 5 | 19 |
 | [Florida Polytechnic University](FL/florida-polytechnic-university-482936.md) | 4 | 6 |
 | [Florida Southern College](FL/florida-southern-college-134079.md) | 4 | 27 |
-| [The College of the Florida Keys](FL/college-of-the-florida-keys-133960.md) | 4 | 11 |
 | [University of Central Florida](FL/university-of-central-florida-132903.md) | 4 | 26 |
 | [Florida Institute of Technology](FL/florida-institute-of-technology-133881.md) | 3 | 13 |
+| [The College of the Florida Keys](FL/college-of-the-florida-keys-133960.md) | 3 | 11 |
 | [Barry University](FL/barry-university-132471.md) | 2 | 17 |
 | [Jacksonville University](FL/jacksonville-university-134945.md) | 2 | 13 |
 | [The University of Tampa](FL/university-of-tampa-137847.md) | 2 | 5 |
@@ -645,10 +645,10 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Western Illinois University](IL/western-illinois-university-149772.md) | 12 | 3 |
 | [Loyola University Chicago](IL/loyola-university-chicago-146719.md) | 10 | 40 |
 | [Lake Forest College](IL/lake-forest-college-146481.md) | 9 | 17 |
-| [Northwestern University](IL/northwestern-university-147767.md) | 9 | 9 |
 | [University of Illinois Urbana-Champaign](IL/university-of-illinois-urbana-champaign-145637.md) | 8 | 79 |
 | [Dominican University](IL/dominican-university-148496.md) | 7 | 10 |
 | [Illinois State University](IL/illinois-state-university-145813.md) | 7 | 85 |
+| [Northwestern University](IL/northwestern-university-147767.md) | 7 | 9 |
 | [Aurora University](IL/aurora-university-143118.md) | 6 | 10 |
 | [Illinois Institute of Technology](IL/illinois-institute-of-technology-145725.md) | 6 | 12 |
 | [College of Lake County](IL/college-of-lake-county-146472.md) | 5 | 1 |
@@ -686,7 +686,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Meadville Theological School of Lombard College](IL/meadville-theological-school-of-lombard-college-147031.md) | 1 | 2 |
 | [Moraine Valley Community College](IL/moraine-valley-community-college-147378.md) | 1 | 0 |
 | [National Louis University](IL/national-louis-university-147536.md) | 1 | 5 |
-| [Olivet Nazarene University](IL/olivet-nazarene-university-147828.md) | 1 | 547 |
 | [Rock Valley College](IL/rock-valley-college-148380.md) | 1 | 206 |
 | [Spertus College](IL/spertus-college-148982.md) | 1 | 3 |
 | [St. John's College-Department of Nursing](IL/st-john-s-college-department-of-nursing-148593.md) | 1 | 2 |
@@ -719,6 +718,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [North Central College](IL/north-central-college-147660.md) | 0 | 1 |
 | [Northern Baptist Theological Seminary](IL/northern-baptist-theological-seminary-147697.md) | 0 | 3 |
 | [Oakton College](IL/oakton-college-147800.md) | 0 | 192 |
+| [Olivet Nazarene University](IL/olivet-nazarene-university-147828.md) | 0 | 547 |
 | [Parkland College](IL/parkland-college-147916.md) | 0 | 1 |
 | [Principia College](IL/principia-college-148016.md) | 0 | 7 |
 | [Rend Lake College](IL/rend-lake-college-148256.md) | 0 | 1 |
@@ -930,7 +930,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Lasell University](MA/lasell-university-166391.md) | 2 | 31 |
 | [Quinsigamond Community College](MA/quinsigamond-community-college-167534.md) | 2 | 42 |
 | [Simmons University](MA/simmons-university-167783.md) | 2 | 23 |
-| [Tufts University](MA/tufts-university-168148.md) | 2 | 41 |
 | [University of Massachusetts-Lowell](MA/university-of-massachusetts-lowell-166513.md) | 2 | 460 |
 | [Assumption University](MA/assumption-university-164562.md) | 1 | 16 |
 | [Berklee College of Music](MA/berklee-college-of-music-164748.md) | 1 | 6 |
@@ -942,6 +941,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [North Shore Community College](MA/north-shore-community-college-167312.md) | 1 | 1 |
 | [Northern Essex Community College](MA/northern-essex-community-college-167376.md) | 1 | 1 |
 | [Quincy College](MA/quincy-college-167525.md) | 1 | 5 |
+| [Tufts University](MA/tufts-university-168148.md) | 1 | 41 |
 | [University of Massachusetts-Boston](MA/university-of-massachusetts-boston-166638.md) | 1 | 2 |
 | [Wheaton College (Massachusetts)](MA/wheaton-college-massachusetts-168281.md) | 1 | 11 |
 | [William James College](MA/william-james-college-166717.md) | 1 | 8 |
@@ -986,7 +986,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Montgomery College](MD/montgomery-college-163426.md) | 453 | 5 |
 | [Frostburg State University](MD/frostburg-state-university-162584.md) | 419 | 1 |
 | [Allegany College of Maryland](MD/allegany-college-of-maryland-161688.md) | 342 | 56 |
-| [Salisbury University](MD/salisbury-university-163851.md) | 246 | 8 |
+| [Salisbury University](MD/salisbury-university-163851.md) | 245 | 8 |
 | [Hagerstown Community College](MD/hagerstown-community-college-162690.md) | 232 | 11 |
 | [Cecil College](MD/cecil-college-162104.md) | 158 | 0 |
 | [College of Southern Maryland](MD/college-of-southern-maryland-162122.md) | 88 | 2 |
@@ -1074,11 +1074,11 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Western Michigan University](MI/western-michigan-university-172699.md) | 11 | 18 |
 | [Central Michigan University](MI/central-michigan-university-169248.md) | 7 | 123 |
 | [Andrews University](MI/andrews-university-168740.md) | 5 | 9 |
-| [Michigan State University](MI/michigan-state-university-171100.md) | 5 | 101 |
 | [Oakland University](MI/oakland-university-171571.md) | 5 | 13 |
 | [Washtenaw Community College](MI/washtenaw-community-college-172617.md) | 5 | 2 |
 | [Davenport University](MI/davenport-university-169479.md) | 4 | 4 |
 | [Hillsdale College](MI/hillsdale-college-170286.md) | 4 | 2 |
+| [Michigan State University](MI/michigan-state-university-171100.md) | 4 | 101 |
 | [Bay de Noc Community College](MI/bay-de-noc-community-college-168883.md) | 3 | 0 |
 | [Glen Oaks Community College](MI/glen-oaks-community-college-169974.md) | 3 | 4 |
 | [Grand Valley State University](MI/grand-valley-state-university-170082.md) | 3 | 7 |
@@ -1201,7 +1201,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Missouri Southern State University](MO/missouri-southern-state-university-178341.md) | 353 | 21 |
 | [Saint Louis Community College](MO/saint-louis-community-college-179308.md) | 126 | 2 |
 | [State Fair Community College](MO/state-fair-community-college-179539.md) | 97 | 0 |
-| [Saint Louis University](MO/saint-louis-university-179159.md) | 24 | 29 |
+| [Saint Louis University](MO/saint-louis-university-179159.md) | 23 | 29 |
 | [Concordia Seminary](MO/concordia-seminary-177092.md) | 14 | 8 |
 | [Bolivar Technical College](MO/bolivar-technical-college-490203.md) | 12 | 12 |
 | [Midwestern Baptist Theological Seminary](MO/midwestern-baptist-theological-seminary-178208.md) | 11 | 17 |
@@ -2469,7 +2469,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | --- | ---: | ---: |
 | [University of Wisconsin-Milwaukee](WI/university-of-wisconsin-milwaukee-240453.md) | 1,066 | 19 |
 | [University of Wisconsin-Platteville](WI/university-of-wisconsin-platteville-240462.md) | 562 | 6 |
-| [University of Wisconsin-Madison](WI/university-of-wisconsin-madison-240444.md) | 429 | 67 |
+| [University of Wisconsin-Madison](WI/university-of-wisconsin-madison-240444.md) | 426 | 67 |
 | [University of Wisconsin-River Falls](WI/university-of-wisconsin-river-falls-240471.md) | 384 | 0 |
 | [Waukesha County Technical College](WI/waukesha-county-technical-college-240125.md) | 77 | 0 |
 | [University of Wisconsin-Superior](WI/university-of-wisconsin-superior-240426.md) | 62 | 19 |

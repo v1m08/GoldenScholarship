@@ -1,12 +1,11 @@
 # University of California-Los Angeles scholarships
 
-Los Angeles, CA · 49 open · 809 with no date listed · 64 closed (not shown)
+Los Angeles, CA · 48 open · 809 with no date listed · 65 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-california-los-angeles-110662)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Dr. No-Hee Park Award for Excellence](https://ucla.academicworks.com/opportunities/129202) |  | Nov 29, 2026 |
 | [Vlahakis-Hanks Undergraduate Scholarship](https://ucla.academicworks.com/opportunities/132240) | $3,000 | Dec 15, 2026 |
 | [Alfred and Frances Escherich Endowed Scholarship](https://ucla.academicworks.com/opportunities/130541) | $4,500 | Jan 11, 2027 |
 | [Alpha Zeta Theta Xi Barman Scholarship](https://ucla.academicworks.com/opportunities/130486) | $5,000 | Jan 11, 2027 |
