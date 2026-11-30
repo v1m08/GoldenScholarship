@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Bricolage_Grotesque, IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
+import generated from "@/generated/index.json";
 import { site } from "@/lib/config";
 import "./globals.css";
 
@@ -8,11 +9,19 @@ const display = Bricolage_Grotesque({ variable: "--font-display-face", subsets: 
 const body = IBM_Plex_Sans({ variable: "--font-body-face", subsets: ["latin"], weight: ["400", "500", "600"] });
 const mono = IBM_Plex_Mono({ variable: "--font-mono-face", subsets: ["latin"], weight: ["400", "500"] });
 
+// How many scholarships we hold, rounded down so the claim stays true between
+// daily updates: 147,267 reads "145,000+".
+const count = `${(Math.floor(generated.stats.total / 5000) * 5000).toLocaleString("en-US")}+`;
+
+// What a search result shows. The title stays under 60 characters and the
+// description under 160, which is about where Google cuts them off.
+const title = `${site.name}: One of the Largest Scholarship Databases`;
+const description = `Filter ${count} scholarships to find your perfect fit: by college, state, major, GPA, year and deadline. Free, no account needed, with direct links to apply.`;
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.name}: the scholarships worth applying to, no account needed`, template: `%s | ${site.name}` },
-  description:
-    "Scholarships offered by your own college, plus thousands from foundations that are open to any school, in one list with deadlines and direct links. No account needed. Pick your school to see what is there.",
+  title: { default: title, template: `%s | ${site.name}` },
+  description,
   applicationName: site.name,
   openGraph: { type: "website", siteName: site.name, locale: "en_US" },
   twitter: { card: "summary_large_image" },
@@ -55,8 +64,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               "@type": "WebSite",
               name: site.name,
               url: site.url,
-              description:
-                "A free, no-signup directory of the scholarships US colleges give to their own students, plus scholarships open to any school. Every listing links to its official page.",
+              alternateName: ["Golden Scholarship", "goldenscholarship.com"],
+              description: `One of the largest free scholarship databases: ${count} scholarships from US colleges and foundations, with filters for college, state, major, GPA, year and deadline. No account needed. Every listing links to its official page.`,
               publisher: { "@type": "Organization", name: site.name, url: site.url },
             }),
           }}
