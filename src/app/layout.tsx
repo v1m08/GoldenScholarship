@@ -15,7 +15,7 @@ const count = `${(Math.floor(generated.stats.total / 5000) * 5000).toLocaleStrin
 
 // What a search result shows. The title stays under 60 characters and the
 // description under 160, which is about where Google cuts them off.
-const title = `${site.name}: One of the Largest Scholarship Databases`;
+const title = "The Largest Scholarship Database";
 const description = `Filter ${count} scholarships to find your perfect fit: by college, state, major, GPA, year and deadline. Free, no account needed, with direct links to apply.`;
 
 export const metadata: Metadata = {
@@ -65,7 +65,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               name: site.name,
               url: site.url,
               alternateName: ["Golden Scholarship", "goldenscholarship.com"],
-              description: `One of the largest free scholarship databases: ${count} scholarships from US colleges and foundations, with filters for college, state, major, GPA, year and deadline. No account needed. Every listing links to its official page.`,
+              description: `The largest free scholarship database: ${count} scholarships from US colleges and foundations, with filters for college, state, major, GPA, year and deadline. No account needed. Every listing links to its official page.`,
               publisher: { "@type": "Organization", name: site.name, url: site.url },
             }),
           }}
