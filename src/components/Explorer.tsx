@@ -931,6 +931,10 @@ export function Explorer({
           const isSaved = savedIds.includes(s.id);
           // Where the school's own scholarships end and the any-school ones begin.
           const divides = Boolean(s.any) && !data.rows[i - 1]?.any;
+          // Where the ones to apply to right away end and the ones with a requirement begin.
+          const before = data.rows[i - 1];
+          const catches =
+            deferred.sort !== "amount" && s.needs.length > 0 && before !== undefined && before.needs.length === 0 && Boolean(before.any) === Boolean(s.any);
           return (
             <Fragment key={s.id}>
             {divides && (
@@ -941,6 +945,13 @@ export function Explorer({
                 {i === 0 && unitid !== 0 && (
                   <p className="text-sm text-soft">Nothing at {school} fits these filters, but these are worth a look.</p>
                 )}
+              </li>
+            )}
+            {catches && (
+              <li className="border-b border-hair bg-paper px-4 py-2.5 sm:px-5">
+                <h3 className="font-mono text-xs uppercase tracking-wider text-soft">
+                  {s.needs[0] === "does not fit your answers" ? "These do not fit your answers" : "More, each with a requirement to check first"}
+                </h3>
               </li>
             )}
             <li

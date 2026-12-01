@@ -196,6 +196,9 @@ function statusOf(row: Row, today: string): Status {
  * order is driven by field and need, the two that say a scholarship is aimed
  * at this student and not merely open to them.
  *
+ * Whatever the order, scholarships with nothing more to check come before the
+ * ones that carry a requirement the student may not meet (see `wait`).
+ *
  * "About you" (gender, background and the like) never hides a scholarship
  * because of a name: names are too unreliable for that. It puts the ones aimed
  * at the student first and labels them, and `only` narrows to just those. The
@@ -232,7 +235,7 @@ export function filterRows(
   const sameCollege = (n: string) => n === schoolName || schoolName.includes(n) || n.includes(schoolName);
 
   const counts: Record<Status, number> = { open: 0, undated: 0, closed: 0 };
-  const kept: { row: Row; score: number; reasons: string[]; needs: string[]; out: boolean }[] = [];
+  const kept: { row: Row; score: number; wait: number; reasons: string[]; needs: string[]; out: boolean }[] = [];
   let hidden = 0;
 
   for (const row of rows) {
@@ -367,8 +370,11 @@ export function filterRows(
       continue;
     }
     counts[status] += 1;
-    // Anything with a catch ranks under the ones without.
-    if (status === filters.status) kept.push({ row, score: score - (needs.length > 0 ? 3 : 0), reasons, needs, out });
+    // How soon the student can act on it: 0 = nothing more to check, apply now;
+    // 1 = only a guess that it may be limited; 2 = a stated requirement we
+    // cannot confirm they meet.
+    const wait = needs.length === 0 ? 0 : needs.every((n) => n.startsWith("~")) ? 1 : 2;
+    if (status === filters.status) kept.push({ row, score, wait, reasons, needs, out });
   }
 
   const byDeadline = (a: Row, b: Row) =>
@@ -376,9 +382,13 @@ export function filterRows(
       ? b.deadline.localeCompare(a.deadline)
       : (a.deadline || "9999").localeCompare(b.deadline || "9999") || a.name.localeCompare(b.name);
 
+  // The first scholarship a student opens should be one they can apply to, so
+  // the ones with nothing more to check lead and the ones with a requirement
+  // follow. "Biggest award" is only ever picked by hand and stays a plain order.
   kept.sort((a, b) => {
-    if (filters.sort === "match") return b.score - a.score || byDeadline(a.row, b.row);
     if (filters.sort === "amount") return (b.row.awardMax || b.row.awardMin) - (a.row.awardMax || a.row.awardMin) || byDeadline(a.row, b.row);
+    if (a.wait !== b.wait) return a.wait - b.wait;
+    if (filters.sort === "match") return b.score - a.score || byDeadline(a.row, b.row);
     return byDeadline(a.row, b.row);
   });
   // On a school's page its own scholarships lead; those open to any school follow.
