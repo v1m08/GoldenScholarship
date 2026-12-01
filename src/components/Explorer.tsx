@@ -8,6 +8,7 @@ import { ReportBox } from "@/components/Report";
 import { SchoolJump } from "@/components/SchoolJump";
 import { analyticsId, track } from "@/lib/analytics";
 import { PAGE_SIZE } from "@/lib/config";
+import { majorOf, suggestMajors, type MajorChoice } from "@/lib/majors";
 import { daysBetween, localToday, pacificToday } from "@/lib/day";
 import { useMediaQuery, useSaved } from "@/lib/hooks";
 import {
@@ -122,6 +123,118 @@ function Pick({
           strokeLinejoin="round"
         />
       </svg>
+    </span>
+  );
+}
+
+/**
+ * "Your major": a box to type in, in place of a long menu. Typing "ee" offers
+ * electrical engineering, "cs" computer science; the broad fields are offered
+ * too, for a student whose major is not listed or who wants the whole field.
+ */
+function MajorBox({ field, major, onPick }: { field: string; major: string; onPick: (field: string, major: string) => void }) {
+  const listId = useId();
+  const input = useRef<HTMLInputElement>(null);
+  const picked = majorOf(major)?.label ?? FIELDS.find((f) => f.v === field)?.label ?? "";
+  const [typed, setTyped] = useState<string | null>(null); // null = not editing
+  const [at, setAt] = useState(0);
+  const open = typed !== null;
+  const choices = open ? suggestMajors(typed, FIELDS) : [];
+  const lit = Boolean(picked) && !open;
+
+  function choose(c: MajorChoice) {
+    onPick(c.field, c.major);
+    setTyped(null);
+    input.current?.blur();
+  }
+
+  return (
+    <span className="relative inline-flex max-sm:order-first max-sm:col-span-2 max-sm:flex">
+      <input
+        ref={input}
+        type="text"
+        role="combobox"
+        aria-label="Your major"
+        aria-expanded={open}
+        aria-controls={listId}
+        aria-autocomplete="list"
+        aria-activedescendant={open && choices[at] ? `${listId}-${at}` : undefined}
+        autoComplete="off"
+        autoCapitalize="off"
+        spellCheck={false}
+        placeholder="Your major (try CS or EE)"
+        value={open ? typed : picked}
+        onFocus={() => {
+          setTyped("");
+          setAt(0);
+        }}
+        onChange={(e) => {
+          setTyped(e.target.value);
+          setAt(0);
+        }}
+        // Lets a tap on a choice land before the list closes.
+        onBlur={() => window.setTimeout(() => setTyped(null), 120)}
+        onKeyDown={(e) => {
+          if (e.key === "ArrowDown") {
+            e.preventDefault();
+            setAt((i) => Math.min(i + 1, choices.length - 1));
+          } else if (e.key === "ArrowUp") {
+            e.preventDefault();
+            setAt((i) => Math.max(i - 1, 0));
+          } else if (e.key === "Enter") {
+            e.preventDefault();
+            if (choices[at]) choose(choices[at]);
+          } else if (e.key === "Escape") {
+            setTyped(null);
+            input.current?.blur();
+          }
+        }}
+        className={`min-h-11 w-full rounded-full border py-2 pl-4 text-sm font-medium outline-none placeholder:font-normal focus-visible:ring-4 focus-visible:ring-blue/25 sm:min-h-0 sm:w-60 ${
+          lit ? "border-blue bg-blue pr-9 text-white" : "border-hair bg-sheet pr-4 placeholder:text-soft hover:border-ink focus:border-blue"
+        }`}
+      />
+      {lit && (
+        <button
+          type="button"
+          aria-label="Clear your major"
+          onClick={() => onPick("", "")}
+          className="absolute right-0 top-0 flex h-full w-9 items-center justify-center rounded-full text-white"
+        >
+          <svg viewBox="0 0 20 20" className="h-3.5 w-3.5" aria-hidden="true">
+            <path d="M5 5l10 10M15 5L5 15" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
+          </svg>
+        </button>
+      )}
+      {open && (
+        <ul
+          id={listId}
+          role="listbox"
+          aria-label="Majors"
+          className="absolute left-0 top-full z-30 mt-1.5 max-h-72 w-full min-w-64 overflow-auto rounded-2xl border border-hair bg-sheet py-1.5 shadow-lg"
+        >
+          {choices.map((c, i) => (
+            <li
+              key={`${c.field}-${c.major}`}
+              id={`${listId}-${i}`}
+              role="option"
+              aria-selected={i === at}
+              // Before the input's blur, so the tap is not lost.
+              onMouseDown={(e) => {
+                e.preventDefault();
+                choose(c);
+              }}
+              onMouseEnter={() => setAt(i)}
+              className={`flex cursor-pointer items-baseline justify-between gap-3 px-4 py-2.5 text-sm sm:py-2 ${i === at ? "bg-blue-soft" : ""}`}
+            >
+              <span className="font-medium">{c.label}</span>
+              {c.broad && <span className="shrink-0 font-mono text-[11px] uppercase tracking-wider text-soft">whole field</span>}
+            </li>
+          ))}
+          {choices.length === 0 && (
+            <li className="px-4 py-2.5 text-sm text-soft">No major by that name yet. Try the broader field, like Engineering.</li>
+          )}
+        </ul>
+      )}
     </span>
   );
 }
@@ -597,6 +710,8 @@ export function Explorer({
     }
     setFilters((f) => {
       const next = { ...f, ...patch, ...("me" in patch ? { asked: true } : {}) };
+      // A major belongs to its field, so it goes when the field changes.
+      if ("f" in patch && !("mj" in patch)) next.mj = "";
       // Moving between the automatic orders follows the filters, unless a sort was picked by hand.
       if (!("sort" in patch) && f.sort === defaultSort(f))
         next.sort = defaultSort(next);
@@ -654,7 +769,7 @@ export function Explorer({
     const starred = (rows ?? []).filter((r) => savedIds.includes(r.id)).slice(0, 20);
     const labels = {
       year: label(GRADES, filters.g),
-      field: label(FIELDS, filters.f),
+      field: majorOf(filters.mj)?.label ?? label(FIELDS, filters.f),
       gpa: label(GPAS, filters.gpa),
       need: filters.n === "y" ? "Has financial need" : filters.n === "n" ? "No financial need" : null,
       deadline: label(DUES, filters.due),
@@ -788,12 +903,7 @@ export function Explorer({
           options={GRADES}
           onChange={(g) => set({ g })}
         />
-        <Pick
-          label="Any field"
-          value={filters.f}
-          options={FIELDS.filter((f) => f.v !== "other")}
-          onChange={(f) => set({ f })}
-        />
+        <MajorBox field={filters.f} major={filters.mj} onPick={(f, mj) => set({ f, mj })} />
         <Pick
           label="Any GPA"
           value={filters.gpa}
@@ -891,7 +1001,7 @@ export function Explorer({
             value={filters.q}
             onChange={(e) => set({ q: e.target.value })}
             placeholder={
-              unitid === 0 ? "Search a name, town or state" : "Search names"
+              unitid === 0 ? "Search a name, town or topic" : "Search names"
             }
             aria-label="Search scholarship names"
             className="min-h-11 min-w-0 flex-1 basis-36 rounded-full border border-hair bg-sheet px-4 py-2 text-sm outline-none placeholder:text-soft/60 focus:border-blue sm:min-h-0 sm:max-w-56"
@@ -1131,7 +1241,23 @@ export function Explorer({
           <li className="px-5 py-10 text-center text-soft">
             {filters.saved && savedIds.length === 0
               ? "Nothing saved yet. Tap a star to keep one for later."
-              : "Nothing matches. Clear a filter to see more."}
+              : filters.q.trim()
+                ? `Sorry, we couldn\u2019t find a scholarship for \u201c${filters.q.trim()}\u201d right now. Try a different word, or loosen a filter.`
+                : "Sorry, nothing fits all of those at the moment. Try loosening a filter and more will show up."}
+            {active > 0 && !(filters.saved && savedIds.length === 0) && (
+              <span className="mt-3 block">
+                <button
+                  type="button"
+                  onClick={() => {
+                    set({ me: "" });
+                    setFilters({ ...NO_FILTERS, status: filters.status });
+                  }}
+                  className="press rounded-full border border-hair bg-paper px-4 py-2 text-sm font-semibold text-ink hover:border-ink"
+                >
+                  Clear all filters
+                </button>
+              </span>
+            )}
           </li>
         )}
       </ul>

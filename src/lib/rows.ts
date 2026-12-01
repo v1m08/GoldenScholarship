@@ -3,7 +3,9 @@
 // once at build time for the first screen, and the browser runs it on every
 // filter change, so results appear without a network round trip.
 
+import { MAJORS } from "./majors";
 import { ABOUT, FIELDS, GPAS, GRADES, STATES, type Filters, type Status } from "./profile";
+import { plain, searcher } from "./search";
 
 export type Row = {
   id: string;
@@ -179,6 +181,7 @@ const normName = (v: string) => v.toLowerCase().replace(/&/g, " and ").replace(/
 const titleCase = (v: string) => v.replace(/\b[a-z]/g, (c) => c.toUpperCase()).replace(/\b(Of|At|And|The)\b/g, (w) => w.toLowerCase());
 
 const fieldRes = FIELDS.filter((f) => f.match).map((f) => ({ v: f.v, label: f.label, re: new RegExp(f.match, "i") }));
+const majorRes = MAJORS.map((m) => ({ v: m.v, label: m.label, field: m.field, re: new RegExp(m.match, "i") }));
 
 function statusOf(row: Row, today: string): Status {
   if (!row.deadline) return "undated";
@@ -204,7 +207,12 @@ function statusOf(row: Row, today: string): Status {
  * at the student first and labels them, and `only` narrows to just those. The
  * one hard rule is citizenship, which the listings state outright.
  *
+ * A specific major (`mj`) narrows the field: a listing in the student's field
+ * that names other majors and not theirs is ruled out. So is one aimed at
+ * women once the student has said they are a man, and the reverse.
+ *
  * Text, deadline window, "states an amount" and "saved" are ordinary filters.
+ * Text matches related spellings, not only the exact letters (see search.ts).
  */
 export function filterRows(
   rows: Row[],
@@ -221,7 +229,10 @@ export function filterRows(
   const gpaMax = GPAS.find((g) => g.v === filters.gpa)?.max ?? null;
   const mine = fieldRes.find((f) => f.v === filters.f) ?? null;
   const others = mine ? fieldRes.filter((f) => f.v !== mine.v) : [];
-  const text = filters.q.trim().toLowerCase();
+  // A specific major, and the other majors in the same field it is told apart from.
+  const major = mine ? majorRes.find((m) => m.v === filters.mj && m.field === mine.v) ?? null : null;
+  const siblings = major ? majorRes.filter((m) => m.field === major.field && m.v !== major.v) : [];
+  const found = searcher(filters.q);
   const saved = filters.saved ? new Set(savedIds) : null;
   const dueBy = filters.due
     ? new Date(Date.parse(`${today}T00:00:00Z`) + Number(filters.due) * 86_400_000).toISOString().slice(0, 10)
@@ -244,6 +255,7 @@ export function filterRows(
     const needs: string[] = [];
     let out = false;
     let score = 0;
+    let inField = false;
 
     if (gradeBit >= 0 && row.grades !== 0) {
       if (!(row.grades & (1 << gradeBit))) continue;
@@ -266,6 +278,7 @@ export function filterRows(
       // The listing's own rule names its subjects: trust that over the name.
       const subjects = row.fieldGate.split(" ");
       if (subjects.includes(mine.v)) {
+        inField = true;
         score += 3;
         reasons.push(mine.label.toLowerCase());
       } else if (!subjects.includes("?")) {
@@ -274,6 +287,7 @@ export function filterRows(
     } else if (mine) {
       const haystack = `${row.name} ${row.fields}`;
       if (mine.re.test(haystack)) {
+        inField = true;
         score += 3;
         reasons.push(mine.label.toLowerCase());
       } else if (others.some((f) => f.re.test(haystack))) {
@@ -282,9 +296,26 @@ export function filterRows(
       }
     }
 
+    // Only for a listing already known to be in the student's field: "civil"
+    // in "Civil Rights Scholarship" says nothing about engineering.
+    if (major && inField) {
+      const haystack = `${row.name} ${row.fields}`;
+      if (major.re.test(haystack)) {
+        score += 2;
+        reasons.push(major.label.toLowerCase());
+      } else if (siblings.some((m) => m.re.test(haystack))) {
+        // Names another major in the same field and not this one: biomedical
+        // engineering for an electrical engineering student.
+        out = true;
+      }
+    }
+
     if (me.size > 0) {
       const codes = row.who ? row.who.split(" ") : [];
       if (me.has("intl") && codes.includes("cit")) continue;
+      // Aimed at the other gender. A "~" preference is open to everyone and stays.
+      if (me.has("m") && !me.has("w") && codes.includes("w") && !codes.includes("m")) out = true;
+      if (me.has("w") && !me.has("m") && codes.includes("m") && !codes.includes("w")) out = true;
       let aimed = false;
       // Open to several backgrounds: "for Asian students" would read as only for them.
       const shared = codes.filter((c) => HERITAGE.has(c)).length > 1;
@@ -357,7 +388,7 @@ export function filterRows(
     if (row.extra) needs.push(row.extra);
     if (filters.strict && needs.length > 0) continue;
 
-    if (text && !`${row.name} ${row.provider}`.toLowerCase().includes(text)) continue;
+    if (found && !found(plain(`${row.name} ${row.provider} ${row.fields} ${row.extra}`))) continue;
     if (filters.amt && row.awardMax === 0 && row.awardMin === 0) continue;
     if (saved && !saved.has(row.id)) continue;
     if (dueBy && !(row.deadline && row.deadline >= today && row.deadline <= dueBy)) continue;

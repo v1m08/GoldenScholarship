@@ -39,8 +39,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </a>
           {/* Each link is padded to a full-height tap target; the negative margin keeps the text on the page edge. */}
           <nav className="-mr-1.5 flex flex-wrap items-center justify-end font-mono text-xs uppercase tracking-wide text-soft sm:-mr-2 sm:gap-2 sm:tracking-wider">
-            {/* The narrowest phones have room for two links beside the logo, not three. */}
-            <Link href="/stats" className="px-1.5 py-3.5 hover:text-ink max-[359px]:hidden sm:px-2">
+            {/* Phones under 390px wide have room for two links beside the logo, not three. */}
+            <Link href="/stats" className="px-1.5 py-3.5 hover:text-ink max-[389px]:hidden sm:px-2">
               Stats
             </Link>
             <Link href="/why" className="px-1.5 py-3.5 hover:text-ink sm:px-2">

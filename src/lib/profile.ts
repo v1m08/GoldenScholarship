@@ -1,6 +1,8 @@
 // The few things we ask a student, shared by the question flow (browser) and
 // the matcher (server). Every answer is a short code so it fits in a URL.
 
+import { majorOf } from "./majors";
+
 export type Profile = {
   g: string; // year in school
   f: string; // field of study
@@ -129,6 +131,7 @@ export type Sort = "match" | "soon" | "amount";
 export type Filters = {
   g: string; // year, "" = any
   f: string; // field, "" = any
+  mj: string; // a specific major inside that field (see MAJORS), "" = none
   gpa: string; // GPA band, "" = any
   n: string; // need: "" any, "y" has need, "n" no need
   q: string; // text in the name
@@ -148,6 +151,7 @@ export type Filters = {
 export const NO_FILTERS: Filters = {
   g: "",
   f: "",
+  mj: "",
   gpa: "",
   n: "",
   q: "",
@@ -189,6 +193,9 @@ export function defaultSort(f: { f: string; n: string; me?: string }): Sort {
 export function parseFilters(get: (key: string) => string | null | undefined): Filters {
   const pick = (options: { v: string }[], v: string | null | undefined) => (v && options.some((o) => o.v === v) ? v : "");
   const f = pick(FIELDS, get("f"));
+  // A major only counts together with the field it belongs to.
+  const major = majorOf(get("mj") ?? "");
+  const mj = major && major.field === f ? major.v : "";
   const g = pick(GRADES, get("g"));
   const gpa = pick(GPAS, get("gpa"));
   const n = get("n") === "y" || get("n") === "n" ? (get("n") as string) : "";
@@ -198,6 +205,7 @@ export function parseFilters(get: (key: string) => string | null | undefined): F
     g,
     // "Undecided" and "rather not say" are the same as no filter.
     f: f === "other" ? "" : f,
+    mj,
     gpa: gpa === "x" ? "" : gpa,
     n,
     q: (get("q") ?? "").slice(0, 60),
@@ -221,6 +229,7 @@ export function filtersQuery(f: Filters): string {
   const p = new URLSearchParams();
   if (f.g) p.set("g", f.g);
   if (f.f) p.set("f", f.f);
+  if (f.f && f.mj) p.set("mj", f.mj);
   if (f.gpa) p.set("gpa", f.gpa);
   if (f.n) p.set("n", f.n);
   if (f.q.trim()) p.set("q", f.q.trim());
