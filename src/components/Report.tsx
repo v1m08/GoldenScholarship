@@ -64,14 +64,14 @@ export function ReportBox({
 
   if (state === "done") {
     return (
-      <p role="status" className="mt-3 basis-full rounded-2xl bg-blue-soft px-4 py-3 text-sm font-medium">
+      <p role="status" className="relative z-10 mt-3 basis-full rounded-2xl bg-blue-soft px-4 py-3 text-sm font-medium">
         Thanks. We&rsquo;ll take a look.
       </p>
     );
   }
 
   return (
-    <form onSubmit={submit} className="mt-3 basis-full rounded-2xl bg-paper p-3 sm:p-4">
+    <form onSubmit={submit} className="relative z-10 mt-3 basis-full rounded-2xl bg-paper p-3 sm:p-4">
       <label htmlFor={`kind-${uid}`} className="text-sm font-semibold">
         What&rsquo;s wrong with this one?
       </label>

@@ -6,6 +6,7 @@ import { majorOf } from "./majors";
 export type Profile = {
   g: string; // year in school
   f: string; // field of study
+  mj?: string; // a specific major inside that field (see MAJORS), when one was typed
   gpa: string; // GPA band
   n: string; // financial need
   st: string; // home state, "zz" outside the US, "x" not given
@@ -111,11 +112,13 @@ export function parseProfile(get: (key: string) => string | null | undefined): P
   if (!has(GRADES, g) || !has(FIELDS, f) || !has(GPAS, gpa) || !has(NEEDS, n)) return null;
   // Links made before the state question existed carry no state.
   const st = get("st");
-  return { g, f, gpa, n, st: has(HOMES, st) ? st : "x" };
+  const major = majorOf(get("mj") ?? "");
+  return { g, f, gpa, n, st: has(HOMES, st) ? st : "x", ...(major && major.field === f ? { mj: major.v } : {}) };
 }
 
 export function profileQuery(p: Profile): string {
-  return new URLSearchParams(p).toString();
+  const { mj, ...rest } = p;
+  return new URLSearchParams(mj ? { ...rest, mj } : rest).toString();
 }
 
 export const labelOf = (options: Option[], v: string): string => options.find((o) => o.v === v)?.label ?? v;

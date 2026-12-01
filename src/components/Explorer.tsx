@@ -8,7 +8,8 @@ import { ReportBox } from "@/components/Report";
 import { SchoolJump } from "@/components/SchoolJump";
 import { analyticsId, track } from "@/lib/analytics";
 import { PAGE_SIZE } from "@/lib/config";
-import { majorOf, suggestMajors, type MajorChoice } from "@/lib/majors";
+import { MajorBox } from "@/components/MajorBox";
+import { majorOf } from "@/lib/majors";
 import { daysBetween, localToday, pacificToday } from "@/lib/day";
 import { useMediaQuery, useSaved } from "@/lib/hooks";
 import {
@@ -123,118 +124,6 @@ function Pick({
           strokeLinejoin="round"
         />
       </svg>
-    </span>
-  );
-}
-
-/**
- * "Your major": a box to type in, in place of a long menu. Typing "ee" offers
- * electrical engineering, "cs" computer science; the broad fields are offered
- * too, for a student whose major is not listed or who wants the whole field.
- */
-function MajorBox({ field, major, onPick }: { field: string; major: string; onPick: (field: string, major: string) => void }) {
-  const listId = useId();
-  const input = useRef<HTMLInputElement>(null);
-  const picked = majorOf(major)?.label ?? FIELDS.find((f) => f.v === field)?.label ?? "";
-  const [typed, setTyped] = useState<string | null>(null); // null = not editing
-  const [at, setAt] = useState(0);
-  const open = typed !== null;
-  const choices = open ? suggestMajors(typed, FIELDS) : [];
-  const lit = Boolean(picked) && !open;
-
-  function choose(c: MajorChoice) {
-    onPick(c.field, c.major);
-    setTyped(null);
-    input.current?.blur();
-  }
-
-  return (
-    <span className="relative inline-flex max-sm:order-first max-sm:col-span-2 max-sm:flex">
-      <input
-        ref={input}
-        type="text"
-        role="combobox"
-        aria-label="Your major"
-        aria-expanded={open}
-        aria-controls={listId}
-        aria-autocomplete="list"
-        aria-activedescendant={open && choices[at] ? `${listId}-${at}` : undefined}
-        autoComplete="off"
-        autoCapitalize="off"
-        spellCheck={false}
-        placeholder="Your major (try CS or EE)"
-        value={open ? typed : picked}
-        onFocus={() => {
-          setTyped("");
-          setAt(0);
-        }}
-        onChange={(e) => {
-          setTyped(e.target.value);
-          setAt(0);
-        }}
-        // Lets a tap on a choice land before the list closes.
-        onBlur={() => window.setTimeout(() => setTyped(null), 120)}
-        onKeyDown={(e) => {
-          if (e.key === "ArrowDown") {
-            e.preventDefault();
-            setAt((i) => Math.min(i + 1, choices.length - 1));
-          } else if (e.key === "ArrowUp") {
-            e.preventDefault();
-            setAt((i) => Math.max(i - 1, 0));
-          } else if (e.key === "Enter") {
-            e.preventDefault();
-            if (choices[at]) choose(choices[at]);
-          } else if (e.key === "Escape") {
-            setTyped(null);
-            input.current?.blur();
-          }
-        }}
-        className={`min-h-11 w-full rounded-full border py-2 pl-4 text-sm font-medium outline-none placeholder:font-normal focus-visible:ring-4 focus-visible:ring-blue/25 sm:min-h-0 sm:w-60 ${
-          lit ? "border-blue bg-blue pr-9 text-white" : "border-hair bg-sheet pr-4 placeholder:text-soft hover:border-ink focus:border-blue"
-        }`}
-      />
-      {lit && (
-        <button
-          type="button"
-          aria-label="Clear your major"
-          onClick={() => onPick("", "")}
-          className="absolute right-0 top-0 flex h-full w-9 items-center justify-center rounded-full text-white"
-        >
-          <svg viewBox="0 0 20 20" className="h-3.5 w-3.5" aria-hidden="true">
-            <path d="M5 5l10 10M15 5L5 15" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
-          </svg>
-        </button>
-      )}
-      {open && (
-        <ul
-          id={listId}
-          role="listbox"
-          aria-label="Majors"
-          className="absolute left-0 top-full z-30 mt-1.5 max-h-72 w-full min-w-64 overflow-auto rounded-2xl border border-hair bg-sheet py-1.5 shadow-lg"
-        >
-          {choices.map((c, i) => (
-            <li
-              key={`${c.field}-${c.major}`}
-              id={`${listId}-${i}`}
-              role="option"
-              aria-selected={i === at}
-              // Before the input's blur, so the tap is not lost.
-              onMouseDown={(e) => {
-                e.preventDefault();
-                choose(c);
-              }}
-              onMouseEnter={() => setAt(i)}
-              className={`flex cursor-pointer items-baseline justify-between gap-3 px-4 py-2.5 text-sm sm:py-2 ${i === at ? "bg-blue-soft" : ""}`}
-            >
-              <span className="font-medium">{c.label}</span>
-              {c.broad && <span className="shrink-0 font-mono text-[11px] uppercase tracking-wider text-soft">whole field</span>}
-            </li>
-          ))}
-          {choices.length === 0 && (
-            <li className="px-4 py-2.5 text-sm text-soft">No major by that name yet. Try the broader field, like Engineering.</li>
-          )}
-        </ul>
-      )}
     </span>
   );
 }
@@ -1065,7 +954,7 @@ export function Explorer({
               </li>
             )}
             <li
-              className="row-hover flex flex-wrap gap-x-4 border-b border-hair px-4 py-3 last:border-b-0 sm:px-5 sm:py-4"
+              className="row-hover relative flex flex-wrap gap-x-4 border-b border-hair px-4 py-3 last:border-b-0 has-[a.group:active]:bg-blue-soft/50 sm:px-5 sm:py-4"
             >
               {/* On a phone: days left and the date on one line with the star, then the name at full
                   width underneath. From a tablet up: date column, name, buttons, side by side. */}
@@ -1087,14 +976,16 @@ export function Explorer({
               </div>
               <div className="order-3 min-w-0 basis-full sm:order-none sm:flex-1 sm:basis-0">
                 {/* The name opens this scholarship's own page; "Apply" goes straight to the official one. */}
-                {/* The whole block is the link, not just the words, and it darkens the moment it is pressed.
+                {/* The link is stretched over the whole row (its ::after covers the <li>), so a click
+                    or tap anywhere on the row opens the scholarship, and the row darkens the moment it
+                    is pressed. Apply, the star and the flag sit above it and keep their own jobs.
                     The page is fetched as the finger lands, not for every row on screen. */}
                 <Link
                   href={scholarshipPath(s.any ? "/scholarships" : listBase, s)}
                   prefetch={false}
                   onTouchStart={() => router.prefetch(scholarshipPath(s.any ? "/scholarships" : listBase, s))}
                   onClick={() => remember(s.id)}
-                  className="group -mx-2 block rounded-xl px-2 py-1 transition-colors active:bg-blue-soft"
+                  className="group -mx-2 block rounded-xl px-2 py-1 after:absolute after:inset-0 after:content-['']"
                 >
                   <span className="text-[17px] font-semibold leading-snug underline decoration-hair decoration-2 underline-offset-4 group-hover:decoration-blue">
                     {s.name}
@@ -1120,7 +1011,7 @@ export function Explorer({
                             days_left: days,
                           })
                         }
-                        className="press relative rounded-full bg-ink px-3.5 py-1.5 text-xs font-semibold text-white before:absolute before:-inset-x-1 before:-inset-y-2 hover:bg-blue sm:px-3 sm:py-0.5"
+                        className="press relative z-10 rounded-full bg-ink px-3.5 py-1.5 text-xs font-semibold text-white before:absolute before:-inset-x-1 before:-inset-y-2 hover:bg-blue sm:px-3 sm:py-0.5"
                       >
                         Apply <span aria-hidden="true">↗</span>
                       </a>
@@ -1163,7 +1054,7 @@ export function Explorer({
                   </p>
                 )}
               </div>
-              <div className="order-2 -my-1 -mr-2 flex shrink-0 flex-col items-center self-start sm:order-none sm:my-0 sm:-mr-1">
+              <div className="relative z-10 order-2 -my-1 -mr-2 flex shrink-0 flex-col items-center self-start sm:order-none sm:my-0 sm:-mr-1">
                 <button
                   type="button"
                   onClick={() => star(s.id)}

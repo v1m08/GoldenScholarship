@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { MajorBox } from "@/components/MajorBox";
 import { BuddyStage, type Cue, type Mood } from "@/components/Buddy";
 import { SchoolSearch, type FoundSchool, type SearchStatus } from "@/components/SchoolSearch";
 import { track } from "@/lib/analytics";
@@ -20,7 +21,7 @@ import {
 // The four dropdowns, then one optional "about you" step.
 const STEPS = QUESTIONS.length + 1;
 
-// The whole home page: type a school, answer four dropdowns, go to your matches.
+// The whole home page: type a school, answer four quick questions, go to your matches.
 export function Finder() {
   const router = useRouter();
   const params = useSearchParams();
@@ -108,13 +109,14 @@ export function Finder() {
     setTimeout(() => setStep(1), 650);
   }
 
-  function answer(key: keyof Profile, value: string) {
+  // `major` is set only by the "what do you study" box, when a specific major was typed.
+  function answer(key: keyof Profile, value: string, major = "") {
     const q = QUESTIONS[step - 1];
     const opt = q.options.find((o) => o.v === value);
     if (!opt || !school) return;
-    const next = { ...answers, [key]: value };
+    const next = { ...answers, [key]: value, ...(key === "f" ? { mj: major || undefined } : {}) };
     setAnswers(next);
-    track("finder_answered", { step, question: key, value });
+    track("finder_answered", { step, question: key, value, ...(major ? { major } : {}) });
 
     // The buddy crosses to the other side for each new question.
     act("happy", opt.say, step % 2 === 1 ? 0.86 : 0.14);
@@ -196,34 +198,41 @@ export function Finder() {
 
         {q && !leaving && (
           <div key={step} className="step-in mt-5 text-center">
-            <label htmlFor="answer" className="block font-display text-4xl font-bold tracking-tight sm:text-6xl">
+            <label htmlFor={q.key === "f" ? undefined : "answer"} className="block font-display text-4xl font-bold tracking-tight sm:text-6xl">
               {q.ask}
             </label>
-            <div className="relative mx-auto mt-8 max-w-md">
-              <select
-                id="answer"
-                autoFocus
-                value={answers[q.key] ?? ""}
-                onChange={(e) => answer(q.key, e.target.value)}
-                className="w-full cursor-pointer appearance-none rounded-2xl border-2 border-ink bg-sheet px-5 py-4 pr-12 font-display text-2xl font-semibold outline-none focus:border-blue focus:ring-4 focus:ring-blue/20"
-              >
-                <option value="" disabled>
-                  Choose one
-                </option>
-                {q.options.map((o) => (
-                  <option key={o.v} value={o.v}>
-                    {o.label}
+            {q.key === "f" ? (
+              // A box to type in: there are too many majors for a menu.
+              <div className="mx-auto mt-8 max-w-md">
+                <MajorBox big field="" major="" onPick={(f, mj) => answer("f", f, mj)} />
+              </div>
+            ) : (
+              <div className="relative mx-auto mt-8 max-w-md">
+                <select
+                  id="answer"
+                  autoFocus
+                  value={answers[q.key] ?? ""}
+                  onChange={(e) => answer(q.key, e.target.value)}
+                  className="w-full cursor-pointer appearance-none rounded-2xl border-2 border-ink bg-sheet px-5 py-4 pr-12 font-display text-2xl font-semibold outline-none focus:border-blue focus:ring-4 focus:ring-blue/20"
+                >
+                  <option value="" disabled>
+                    Choose one
                   </option>
-                ))}
-              </select>
-              <svg
-                viewBox="0 0 20 20"
-                className="pointer-events-none absolute right-4 top-1/2 h-6 w-6 -translate-y-1/2"
-                aria-hidden="true"
-              >
-                <path d="M5 7.5 10 12.5 15 7.5" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            </div>
+                  {q.options.map((o) => (
+                    <option key={o.v} value={o.v}>
+                      {o.label}
+                    </option>
+                  ))}
+                </select>
+                <svg
+                  viewBox="0 0 20 20"
+                  className="pointer-events-none absolute right-4 top-1/2 h-6 w-6 -translate-y-1/2"
+                  aria-hidden="true"
+                >
+                  <path d="M5 7.5 10 12.5 15 7.5" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </div>
+            )}
             <p className="mt-6 flex justify-center gap-6 font-mono text-xs uppercase tracking-wider text-soft">
               <button type="button" onClick={back} className="underline underline-offset-4">
                 Back
