@@ -932,25 +932,28 @@ export function Explorer({
           const divides = Boolean(s.any) && !data.rows[i - 1]?.any;
           // Where the ones to apply to right away end and the ones with a requirement begin.
           const before = data.rows[i - 1];
-          const catches =
-            deferred.sort !== "amount" && s.needs.length > 0 && before !== undefined && before.needs.length === 0 && Boolean(before.any) === Boolean(s.any);
+          const catches = deferred.sort !== "amount" && s.needs.length > 0 && before !== undefined && before.needs.length === 0;
           return (
             <Fragment key={s.id}>
-            {divides && (
-              <li className="border-b border-hair bg-paper px-4 py-3 sm:px-5">
-                <h3 className="font-display text-lg font-bold tracking-tight">
-                  {i === 0 ? "Open to students at any school" : "More you can apply for, open to any school"}
-                </h3>
-                {i === 0 && unitid !== 0 && (
-                  <p className="text-sm text-soft">Nothing at {school} fits these filters, but these are worth a look.</p>
-                )}
-              </li>
-            )}
             {catches && (
               <li className="border-b border-hair bg-paper px-4 py-2.5 sm:px-5">
                 <h3 className="font-mono text-xs uppercase tracking-wider text-soft">
                   {s.needs[0] === "does not fit your answers" ? "These do not fit your answers" : "More, each with a requirement to check first"}
                 </h3>
+              </li>
+            )}
+            {divides && (
+              <li className="border-b border-hair bg-paper px-4 py-3 sm:px-5">
+                <h3 className="font-display text-lg font-bold tracking-tight">
+                  {i === 0
+                    ? "Open to students at any school"
+                    : s.needs.length > 0 && deferred.sort !== "amount"
+                      ? "Open to any school, with a requirement to check"
+                      : "More you can apply for, open to any school"}
+                </h3>
+                {i === 0 && unitid !== 0 && (
+                  <p className="text-sm text-soft">Nothing at {school} is ready to apply for with these filters, so these come first.</p>
+                )}
               </li>
             )}
             <li

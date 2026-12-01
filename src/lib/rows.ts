@@ -354,6 +354,9 @@ export function filterRows(
       if (filters.st) {
         if (allowed.includes(filters.st)) reasons.push(`${filters.st} residents`);
         else out = true;
+      } else if (me.has("intl")) {
+        // State residency awards are for residents; an international student is not one.
+        out = true;
       } else needs.push(`${allowed.slice(0, 3).join(", ")} residents`);
     }
 
@@ -413,17 +416,23 @@ export function filterRows(
       ? b.deadline.localeCompare(a.deadline)
       : (a.deadline || "9999").localeCompare(b.deadline || "9999") || a.name.localeCompare(b.name);
 
-  // The first scholarship a student opens should be one they can apply to, so
-  // the ones with nothing more to check lead and the ones with a requirement
-  // follow. "Biggest award" is only ever picked by hand and stays a plain order.
+  // The first scholarship a student opens should be one they can apply to. So
+  // the ones with nothing more to check lead, the school's own before those
+  // open to any school, and only then the ones with a requirement, in the same
+  // order. A school's fraternity and residency awards no longer stand between
+  // a student and the any-school awards they can apply to today.
+  // "Biggest award" is only ever picked by hand and stays a plain order.
+  const later = (k: { wait: number }) => Number(k.wait > 0);
+  const elsewhere = (k: { row: Row }) => Number(Boolean(k.row.any));
   kept.sort((a, b) => {
-    if (filters.sort === "amount") return (b.row.awardMax || b.row.awardMin) - (a.row.awardMax || a.row.awardMin) || byDeadline(a.row, b.row);
+    if (filters.sort === "amount")
+      return elsewhere(a) - elsewhere(b) || (b.row.awardMax || b.row.awardMin) - (a.row.awardMax || a.row.awardMin) || byDeadline(a.row, b.row);
+    if (later(a) !== later(b)) return later(a) - later(b);
+    if (elsewhere(a) !== elsewhere(b)) return elsewhere(a) - elsewhere(b);
     if (a.wait !== b.wait) return a.wait - b.wait;
     if (filters.sort === "match") return b.score - a.score || byDeadline(a.row, b.row);
     return byDeadline(a.row, b.row);
   });
-  // On a school's page its own scholarships lead; those open to any school follow.
-  if (kept.some((k) => k.row.any)) kept.sort((a, b) => Number(Boolean(a.row.any)) - Number(Boolean(b.row.any)));
   // Shown on request only: the ones a rule ruled out go last.
   if (filters.loose) kept.sort((a, b) => Number(a.out) - Number(b.out));
 
