@@ -310,12 +310,22 @@ export function filterRows(
       }
     }
 
+    // Aimed at groups the student is in none of: for women when he is a man,
+    // for Hispanic students when she said she is Asian. Once that question has
+    // been answered the listing is out; until then it waits below the ones
+    // anyone can apply to. A "~" preference is open to everyone and stays.
+    if (row.who) {
+      const aims = row.who.split(" ").filter((c) => !c.startsWith("~") && c !== "intl" && c !== "cit");
+      if (aims.length > 0 && !aims.some((c) => me.has(c) || (c === "min" && anyHeritage))) {
+        const answered = aims.some((c) => (c === "w" || c === "m" ? pickedGender : HERITAGE.has(c) ? anyHeritage : filters.asked || me.size > 0));
+        if (answered) out = true;
+        else if (!row.must) needs.push(`~aimed at ${MUST_WORDS[aims[0]] ?? ABOUT.find((a) => a.v === aims[0])?.label ?? "a specific group"}`);
+      }
+    }
+
     if (me.size > 0) {
       const codes = row.who ? row.who.split(" ") : [];
       if (me.has("intl") && codes.includes("cit")) continue;
-      // Aimed at the other gender. A "~" preference is open to everyone and stays.
-      if (me.has("m") && !me.has("w") && codes.includes("w") && !codes.includes("m")) out = true;
-      if (me.has("w") && !me.has("m") && codes.includes("m") && !codes.includes("w")) out = true;
       let aimed = false;
       // Open to several backgrounds: "for Asian students" would read as only for them.
       const shared = codes.filter((c) => HERITAGE.has(c)).length > 1;

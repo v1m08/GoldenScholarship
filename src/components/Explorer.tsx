@@ -1051,7 +1051,7 @@ export function Explorer({
                   <p className="mt-1.5 flex flex-wrap gap-x-2 gap-y-1">
                     {s.needs.map((n) => (
                       <span key={n} title={n.length > 60 ? n : undefined} className="line-clamp-2 rounded-lg bg-[#fff1cf] px-2.5 py-0.5 text-xs font-medium text-[#6b4a00]">
-                        {n === "does not fit your answers" ? n : n.startsWith("~") ? `M${n.slice(2)}` : `Requires: ${n}`}
+                        {n === "does not fit your answers" ? n : n.startsWith("~") ? `${n[1].toUpperCase()}${n.slice(2)}` : `Requires: ${n}`}
                       </span>
                     ))}
                   </p>

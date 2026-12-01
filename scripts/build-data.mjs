@@ -518,6 +518,93 @@ for (const r of rows) {
   bySchool.set(r.school_unitid, list);
 }
 
+// A school's listings often name the college or department they belong to
+// without ever stating a field: "Ivan Allen College Dean's Scholarship" is for
+// liberal arts students. Two readings fill the gap, per school:
+//   1. the name spells the subject out: "College of Liberal Arts", "School of Nursing";
+//   2. a named college ("Ivan Allen College", "Scheller College") takes the
+//      fields of the sibling listings that do say what it teaches.
+// The same goes for residency: "Maintaining the HOPE Scholarship" carries the
+// state of the school's own "HOPE Scholarship" listing.
+const UNIT_OF = /\b(?:college|school|department|dept|division|faculty|institute) of (?:the )?([a-z&, ]+?)(?= (?:dean|scholar|award|fund|endow|fellow|grant|alumni|merit|general|undergrad|grad|student|annual|memorial|excellence|tuition|book|travel|emergency)|[^a-z&, ]|$)/;
+const UNIT_NAMED = /\b((?:[a-z][a-z.'&-]+ ){1,3}(?:college|school))\b(?! of\b)/g;
+const NOT_A_UNIT = /\b(high|middle|elementary|city|state|county|early|graduate|grad|summer|community|junior|technical|honors|the|a|our|this|your|in|at|for|from|after|before|into|whole|all|any|same) (?:college|school)$|^(?:[a-z]+ )*(?:university|institute) /;
+function subjectCodes(phrase) {
+  const v = phrase.trim();
+  if (!v || NO_FIELD.test(v)) return "";
+  const codes = new Set();
+  for (const [re, wide] of WIDE_FIELDS) if (re.test(v)) for (const x of wide) codes.add(x);
+  for (const [code, re] of FIELD_BUCKETS) if (re.test(v)) codes.add(code);
+  if (/scienc/.test(v) && !SCIENCE_OF_SOMETHING_ELSE.test(v)) codes.add("science");
+  return [...codes].join(" ");
+}
+const SAME_PROGRAM = /^(maintaining|keeping|renewing|renewal|renewable|nontraditional|the|your|a|an|for|of|and|program|application|award|scholarship|scholarships|students|student|new|returning|continuing|freshman|undergraduate|graduate|lottery|eligibility|requirements|information|about)$/;
+const setGate = (e, i, value) => {
+  while (e.length <= i) e.push("");
+  e[i] = value;
+};
+const unitLog = [];
+let unitGates = 0;
+let unitStates = 0;
+for (const [unitid, list] of bySchool) {
+  const campus = String(schools.find((x) => x.unitid === unitid)?.name ?? "").toLowerCase();
+  const names = list.map((e) => String(e[1]).toLowerCase().replace(/[’`]/g, "'"));
+  // What each named college teaches, learned from the listings that say so.
+  const learned = new Map();
+  list.forEach((e, i) => {
+    const spelled = subjectCodes(names[i].match(UNIT_OF)?.[1] ?? "");
+    const gate = e[18] && e[18] !== "x" && !e[18].includes("?") ? e[18] : spelled;
+    if (!gate) return;
+    for (const m of names[i].matchAll(UNIT_NAMED)) {
+      const key = m[1].trim();
+      // The school itself is not one of its colleges: "Weatherford College Foundation Scholarships".
+      if (NOT_A_UNIT.test(key) || campus.includes(key)) continue;
+      const seen = learned.get(key) ?? new Map();
+      seen.set(gate, (seen.get(gate) ?? 0) + 1);
+      learned.set(key, seen);
+    }
+  });
+  list.forEach((e, i) => {
+    if (e[18]) return;
+    let gate = subjectCodes(names[i].match(UNIT_OF)?.[1] ?? "");
+    if (!gate) {
+      for (const m of names[i].matchAll(UNIT_NAMED)) {
+        const seen = learned.get(m[1].trim());
+        if (!seen) continue;
+        // Only when its listings agree on what it teaches.
+        const [top, count] = [...seen].sort((a, b) => b[1] - a[1])[0];
+        const all = [...seen.values()].reduce((a, b) => a + b, 0);
+        if (count / all < 0.7) continue;
+        gate = top;
+        break;
+      }
+    }
+    if (gate) {
+      setGate(e, 18, gate);
+      unitLog.push(`${gate.padEnd(34)} ${e[1]}`);
+      unitGates += 1;
+    }
+  });
+  // Residency carried from the listing a name builds on.
+  const resident = list
+    .filter((e) => e[20])
+    .map((e) => [String(e[1]).toLowerCase().replace(/\s*\(.*?\)\s*/g, " ").trim(), e[20]])
+    .filter(([n]) => n.length >= 10 && n.includes(" "));
+  list.forEach((e, i) => {
+    if (e[20]) return;
+    // The same program under a longer name: every other word is a filler.
+    const bare = names[i].replace(/\s*\(.*?\)\s*/g, " ").trim();
+    const from = resident.find(([n]) => bare !== n && bare.includes(n) && bare.replace(n, " ").split(/[^a-z]+/).every((w) => !w || SAME_PROGRAM.test(w)));
+    if (from) {
+      setGate(e, 20, from[1]);
+      unitLog.push(`state ${from[1].padEnd(28)} ${e[1]}  <=  ${from[0]}`);
+      unitStates += 1;
+    }
+  });
+}
+if (process.env.UNIT_LOG) await writeFile(process.env.UNIT_LOG, unitLog.join("\n"));
+console.log(`build-data: ${unitGates.toLocaleString()} listings took a field from the college they name, ${unitStates.toLocaleString()} a state from a sibling listing`);
+
 if (process.env.GATE_STATS) {
   const all = [...bySchool.values()].flat().concat(anyOpen, anyRest);
   const n = (f) => all.filter(f).length.toLocaleString();
