@@ -1,6 +1,6 @@
 # Open to students at any school
 
-32,984 scholarships from 11,964 foundations and organizations · 6,788 open with a date · 24,211 with no date listed
+32,984 scholarships from 11,964 foundations and organizations · 6,713 open with a date · 24,211 with no date listed
 
 Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F) to search for yours.
 
@@ -10,81 +10,6 @@ Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Timothy P O'Shaughnessy Foundation](https://timposhfoundation.org/) | Timothy P O'Shaughnessy Foundation |  | Nov 30, 2026 |
-| [Daniel J. and Robert E. Klein Scholarship](https://www.npmapestworld.org/content-pages/scholarships/daniel-j-and-robert-e-klein-scholarship/) | National Pest Management Association (NPMA) | $1,000 | Nov 30, 2026 |
-| [$1,500 Easy Scholarship: Offline Mode](https://dosomething.org/action/offline-mode) | DoSomething | $1,500 | Nov 30, 2026 |
-| [Dr. Juan Andrade Scholarship for Young Hispanic Leaders](https://www.bartlesvillescholars.org/scholarship-lookup) | Young Scholars of Bartlesville Inc | $1,000 | Nov 30, 2026 |
-| [Therapy.com Mental Health Scholarship](https://www.bartlesvillescholars.org/scholarship-lookup) | Young Scholars of Bartlesville Inc | $2,250 | Nov 30, 2026 |
-| [PNA Scholarships](https://pnamidsouth.org/pna-scholarship/) | Memphis & Shelby County Council on Aging Inc | $7,000 | Nov 30, 2026 |
-| [TCGIS Capstone Trip Scholarship](https://www.gaimn.org/scholarships) | Germanic-American Institute |  | Nov 30, 2026 |
-| [Cooke Foundation College Scholarship](https://cfcga.org/for-students/other-local-scholarships/) | Community Foundation of Central Georgia |  | Nov 30, 2026 |
-| Cheon Am Scholarship Foundation | Cheon Am Scholarship Foundation | $1,000 | Nov 30, 2026 |
-| Frye Family Foundation | Frye Family Foundation |  | Nov 30, 2026 |
-| [All-American Pest Control STEAM Trailblazer Scholarship](https://www.allamericanpestcontrol.com/steam-scholarship) | All-American Pest Control | $50,000 | Nov 30, 2026 |
-| [Rumba Meats USHLI Scholarship](https://www.bartlesvillescholars.org/scholarship-lookup) | Young Scholars of Bartlesville Inc | $1,000 | Nov 30, 2026 |
-| [Don Quijote Education Scholarship](https://pccf.gives/scholarships/) | Porter County Community Foundation Inc |  | Nov 30, 2026 |
-| [Emily and Hugh Kendrick Family Scholarship](https://www.npmapestworld.org/content-pages/scholarships/emily-and-hugh-kendrick-family-scholarship/) | National Pest Management Association (NPMA) | $1,000 | Nov 30, 2026 |
-| [Future Leadership Scholarship](https://www.jacksoncf.org/scholarships) | Jackson Community Foundation |  | Nov 30, 2026 |
-| [NTGCR Scholarships](https://www.ntgcr.com/scholarships) | National Tribal Gaming Commissioners Regulators | $2,500 | Nov 30, 2026 |
-| [PMI Minnesota Scholarship](https://www.pmi-mn.org/) | Project Management Institute | $2,500 | Nov 30, 2026 |
-| [Boster Bio Scholarship](https://www.kish.edu/admission-aid/paying/financial-aid/scholarships/) | Kishwaukee College Foundation | $1,000 | Nov 30, 2026 |
-| [PNA Scholarships for Post-Undergraduate Studies in Aging](https://pnamidsouth.org/pna-scholarship/) | Memphis & Shelby County Council on Aging Inc | $7,000 | Nov 30, 2026 |
-| [Wisconsin Roofing Contractors Association Scholarship](https://wrcaonline.org/scholarship/) | Wisconsin Roofing Contractors Association (WRCA) | $1,500 | Nov 30, 2026 |
-| [RehabSeekers Scholarship](https://www.kirkwood.edu/get-started/paying-for-college/scholarships/external-scholarships) | RehabSeekers | $2,000 | Nov 30, 2026 |
-| [John Galt Scholarship for Future Supply Chain Leaders](https://johngalt.com/scholarships) | John Galt Solutions | $10,000 | Nov 30, 2026 |
-| [Michele Hudson St. Patrick Preschool Scholarship](https://www.miamicountyfoundation.org/scholarships/current-scholarships) | Miami County Foundation |  | Nov 30, 2026 |
-| [Arrow Exterminators Endowed Scholarship](https://www.npmapestworld.org/content-pages/scholarships/arrow-exterminators-scholarship/) | Arrow Exterminators | $1,000 | Nov 30, 2026 |
-| Lincoln Foundation | Lincoln Foundation |  | Nov 30, 2026 |
-| [All-American Pest Control STEAM Trailblazer Scholarship](https://www.npmapestworld.org/content-pages/scholarships/all-american-pest-control-steam-trailblazer-scholarship/) | National Pest Management Association (NPMA) | $1,000 | Nov 30, 2026 |
-| Diamond Jubilee Fund of Ksb 232 Fam | Diamond Jubilee Fund of Ksb 232 Fam |  | Nov 30, 2026 |
-| [United States Based Academic Scholarships](https://isaca.secure-platform.com/2027awardrecipients/page/ISACAfoundation/aboutscholarships) | Information Systems Audit and Control Association Inc Group |  | Nov 30, 2026 |
-| [Space to Succeed Scholarship](https://thestoragecenter.com/self-storage/scholarship/) | The Storage Center | $8,500 | Nov 30, 2026 |
-| Miner Charitable Foundation Inc | Miner Charitable Foundation Inc |  | Nov 30, 2026 |
-| Charles G Berwind Foundation Inc | Charles G Berwind Foundation Inc |  | Nov 30, 2026 |
-| Miriam E Alsobrooks Educational Scholarship | Miriam E Alsobrooks Educational |  | Nov 30, 2026 |
-| [Shelly Leeke Law Firm Scholarship](https://www.accesslex.org/databank) | Shelly Leeke Law Firm, LLC |  | Nov 30, 2026 |
-| [American Welding Society Scholarship](https://www.kish.edu/admission-aid/paying/financial-aid/scholarships/) | Kishwaukee College Foundation |  | Nov 30, 2026 |
-| [Larry Wagenknecht Leadership Scholarship](https://michiganpharmacyfoundation.org/mpf-initiatives/scholarships/) | Michigan Pharmacy Foundation | $3,500 | Nov 30, 2026 |
-| [Safe Cycling Scholarship](https://felixgonzalezlaw.com/2026-safe-cycling-scholarship/) | Felix Gonzalez Law Firm | $1,000 | Nov 30, 2026 |
-| [Focused Driver Scholarship](https://www.lafrattalaw.com/2026-focused-driver-scholarship/) | La Fratta Law Firm | $1,000 | Nov 30, 2026 |
-| Korean Senior Citizens Association of San Fernando Valley Scholarship | Korean Senior Citizens Association of San Fernando Valley |  | Nov 30, 2026 |
-| [Joe Thomas Endowed Scholarship](https://www.npmapestworld.org/content-pages/scholarships/joe-thomas-scholarship/) | National Pest Management Association (NPMA) | $1,000 | Nov 30, 2026 |
-| [Andrew Flusche Scholarship Contest](https://www.andrewflusche.com/scholarship/) | Andrew Flusche, PLC | $500 | Nov 30, 2026 |
-| [Lisa Michelle Memorial Fund Scholarship](https://thelmmfund.org/scholarships/) | Lisa Michelle Memorial Fund | $1,000 | Nov 30, 2026 |
-| [Merck Animal Health Scholarship](https://www.avmf.org/grants-and-scholarships/scholarships/merck-animal-health-scholarship/) | Merck Animal Health | $10,000 | Nov 30, 2026 |
-| [Saraswati Joni Boon Memorial Award](https://cacfonline.org/scholarships/) | Charlottesville Area Community Foundation | $10,000 | Nov 30, 2026 |
-| [Uniform Advantage-AACN Scholarship](https://www.aacnnursing.org/foundation/scholarships/uniform-advantage) | American Association of Colleges of Nursing | $2,500 | Nov 30, 2026 |
-| [Girls Inc. Headquarters Scholarships](https://girlsincdenver.org/scholarships) | Girls Incorporated of Metro Denver | $25,000 | Nov 30, 2026 |
-| [PMI-MN Scholarship](https://www.pmi-mn.org/content/pmi-mn-scholarship) | Project Management Institute - Minnesota Chapter | $2,500 | Nov 30, 2026 |
-| [San Fernando Valley Audubon Society Scholarship](https://www.moorparkcollege.edu/departments/student-services/scholarship-office/scholarship-search-databases) | San Fernando Valley Audubon Society | $1,000 | Nov 30, 2026 |
-| [Bruce and Evelyn Bowman Scholarship](https://www.npmapestworld.org/content-pages/scholarships/bruce-and-evelyn-bowman-scholarship/) | National Pest Management Association (NPMA) | $1,000 | Nov 30, 2026 |
-| Charles E Curry Foundation and Educational Scholarship Fund | Charles E Curry Foundation and Educational Scholarship Fund |  | Nov 30, 2026 |
-| [$500 Easy Scholarship: Ripple Effect](https://dosomething.org/action/ripple) | DoSomething | $1,000 | Nov 30, 2026 |
-| The Bordui Foundation | The Bordui Foundation |  | Nov 30, 2026 |
-| [Education Matters Scholarship](https://www.unigo.com/scholarships/our-scholarships/education-matters-scholarship) | Colville Tribes | $5,000 | Nov 30, 2026 |
-| [Emily and Hugh Kendrick Scholarship](https://www.npmapestworld.org/content-pages/scholarships/emily-and-hugh-kendrick-family-scholarship/) | National Pest Management Association (NPMA) | $1,000 | Nov 30, 2026 |
-| [Moran, Allen & Associates Family Law Attorneys Future Advocates Scholarship](https://www.moorparkcollege.edu/departments/student-services/scholarship-office/scholarship-search-databases) | The Moorpark College Foundation | $1,000 | Nov 30, 2026 |
-| [AMTA Massage Therapy Journal Scholarship](https://www.lsc.edu/foundation/scholarship-opportunities/external-scholarship-opportunities/) | Lake Superior College Foundation Inc | $5,000 | Nov 30, 2026 |
-| [Great Lakes Chapter NDIA STEM Scholarship Program](https://ndiagreatlakes.org/scholarships/) | National Defense Industrial Association-Great Lakes Chapter |  | Nov 30, 2026 |
-| [Education and Certification Scholarships](https://www.jcahpo.org/foundation/scholarships/) | Jcahpo Education and Research Foundation |  | Nov 30, 2026 |
-| [Arizona Friends of Foster Children Foundation Scholarship](https://www.affcf.org/scholarships/scholarship-guidelines) | Arizona Friends of Foster Children Foundation | $5,000 | Nov 30, 2026 |
-| [Jennie B. Busch Memorial Education and Certification Scholarships](https://www.jcahpo.org/foundation/scholarships/) | Jcahpo Education and Research Foundation |  | Nov 30, 2026 |
-| [Smart Rides Scholarship](https://www.accesslex.org/scholarship/smart-rides-scholarship) | Accesslex Institute | $1,000 | Nov 30, 2026 |
-| [Graycen Vargo Excellence Award Scholarship](https://www.npmapestworld.org/content-pages/scholarships/graycen-vargo-excellence-award-scholarship/) | National Pest Management Association (NPMA) | $3,000 | Nov 30, 2026 |
-| [CTP Scholarships](https://www.saginawfoundation.org/ctp/) | Saginaw Community Foundation | $2,000 | Nov 30, 2026 |
-| [Illinois Cheerleading Coaches Association Scholarship](https://cheericca.org/awards/scholarship/) | Illinois Cheerleading Coaches Association | $25,000 | Nov 30, 2026 |
-| [Building Relationships to Advance Opportunities (BRAVO) Law Scholarships](https://scholarshipamerica.org/students/scholarships-for-veterans/) | Lancaster County Community Foundation | $5,000 | Nov 30, 2026 |
-| [Dr. Phil Koehler Scholarship](https://www.npmapestworld.org/content-pages/scholarships/dr-phil-koehler-scholarship/) | National Pest Management Association (NPMA) | $1,000 | Nov 30, 2026 |
-| [Welder Training Scholarship](https://www.aws.org/career-resources/students/scholarships/welder-training-scholarship/) | American Welding Society Foundation, Inc. | $1,000 | Nov 30, 2026 |
-| [CLFP Member Company Scholarship](https://www.clfp.com/scholarship-program) | California League of Food Processors | $2,500 | Nov 30, 2026 |
-| [E. Raymond Crim, III Scholarship](https://www.npmapestworld.org/content-pages/scholarships/e-raymond-crim-iii-scholarship/) | National Pest Management Association (NPMA) | $1,000 | Nov 30, 2026 |
-| The Pitts Family Foundation Inc | The Pitts Family Foundation Inc |  | Nov 30, 2026 |
-| Costa Farms Scholarship Foundation Inc | Costa Farms Scholarship Foundation Inc |  | Nov 30, 2026 |
-| [Vogt Educational & Leadership Scholarship](https://www.cflouisville.org/scholarships/apply-today/) | Community Foundation of Louisville | $12,000 | Nov 30, 2026 |
-| [Safety on the Road Scholarship](https://lonestarinjuryattorneys.com/scholarship/) | Lone Star Injury Attorneys | $1,000 | Nov 30, 2026 |
-| [Dorothy North McNeal Scholarship](https://opportunities.uncf.org/s/program-landing-page?id=a2iVJ00000iAxK1YAK) | UNCF | $50,000 | Nov 30, 2026 |
-| [American Legion Department of Pennsylvania High School Oratorical Scholarship Program](https://www.sallie.com/scholarships/scholly/american-legion-department-of-pennsylvania-high-school-oratorical-scholarship-program) | The American Legion Department of Pennsylvania | $2,000 | Nov 30, 2026 |
-| [PortraitFlip Art & Design Scholarship](https://www.portraitflip.com/portraitflip-art-scholarship/) | PortraitFlip LLC, 200 Continental | $1,000 | Nov 30, 2026 |
 | [Breeder's Choice Gelbvieh Bull Futurity Scholarship](https://gelbvieh.org/juniors/scholarships) | American Gelbvieh Foundation | $1,000 | Dec 1, 2026 |
 | [FAEMSE EMT and Paramedic Scholarship](https://www.faemsefoundation.org/index.html) | Florida Association of EMS Educators Foundation | $500 | Dec 1, 2026 |
 | [Ronald V. Dellums Memorial SMART Scholarship](https://www.smartscholarship.org/smart?id=kb_article&sys_id=5eb87d811b1f6d504e7ba820f54bcbf7) | United States Department of Defense (DoD) | $46,000 | Dec 1, 2026 |

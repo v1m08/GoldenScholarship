@@ -1,14 +1,11 @@
 # Mississippi State University scholarships
 
-Mississippi State, MS · 219 open · 90 with no date listed · 0 closed (not shown)
+Mississippi State, MS · 216 open · 90 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/mississippi-state-university-176080)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Dr. Robert Richard Erk Memorial Endowed Scholarship](https://msstate.academicworks.com/opportunities/48625) |  | Nov 30, 2026 |
-| [Ralph, Marian and Pamela Erk Memorial Endowed Scholarship](https://msstate.academicworks.com/opportunities/86585) |  | Nov 30, 2026 |
-| [Robert Adam Erk Memorial Endowed Scholarship](https://msstate.academicworks.com/opportunities/86583) |  | Nov 30, 2026 |
 | [4-H Academic Scholarship](https://msstate.academicworks.com/opportunities/95570) | $500 | Dec 1, 2026 |
 | [Anchor Club Scholarship](https://msstate.academicworks.com/opportunities/95553) |  | Dec 1, 2026 |
 | [Art Scholarships](https://www.caad.msstate.edu/scholarships/art) | $100 | Dec 1, 2026 |

@@ -1,13 +1,11 @@
 # Towson University scholarships
 
-Towson, MD · 32 open · 83 with no date listed · 3 closed (not shown)
+Towson, MD · 30 open · 83 with no date listed · 5 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/towson-university-164076)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Applied Ethics and National Security Endowed Scholarship](https://towson.academicworks.com/opportunities/10308) | $2,000 | Nov 30, 2026 |
-| [Mid-Atlantic CIO Forum Scholarship](https://towson.academicworks.com/opportunities/10474) |  | Nov 30, 2026 |
 | [Champions for C.H.A.S.E." Children's Health, Autism and Special Education Student Scholarship](https://towson.academicworks.com/opportunities/10178) |  | Dec 1, 2026 |
 | [Kahlert Foundation Scholarships for Incoming Students](https://www.towson.edu/fcsm/departments/uteach/scholarships.html) | $12,000 | Dec 1, 2026 |
 | [Steve Kasin Scholarship](https://towson.academicworks.com/opportunities/10047) | $1,000 | Dec 7, 2026 |

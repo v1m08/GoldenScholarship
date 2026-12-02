@@ -1,12 +1,11 @@
 # Thomas More University scholarships
 
-Crestview Hills, KY · 22 open · 13 with no date listed · 0 closed (not shown)
+Crestview Hills, KY · 21 open · 13 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/thomas-more-university-157809)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Griswold Home Care Annual Scholarship](https://apps.thomasmore.edu/WebApps/Scholarships/?id=176) | $1,000 | Nov 30, 2026 |
 | [ASHRAE Scholarship Program](https://apps.thomasmore.edu/WebApps/Scholarships/?id=62) |  | Dec 1, 2026 |
 | [James Graham Brown Scholars Program](https://www.thomasmore.edu/admissions/scholarships-financial-aid/scholarships) |  | Dec 15, 2026 |
 | [AFTE Scholarship (for Forensic Science majors)](https://apps.thomasmore.edu/WebApps/Scholarships/?id=195) | $2,000 | Jan 1, 2027 |

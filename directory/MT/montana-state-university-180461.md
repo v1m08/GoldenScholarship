@@ -1,29 +1,11 @@
 # Montana State University scholarships
 
-Bozeman, MT · 1,254 open · 33 with no date listed · 7 closed (not shown)
+Bozeman, MT · 1,236 open · 33 with no date listed · 25 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/montana-state-university-180461)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [CrossHarbor Capital Partners Culinary Arts Scholarship](https://montana.academicworks.com/opportunities/26934) |  | Nov 30, 2026 |
-| [Fulfilling Potential Program Scholarship](https://montana.academicworks.com/opportunities/29333) |  | Nov 30, 2026 |
-| [Gallatin College MSU Scholarship (Spring)](https://montana.academicworks.com/opportunities/26303) |  | Nov 30, 2026 |
-| [Gallatin Lodge 6 Masonic Scholarship](https://montana.academicworks.com/opportunities/29328) |  | Nov 30, 2026 |
-| [Gene Haas Foundation Machining Scholarship](https://montana.academicworks.com/opportunities/27406) |  | Nov 30, 2026 |
-| [Glacier Restaurant Group Culinary Arts Scholarship](https://montana.academicworks.com/opportunities/27445) |  | Nov 30, 2026 |
-| [Hellier-Raymond Scholarship](https://montana.academicworks.com/opportunities/27548) |  | Nov 30, 2026 |
-| [Ken R. Flikkema Memorial Scholarship](https://montana.academicworks.com/opportunities/29330) |  | Nov 30, 2026 |
-| [Kenneth and Karen Kress Photonics Scholarship](https://montana.academicworks.com/opportunities/29331) |  | Nov 30, 2026 |
-| [Kolka Family Scholarship](https://montana.academicworks.com/opportunities/26805) |  | Nov 30, 2026 |
-| [LARK Culinary Arts Scholarship](https://montana.academicworks.com/opportunities/27932) |  | Nov 30, 2026 |
-| [Lovgren HVAC-R Scholarship](https://montana.academicworks.com/opportunities/28040) |  | Nov 30, 2026 |
-| [Montana Ale Works Scholarship](https://montana.academicworks.com/opportunities/28295) |  | Nov 30, 2026 |
-| [MPQA Photonics and Laser Technology Scholarship](https://montana.academicworks.com/opportunities/29953) |  | Nov 30, 2026 |
-| [Pennmont Foundation, Inc. Scholarship (Spring)](https://montana.academicworks.com/opportunities/28543) |  | Nov 30, 2026 |
-| [Photonics Scholarship](https://montana.academicworks.com/opportunities/28547) |  | Nov 30, 2026 |
-| [Royce Walker Memorial Scholarship](https://montana.academicworks.com/opportunities/29662) |  | Nov 30, 2026 |
-| [Sage Lodge Culinary Arts Scholarship](https://montana.academicworks.com/opportunities/28754) |  | Nov 30, 2026 |
 | [Cory and Diane Knapp Pulfrey Rural Teaching Scholarship](https://montana.academicworks.com/opportunities/26930) |  | Dec 1, 2026 |
 | [Kiesling Family Scholarship](https://montana.academicworks.com/opportunities/27901) |  | Dec 1, 2026 |
 | [Lersbak Family Rural Education Scholarship](https://montana.academicworks.com/opportunities/29641) |  | Dec 1, 2026 |

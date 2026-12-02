@@ -1,13 +1,11 @@
 # Minnesota State University-Mankato scholarships
 
-Mankato, MN · 379 open · 9 with no date listed · 6 closed (not shown)
+Mankato, MN · 377 open · 9 with no date listed · 8 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/minnesota-state-university-mankato-173920)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Chester and Helen Carkoski Scholarship](https://mnsu.academicworks.com/opportunities/23272) | $1,000 | Nov 30, 2026 |
-| [Officer Robert Doeden Policing Studies Equipment Fund](https://mnsu.academicworks.com/opportunities/24628) | $1,000 | Nov 30, 2026 |
 | [Professional School Counseling Program Pathway Grant](https://mnsu.academicworks.com/opportunities/26179) |  | Dec 4, 2026 |
 | [Iron Range Engineering S-STEM Scholarship](https://mnsu.academicworks.com/opportunities/26170) | $10,000 | Dec 13, 2026 |
 | [Presidential Scholarship](https://mnsu.academicworks.com/opportunities/25042) | $5,000–$20,000 | Jan 15, 2027 |

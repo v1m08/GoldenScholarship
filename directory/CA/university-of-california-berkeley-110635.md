@@ -1,12 +1,11 @@
 # University of California-Berkeley scholarships
 
-Berkeley, CA · 2 open · 34 with no date listed · 0 closed (not shown)
+Berkeley, CA · 1 open · 34 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-california-berkeley-110635)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Berkeley Law Opportunity Scholarship](https://www.law.berkeley.edu/admissions/financial-aid/jd-financial-aid/jd-scholarships/berkeley-law-opportunity-scholarship/) |  | Nov 30, 2026 |
 | [Emergency Grant and Scholarships](https://undocu.berkeley.edu/financial-support/uc-berkeley-support/emergency-grants) | $1,200 | Dec 3, 2026 |
 | [ADP Scholarship](https://www.law.berkeley.edu/admissions/financial-aid/llm-financial-aid/scholarships/) |  | not listed |
 | [Alexander Marsden "Captain" Kidd Scholarship](https://www.law.berkeley.edu/admissions/financial-aid/jd-financial-aid/jd-scholarships/) | $5,000 | not listed |

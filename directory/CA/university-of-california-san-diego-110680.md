@@ -1,13 +1,11 @@
 # University of California-San Diego scholarships
 
-La Jolla, CA · 4 open · 104 with no date listed · 25 closed (not shown)
+La Jolla, CA · 2 open · 104 with no date listed · 27 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-california-san-diego-110680)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Chancellor's Scholarships for Entering First-Year](https://fas.ucsd.edu/types/scholarships/chancellors-scholarships-for-entering-freshmen.html) | $5,000 | Nov 30, 2026 |
-| [Regents Scholarships for Entering Freshmen](https://fas.ucsd.edu/types/scholarships/regents-scholarships-for-entering-freshmen.html) | $5,000 | Nov 30, 2026 |
 | [Chancellor's Associates Scholarship](https://fas.ucsd.edu/types/scholarships/entering-freshmen.html) | $10,000–$40,000 | Mar 2, 2027 |
 | [Middle Class Scholarship](https://fas.ucsd.edu/types/scholarships/middle-class-scholarship.html) | $8,616 | Mar 2, 2027 |
 | [Afsahi-Eklund '90 Family Scholarship](https://fas.ucsd.edu/types/scholarships/continuing-undergraduate-students.html) | $2,000 | not listed |

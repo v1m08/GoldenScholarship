@@ -1,12 +1,11 @@
 # College of Southern Maryland scholarships
 
-La Plata, MD · 88 open · 2 with no date listed · 119 closed (not shown)
+La Plata, MD · 87 open · 2 with no date listed · 120 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/college-of-southern-maryland-162122)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Charles County "Commissioners Care" Scholarship](https://csmd.academicworks.com/opportunities/7464) | $1,000 | Nov 30, 2026 |
 | [Bill Rollins Completer's Scholarship Endowment](https://csmd.academicworks.com/opportunities/7510) | $900 | Dec 31, 2026 |
 | [Bill Wood Memorial Spanish Scholarship](https://csmd.academicworks.com/opportunities/7691) | $500 | Dec 31, 2026 |
 | [C. Emmitt Woodey Theatre Scholarship](https://csmd.academicworks.com/opportunities/7614) | $1,000 | Dec 31, 2026 |

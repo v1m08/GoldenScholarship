@@ -1,12 +1,11 @@
 # Frederick Community College scholarships
 
-Frederick, MD · 44 open · 0 with no date listed · 142 closed (not shown)
+Frederick, MD · 43 open · 0 with no date listed · 143 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/frederick-community-college-162557)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [40&8 Nurses Training Scholarship](https://frederick.academicworks.com/opportunities/9944) | $500 | Nov 30, 2026 |
 | [E. Lynn and Betty M. Follin Scholarship](https://frederick.academicworks.com/opportunities/9606) |  | Dec 31, 2026 |
 | [William H. and Marianne E. Browning Memorial Scholarship](https://frederick.academicworks.com/opportunities/9761) |  | Dec 31, 2026 |
 | [Alan Patrick Linton, Jr. Scholarship](https://frederick.academicworks.com/opportunities/9569) |  | Jan 15, 2027 |

@@ -1,12 +1,11 @@
 # University of Wisconsin-Stevens Point scholarships
 
-Stevens Point, WI · 6 open · 7 with no date listed · 1 closed (not shown)
+Stevens Point, WI · 5 open · 7 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-wisconsin-stevens-point-240480)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Shannon Marie & Louis Porter Smith Foundation Scholarship](https://www.uwsp.edu/wausau/wausau-scholarships/) | $1,000 | Nov 30, 2026 |
 | [Uwsp Foundation Scholarships](https://www.uwsp.edu/wausau/wausau-scholarships/) |  | Dec 1, 2026 |
 | [Wausau Scholarships](https://www.uwsp.edu/wausau/wausau-scholarships/) | $1,500 | Dec 1, 2026 |
 | [Polish Women's Cultural Club of Milwaukee Scholarship](https://www.uwsp.edu/financial-aid-and-veteran-services/scholarships/) |  | Jan 10, 2027 |

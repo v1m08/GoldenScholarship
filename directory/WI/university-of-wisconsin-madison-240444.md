@@ -1,14 +1,11 @@
 # University of Wisconsin-Madison scholarships
 
-Madison, WI · 426 open · 67 with no date listed · 504 closed (not shown)
+Madison, WI · 423 open · 67 with no date listed · 507 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-wisconsin-madison-240444)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Dr. Robert M. and Alice K. Senty Enhancement Fund - CPC](https://wisc.academicworks.com/opportunities/107642) |  | Nov 30, 2026 |
-| [Wayne Pferdehirt Memorial Scholarship](https://wisc.academicworks.com/opportunities/114564) | $2,600 | Nov 30, 2026 |
-| [Wisconsin 4-H Horse Association Scholarship](https://4h.extension.wisc.edu/opportunities/wisconsin-4-h-scholarships/) |  | Nov 30, 2026 |
 | [Boren Awards](https://iris.wisc.edu/funding/students/boren/) | $30,000 | Dec 1, 2026 |
 | [Boren Scholarships/Fellowships](https://iris.wisc.edu/funding/students/boren/) | $30,000 | Dec 1, 2026 |
 | [ELPA Travel Application](https://wisc.academicworks.com/opportunities/107276) | $350 | Dec 1, 2026 |

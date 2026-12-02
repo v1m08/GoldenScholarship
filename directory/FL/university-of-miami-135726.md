@@ -1,12 +1,11 @@
 # University of Miami scholarships
 
-Coral Gables, FL · 8 open · 66 with no date listed · 0 closed (not shown)
+Coral Gables, FL · 7 open · 66 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-miami-135726)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Ph.D. Springboard Grants](https://www.grad.miami.edu/about/costs-fellowships-and-other-funding/fellowships,-financial-aid,-and-other-funding-opportunities/graduate-school-fellowships-and-scholarships/phd-springboard-grants/index.html) | $5,000 | Nov 30, 2026 |
 | [Dean's Fellowship](https://www.grad.miami.edu/about/costs-fellowships-and-other-funding/fellowships,-financial-aid,-and-other-funding-opportunities/graduate-school-fellowships-and-scholarships/deans-fellowship/index.html) | $1,500 | Feb 14, 2027 |
 | [Maytag Fellowship](https://www.grad.miami.edu/about/costs-fellowships-and-other-funding/fellowships,-financial-aid,-and-other-funding-opportunities/graduate-school-fellowships-and-scholarships/maytag-fellowship/index.html) | $30,000 | Feb 14, 2027 |
 | [UM Fellowship](https://www.grad.miami.edu/about/costs-fellowships-and-other-funding/fellowships,-financial-aid,-and-other-funding-opportunities/graduate-school-fellowships-and-scholarships/um-fellowship/index.html) | $40,250 | Feb 14, 2027 |

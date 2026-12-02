@@ -1,12 +1,11 @@
 # University of Baltimore scholarships
 
-Baltimore, MD · 68 open · 10 with no date listed · 1 closed (not shown)
+Baltimore, MD · 67 open · 10 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-baltimore-161873)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Near Completer Carnegie Grant](https://ubalt.academicworks.com/opportunities/3950) |  | Nov 30, 2026 |
 | [Ajit Ahuja Memorial Scholarship](https://ubalt.academicworks.com/opportunities/3929) |  | Dec 11, 2026 |
 | [Anita E. Harewood Memorial Scholarship](https://ubalt.academicworks.com/opportunities/4182) | $2,500 | Dec 11, 2026 |
 | [Arnold and Virgie Williams Scholarship Fund](https://ubalt.academicworks.com/opportunities/4453) |  | Dec 11, 2026 |

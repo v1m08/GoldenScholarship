@@ -1,13 +1,11 @@
 # University of Oregon scholarships
 
-Eugene, OR · 26 open · 40 with no date listed · 9 closed (not shown)
+Eugene, OR · 24 open · 40 with no date listed · 11 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-oregon-209551)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [DAAD Study and RISE Scholarships](https://urds.uoregon.edu/daad-study-and-rise-scholarships) |  | Nov 30, 2026 |
-| [Lafayette Fellowship](https://urds.uoregon.edu/Lafayette) |  | Nov 30, 2026 |
 | [Challenge Yourself Scholarship](https://financialaid.uoregon.edu/scholarship-bulletin-board) |  | Dec 14, 2026 |
 | [BenGlassLaw Referee and Umpire Leadership Scholarship](https://financialaid.uoregon.edu/scholarship-bulletin-board) | $2,500 | Dec 15, 2026 |
 | [Children of Injured Workers Scholarship](https://financialaid.uoregon.edu/scholarship-bulletin-board) | $1,000 | Dec 16, 2026 |

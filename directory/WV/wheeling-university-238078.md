@@ -1,12 +1,11 @@
 # Wheeling University scholarships
 
-Wheeling, WV · 4 open · 43 with no date listed · 0 closed (not shown)
+Wheeling, WV · 3 open · 43 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/wheeling-university-238078)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Competitive Scholarships](https://wheeling.edu/admissions/financial-aid/scholarships-grants/competitive-scholarships/) |  | Nov 30, 2026 |
 | [West Virginia Promise Scholarship](https://wheeling.edu/admissions/financial-aid/scholarships-grants/federal-state-grants/) |  | Mar 1, 2027 |
 | [West Virginia Grant](https://wheeling.edu/admissions/financial-aid/scholarships-grants/federal-state-grants/) |  | Apr 15, 2027 |
 | [Knights of Columbus Scholarship](https://wheeling.edu/admissions/financial-aid/scholarships-grants/endowed-scholarships/) |  | Jul 15, 2027 |

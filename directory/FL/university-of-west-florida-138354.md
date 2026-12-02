@@ -1,15 +1,11 @@
 # University of West Florida scholarships
 
-Pensacola, FL · 10 open · 39 with no date listed · 248 closed (not shown)
+Pensacola, FL · 6 open · 39 with no date listed · 252 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-west-florida-138354)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [ARGO Scholars Program](https://uwf.academicworks.com/opportunities/9433) | $3,000 | Nov 30, 2026 |
-| [Jane G. and Fred K. Seligman Scholarship](https://uwf.academicworks.com/opportunities/9419) | $1,000 | Nov 30, 2026 |
-| [John C. Pace, Jr. Scholars](https://uwf.academicworks.com/opportunities/9055) | $3,000 | Nov 30, 2026 |
-| [Kugelman Honors Program Scholarship](https://uwf.academicworks.com/opportunities/9120) | $1,000 | Nov 30, 2026 |
 | [Argos Community Impact Scholarship (Spring Cycle)](https://uwf.academicworks.com/opportunities/9023) | $1,000 | Dec 1, 2026 |
 | [National Merit Finalist Scholarship](https://uwf.edu/admissions/undergraduate/cost-and-financial-aid/awards-and-scholarships/freshman-scholarships/) |  | Mar 1, 2027 |
 | [Pensacola Pledge Scholarship](https://uwf.edu/admissions/undergraduate/cost-and-financial-aid/awards-and-scholarships/pensacola-pledge-scholarship/) | $2,000 | Mar 1, 2027 |

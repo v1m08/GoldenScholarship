@@ -1,29 +1,11 @@
 # Grand Rapids Community College scholarships
 
-Grand Rapids, MI · 19 open · 273 with no date listed · 2 closed (not shown)
+Grand Rapids, MI · 1 open · 273 with no date listed · 20 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/grand-rapids-community-college-170055)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Creative Writing Scholarship & Display Magazine Writing Award](https://grcc.academicworks.com/opportunities/9312) |  | Nov 30, 2026 |
-| [Dr. Phillip Sigal Peace & Justice Memorial](https://grcc.academicworks.com/opportunities/9617) | $1,400 | Nov 30, 2026 |
-| [Elva VanHaitsma English Scholarship](https://grcc.academicworks.com/opportunities/9843) |  | Nov 30, 2026 |
-| [English Department Scholarship](https://grcc.academicworks.com/opportunities/9417) |  | Nov 30, 2026 |
-| [Excellence in Education Legacy Scholarship](https://grcc.academicworks.com/opportunities/9317) | $1,000 | Nov 30, 2026 |
-| [Helen Beuker & Barb LaBelle Scholarship](https://grcc.academicworks.com/opportunities/9366) | $2,000 | Nov 30, 2026 |
-| [Jane Beld-Smith Nursing Scholarship](https://grcc.academicworks.com/opportunities/9654) |  | Nov 30, 2026 |
-| [Jessica Berens Human Resources Professional Scholarship](https://grcc.academicworks.com/opportunities/9306) | $1,000 | Nov 30, 2026 |
-| [John Regenmorter Scholarship](https://grcc.academicworks.com/opportunities/9524) | $600 | Nov 30, 2026 |
-| [Marinus Swets Scholarship](https://grcc.academicworks.com/opportunities/9613) |  | Nov 30, 2026 |
-| [Maureen M. Munger Dental Auxiliary Scholarship](https://grcc.academicworks.com/opportunities/9487) |  | Nov 30, 2026 |
-| [McNabb Journalism Scholarship](https://grcc.academicworks.com/opportunities/9580) |  | Nov 30, 2026 |
-| [Michael Flanagan Memorial Scholarship](https://grcc.academicworks.com/opportunities/9593) |  | Nov 30, 2026 |
-| [Milo M. Brown Memorial](https://grcc.academicworks.com/opportunities/9727) | $1,000 | Nov 30, 2026 |
-| [Officer Robert A. Kozminski Scholarship Fund](https://grcc.academicworks.com/opportunities/9754) |  | Nov 30, 2026 |
-| [Quota Club of Grand Rapids](https://grcc.academicworks.com/opportunities/9253) | $900 | Nov 30, 2026 |
-| [The Hope Scholarship](https://grcc.academicworks.com/opportunities/9641) | $1,000 | Nov 30, 2026 |
-| [UAW Terry Lint Memorial Scholarship](https://grcc.academicworks.com/opportunities/9794) |  | Nov 30, 2026 |
 | [McClellan Occupational Therapy Assisting Scholarship](https://grcc.academicworks.com/opportunities/9559) |  | Nov 1, 2027 |
 | [Access to ASL, LLC- Interpreter Scholarship](https://grcc.academicworks.com/opportunities/10018) | $500 | not listed |
 | [AESF Society Scholarship](https://grcc.academicworks.com/opportunities/9590) | $300 | not listed |

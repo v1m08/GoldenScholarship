@@ -1,12 +1,11 @@
 # University of Kentucky scholarships
 
-Lexington, KY · 11 open · 47 with no date listed · 3 closed (not shown)
+Lexington, KY · 10 open · 47 with no date listed · 4 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-kentucky-157085)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [UK HealthCare Enterprise Scholarship Program](https://ukhealthcare.uky.edu/about/scholarships) | $667 | Nov 30, 2026 |
 | [Competitive Scholarships](https://studentsuccess.uky.edu/financial-aid-and-scholarships/academic-scholarships/incoming-freshmen-scholarships) |  | Dec 1, 2026 |
 | [Education Abroad Grants](https://honors.uky.edu/opportunities/scholarships-grants-and-awards) | $2,000 | Dec 1, 2026 |
 | [Selective Scholarships](https://studentsuccess.uky.edu/financial-aid-and-scholarships/academic-scholarships/incoming-freshmen-scholarships) |  | Dec 1, 2026 |

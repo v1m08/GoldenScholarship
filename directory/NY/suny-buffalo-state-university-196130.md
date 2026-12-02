@@ -1,16 +1,11 @@
 # SUNY Buffalo State University scholarships
 
-Buffalo, NY · 49 open · 6 with no date listed · 89 closed (not shown)
+Buffalo, NY · 44 open · 6 with no date listed · 94 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/suny-buffalo-state-university-196130)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Bengal Scholarship](https://financialaid.buffalostate.edu/scholarships-fall-2024-and-prior) | $1,000 | Nov 30, 2026 |
-| [Erie County (Ny) Student Scholarship](https://financialaid.buffalostate.edu/scholarships-fall-2024-and-prior) |  | Nov 30, 2026 |
-| [Muriel A. Howard Honors Scholarship](https://financialaid.buffalostate.edu/scholarships-fall-2024-and-prior) | $2,500 | Nov 30, 2026 |
-| [Presidential Scholarship](https://financialaid.buffalostate.edu/scholarships-fall-2024-and-prior) |  | Nov 30, 2026 |
-| [Provost Scholarship](https://financialaid.buffalostate.edu/scholarships-fall-2024-and-prior) | $2,000 | Nov 30, 2026 |
 | [Alpha Sigma Alpha Evelyn G. Bell Scholarship Fund](https://buffalostate.academicworks.com/opportunities/10627) |  | Jan 15, 2027 |
 | [Barbara and Donald Nelson Scholarship in Design Fund](https://buffalostate.academicworks.com/opportunities/10635) | $1,000 | Jan 15, 2027 |
 | [Barbara and Donald Nelson Scholarship in Fine Arts Fund](https://buffalostate.academicworks.com/opportunities/10637) | $1,000 | Jan 15, 2027 |

@@ -1,12 +1,11 @@
 # University of California-Santa Barbara scholarships
 
-Santa Barbara, CA · 9 open · 15 with no date listed · 3 closed (not shown)
+Santa Barbara, CA · 8 open · 15 with no date listed · 4 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-california-santa-barbara-110705)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Critical Language Scholarship](https://uged.ucsb.edu/national-scholarships) |  | Nov 30, 2026 |
 | [Goldwater Scholarship](https://uged.ucsb.edu/national-scholarships) | $7,500 | Dec 15, 2026 |
 | [Udall Scholarship](https://uged.ucsb.edu/national-scholarships) | $7,000 | Feb 1, 2027 |
 | [Beinecke Scholarship](https://uged.ucsb.edu/national-scholarships) | $4,000–$34,000 | Feb 15, 2027 |

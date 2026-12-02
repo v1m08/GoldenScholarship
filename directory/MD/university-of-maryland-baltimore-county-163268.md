@@ -1,17 +1,11 @@
 # University of Maryland-Baltimore County scholarships
 
-Baltimore, MD · 29 open · 6 with no date listed · 64 closed (not shown)
+Baltimore, MD · 23 open · 6 with no date listed · 70 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-maryland-baltimore-county-163268)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [AARP - Erickson School Scholarship](https://umbc.academicworks.com/opportunities/9197) |  | Nov 30, 2026 |
-| [Anthony J. Mullen Endowed Scholarship](https://umbc.academicworks.com/opportunities/9199) |  | Nov 30, 2026 |
-| [Dr. Albin O. Kuhn Scholarship Endowment](https://umbc.academicworks.com/opportunities/9201) |  | Nov 30, 2026 |
-| [Erickson School Graduate Fellowship Fund](https://umbc.academicworks.com/opportunities/9203) |  | Nov 30, 2026 |
-| [M&T Foundation Student Award Endowment for the Erickson School of Aging](https://umbc.academicworks.com/opportunities/9207) |  | Nov 30, 2026 |
-| [William Colson Scholarship Fund](https://umbc.academicworks.com/opportunities/9209) |  | Nov 30, 2026 |
 | [Hattie M. Strong Foundation](https://umbc.academicworks.com/opportunities/9162) | $7,500 | Dec 1, 2026 |
 | [School of Education Scholarship](https://umbc.academicworks.com/opportunities/9160) |  | Dec 1, 2026 |
 | [Make Your Mark Leadership Scholarship](https://umbc.academicworks.com/opportunities/9011) | $4,000 | Dec 5, 2026 |

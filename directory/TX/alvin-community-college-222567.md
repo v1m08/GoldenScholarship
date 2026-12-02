@@ -1,12 +1,11 @@
 # Alvin Community College scholarships
 
-Alvin, TX · 31 open · 4 with no date listed · 81 closed (not shown)
+Alvin, TX · 30 open · 4 with no date listed · 82 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/alvin-community-college-222567)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Alvin College Health Information Management Department Scholarship](https://alvincollege.academicworks.com/opportunities/2810) | $500 | Nov 30, 2026 |
 | [Alvin College Polysomnography Department Scholarship](https://alvincollege.academicworks.com/opportunities/2741) | $500 | Dec 1, 2026 |
 | [AC Foundation MaSH Scholarship](https://alvincollege.academicworks.com/opportunities/2803) | $750–$1,000 | Dec 6, 2026 |
 | [AC Foundation Diane Flatland Scholarship](https://alvincollege.academicworks.com/opportunities/2895) | $3,500 | Dec 14, 2026 |

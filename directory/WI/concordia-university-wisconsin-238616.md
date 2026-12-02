@@ -1,12 +1,11 @@
 # Concordia University-Wisconsin scholarships
 
-Mequon, WI · 27 open · 39 with no date listed · 2 closed (not shown)
+Mequon, WI · 26 open · 39 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/concordia-university-wisconsin-238616)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Focused Driver Scholarship](https://www.cuw.edu/admissions/financial-aid/scholarships-grants.html) | $1,000 | Nov 30, 2026 |
 | [Saving Smiles Scholarship](https://www.cuw.edu/admissions/financial-aid/scholarships-grants.html) | $1,000 | Dec 2, 2026 |
 | [Lifeguard Heroes Scholarship](https://www.cuw.edu/admissions/financial-aid/scholarships-grants.html) | $1,000 | Dec 7, 2026 |
 | [Burress Injury Law Underdog Scholarship](https://www.cuw.edu/admissions/financial-aid/scholarships-grants.html) | $5,000 | Dec 9, 2026 |

@@ -1,12 +1,11 @@
 # Central Michigan University scholarships
 
-Mount Pleasant, MI · 7 open · 123 with no date listed · 2 closed (not shown)
+Mount Pleasant, MI · 6 open · 123 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/central-michigan-university-169248)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Fall and Spring awards](https://www.cmich.edu/offices-departments/office-scholarships-financial-aid/scholarships/scholarship-universe/scholarship-universe-assistance) |  | Nov 30, 2026 |
 | [CMU Scholarships](https://www.cmich.edu/undergraduate/cost-aid-scholarships/scholarships) | $5,500 | Dec 1, 2026 |
 | [Admission Transfer Scholarships](https://www.cmich.edu/academics/honors-program/current-students/admission-current-transfer-students) | $2,500 | Dec 21, 2026 |
 | [Lem Tucker Scholarship](https://www.cmich.edu/academics/colleges/college-arts-media/student-services/scholarships/lem-tucker-scholarship) |  | Jan 29, 2027 |

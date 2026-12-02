@@ -1,12 +1,11 @@
 # The University of Texas at Austin scholarships
 
-Austin, TX · 52 open · 1,272 with no date listed · 22 closed (not shown)
+Austin, TX · 51 open · 1,272 with no date listed · 23 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-texas-at-austin-228778)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [David Laude Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Nov 30, 2026 |
 | [COLA: Bologna Summer Program Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |
 | [COLA: Climate Change, Ecosystems, and Human Dynamics Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |
 | [COLA: Exploring the History of American and French Sign Languages Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |

@@ -1,12 +1,11 @@
 # SUNY College at Potsdam scholarships
 
-Potsdam, NY · 24 open · 1 with no date listed · 0 closed (not shown)
+Potsdam, NY · 23 open · 1 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/suny-college-at-potsdam-196200)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Winton H Buddington Reading Scholarship](https://potsdam.academicworks.com/opportunities/12355) |  | Nov 30, 2026 |
 | [Internship Program Award (Annual Internship Award)](https://potsdam.academicworks.com/opportunities/12353) |  | Jan 31, 2027 |
 | [Bernard Yik Keung Kwan Scholarship for Internships & Travel](https://potsdam.academicworks.com/opportunities/12395) |  | Feb 8, 2027 |
 | [Bruce & Barbara Conroe Study Abroad Scholarship](https://potsdam.academicworks.com/opportunities/12371) |  | Feb 8, 2027 |

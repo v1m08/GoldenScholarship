@@ -1,14 +1,11 @@
 # California State University-Northridge scholarships
 
-Northridge, CA · 15 open · 7 with no date listed · 0 closed (not shown)
+Northridge, CA · 12 open · 7 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/california-state-university-northridge-110608)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Matt Winn EHSS Memorial Scholarship](https://csun.academicworks.com/opportunities/7573) | $2,500–$10,000 | Nov 30, 2026 |
-| [Peggy Searight Memorial Scholarship](https://csun.academicworks.com/opportunities/7575) | $1,000 | Nov 30, 2026 |
-| [Sociology Department Scholarship Awards](https://csun.academicworks.com/opportunities/7596) | $250–$500 | Nov 30, 2026 |
 | [Associated Students Scholarship](https://csun.academicworks.com/opportunities/7328) | $2,000 | Jan 11, 2027 |
 | [Jewish Studies Scholarship](https://csun.academicworks.com/opportunities/7483) | $1,000 | Jan 15, 2027 |
 | [Jody Myers Memorial Scholarship for Jewish Studies Majors](https://csun.academicworks.com/opportunities/7278) | $1,500 | Jan 15, 2027 |

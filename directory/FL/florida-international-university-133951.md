@@ -1,26 +1,11 @@
 # Florida International University scholarships
 
-Miami, FL · 41 open · 27 with no date listed · 25 closed (not shown)
+Miami, FL · 26 open · 27 with no date listed · 40 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/florida-international-university-133951)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [3M First Generation Scholarship](https://fiu.academicworks.com/opportunities/22953) |  | Nov 30, 2026 |
-| [Alexa M. Duran Memorial First Generation Scholarship](https://fiu.academicworks.com/opportunities/22903) |  | Nov 30, 2026 |
-| [Assurant Group Scholarship](https://fiu.academicworks.com/opportunities/22941) | $1,000 | Nov 30, 2026 |
-| [BMI Eminent Scholars Program Scholarship](https://fiu.academicworks.com/opportunities/22957) | $6,000 | Nov 30, 2026 |
-| [Dr. Gladys West Trimble First Generation Scholarship](https://fiu.academicworks.com/opportunities/22955) | $15,000 | Nov 30, 2026 |
-| [Fred Hoover Physics Scholarship](https://fiu.academicworks.com/opportunities/22245) | $2,000 | Nov 30, 2026 |
-| [Generations Ahead Scholarship Dependents](https://fiu.academicworks.com/opportunities/22879) | $2,000–$3,000 | Nov 30, 2026 |
-| [Generations Ahead Scholarship Faculty/Staff](https://fiu.academicworks.com/opportunities/22880) | $2,000–$3,000 | Nov 30, 2026 |
-| [Healthcare MBA Academic Program - Academic Affairs Scholarship - FIU Scholarships](https://business.fiu.edu/academics/graduate/healthcare-mba-online/scholarships/index.html) | $12,000 | Nov 30, 2026 |
-| [John F. Stack, Jr. First Generation Scholarship](https://fiu.academicworks.com/opportunities/22950) | $1,500 | Nov 30, 2026 |
-| [Miami Marlins Foundation First Generation Scholarship](https://fiu.academicworks.com/opportunities/22948) |  | Nov 30, 2026 |
-| [Ozzie Ritchey Scholarship](https://fiu.academicworks.com/opportunities/22939) | $1,000 | Nov 30, 2026 |
-| [The Grant Cardone Foundation First Generation Scholarship](https://fiu.academicworks.com/opportunities/22765) |  | Nov 30, 2026 |
-| [UWS Armando Alejandre Jr. Memorial Scholarship](https://fiu.academicworks.com/opportunities/22499) |  | Nov 30, 2026 |
-| [UWS Sedano's Family 1st Generation Scholarship](https://fiu.academicworks.com/opportunities/22984) |  | Nov 30, 2026 |
 | [Golden Scholars Bridge Program](https://fiu.academicworks.com/opportunities/22707) |  | Dec 1, 2026 |
 | [Rosado Miami Scholars Award](https://fiu.academicworks.com/opportunities/22916) | $1,000 | Dec 1, 2026 |
 | [B&N Book Scholarship](https://fiu.academicworks.com/opportunities/22843) | $300 | Dec 7, 2026 |

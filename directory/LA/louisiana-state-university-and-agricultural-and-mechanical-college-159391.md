@@ -1,28 +1,11 @@
 # Louisiana State University and Agricultural & Mechanical College scholarships
 
-Baton Rouge, LA · 23 open · 142 with no date listed · 0 closed (not shown)
+Baton Rouge, LA · 6 open · 142 with no date listed · 17 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/louisiana-state-university-and-agricultural-and-mechanical-college-159391)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Alton and Hillery Scavo Award](https://lsu.academicworks.com/opportunities/45450) |  | Nov 30, 2026 |
-| [Andrea M. Daugherty Memorial Travel Award in Interior Design](https://lsu.academicworks.com/opportunities/46550) |  | Nov 30, 2026 |
-| [French Studies Student Travel Support Fund](https://lsu.academicworks.com/opportunities/44879) |  | Nov 30, 2026 |
-| [Future Storytellers Internship Fund](https://lsu.academicworks.com/opportunities/39964) |  | Nov 30, 2026 |
-| [Geography and Anthropology Graduate Student Fieldwork-Robert C. West Fund](https://lsu.academicworks.com/opportunities/46492) |  | Nov 30, 2026 |
-| [Jack Rettig International Scholarship](https://lsu.academicworks.com/opportunities/45136) |  | Nov 30, 2026 |
-| [Jeffrey C. Landis Travel Scholarship in the School of Architecture](https://lsu.academicworks.com/opportunities/47303) |  | Nov 30, 2026 |
-| [Joy Louise Sullivan Memorial Travel Abroad Scholarship](https://lsu.academicworks.com/opportunities/46653) |  | Nov 30, 2026 |
-| [LABASH '89 Student Development Scholarship Fund](https://lsu.academicworks.com/opportunities/47289) |  | Nov 30, 2026 |
-| [Martin Johnson Experiential](https://lsu.academicworks.com/opportunities/47788) |  | Nov 30, 2026 |
-| [Marvin Ragland, Jr. Family International Travel Scholarship](https://lsu.academicworks.com/opportunities/45145) |  | Nov 30, 2026 |
-| [Ogden Honors College Study Abroad Scholarship](https://lsu.academicworks.com/opportunities/46718) |  | Nov 30, 2026 |
-| [Robert B. Allen Scholarship for Student Travel Abroad](https://lsu.academicworks.com/opportunities/45068) |  | Nov 30, 2026 |
-| [Simon Chang Biochemistry Support Fund](https://lsu.academicworks.com/opportunities/45806) |  | Nov 30, 2026 |
-| [Student Affairs Emergency Support Fund](https://lsu.academicworks.com/opportunities/16430) |  | Nov 30, 2026 |
-| [Tipton Associates Endowed Travel Award](https://lsu.academicworks.com/opportunities/46805) |  | Nov 30, 2026 |
-| [Undine Livaudais Fitzgerald Student Award](https://lsu.academicworks.com/opportunities/47600) |  | Nov 30, 2026 |
 | [LSUAM \| Rick and Lisa Ampil Endowed Scholarship](https://lsu.academicworks.com/opportunities/51403) |  | Dec 1, 2026 |
 | [Chatelain Endowment for Experiential Opportunities](https://lsu.academicworks.com/opportunities/46194) |  | Dec 30, 2026 |
 | [LSU School of Art Scholarships & Awards](https://design.lsu.edu/student-life/scholarships/art-scholarships/) |  | Mar 1, 2027 |

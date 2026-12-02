@@ -1,12 +1,11 @@
 # University of California-Irvine scholarships
 
-Irvine, CA · 1 open · 32 with no date listed · 0 closed (not shown)
+Irvine, CA · 0 open · 32 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-california-irvine-110653)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [UC Irvine Distinguished Scholarships Category](https://www.ofas.uci.edu/scholarships/applying-for-scholarships.php) |  | Nov 30, 2026 |
 | [Accenture Endowed Outstanding Junior Award](https://ics.uci.edu/financial-aid-and-scholarships/undergraduate-financial-awards/) |  | not listed |
 | [Alice Lowell Memorial Scholarship](https://www.arts.uci.edu/students/scholarships) |  | not listed |
 | [AstaireAwards Scholarship](https://www.arts.uci.edu/students/scholarships) |  | not listed |

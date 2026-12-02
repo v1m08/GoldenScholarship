@@ -1,12 +1,11 @@
 # College of Southern Nevada scholarships
 
-Las Vegas, NV · 7 open · 7 with no date listed · 1 closed (not shown)
+Las Vegas, NV · 6 open · 7 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/college-of-southern-nevada-182005)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [CSN Mission Graduation Scholarship](https://www.csn.edu/commencement/mission-graduation-scholarship) | $500 | Nov 30, 2026 |
 | [A Bright Start Scholarship](https://www.csn.edu/csn-bright-star-scholarship) |  | Dec 13, 2026 |
 | [CSN Bright Start Scholarship](https://www.csn.edu/csn-bright-star-scholarship) |  | Dec 13, 2026 |
 | [Boren Scholarships](https://www.borenawards.org/apply-now) |  | Jan 27, 2027 |

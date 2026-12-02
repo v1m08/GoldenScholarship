@@ -1,13 +1,11 @@
 # Florida State University scholarships
 
-Tallahassee, FL · 665 open · 37 with no date listed · 126 closed (not shown)
+Tallahassee, FL · 663 open · 37 with no date listed · 128 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/florida-state-university-134097)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Ben Rosenbloom Memorial Service Scholarship](https://thecenter.fsu.edu/scholarships-awards/ben-rosenbloom-memorial-service-scholarship) | $1,000 | Nov 30, 2026 |
-| [College of Arts and Sciences Study Abroad Awards - Summer Semester Abroad](https://fsu.academicworks.com/opportunities/43754) | $4,000 | Nov 30, 2026 |
 | [Presidential Scholars Program - FSU](https://presidentialscholars.fsu.edu/) | $14,000 | Dec 1, 2026 |
 | [International Programs Scholarship - Summer Application](https://fsu.academicworks.com/opportunities/43621) |  | Dec 30, 2026 |
 | [A. Pauline "Polly" Shelley Endowment - Summer Application](https://fsu.academicworks.com/opportunities/43208) |  | Feb 1, 2027 |

@@ -1,12 +1,11 @@
 # St. Mary's University scholarships
 
-San Antonio, TX · 3 open · 32 with no date listed · 0 closed (not shown)
+San Antonio, TX · 2 open · 32 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/st-mary-s-university-228149)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Greehey Fellows Scholarship](https://www.stmarytx.edu/academics/business/programs-and-centers/greehey-fellows-scholarship/) | $20,000 | Nov 30, 2026 |
 | [Greehey Scholars Program](https://www.stmarytx.edu/academics/business/programs-and-centers/greehey-scholars-program/) | $20,000 | Feb 3, 2027 |
 | [St. Louis Scholars Award](https://www.stmarytx.edu/admission/cost-aid/financial-aid-resources/scholarships/st-louis-scholars-award/) | $5,000 | Mar 1, 2027 |
 | [Alumni Association Scholarship for Current St. Mary's University Undergraduate Students](https://www.stmarytx.edu/admission/cost-aid/financial-aid-resources/scholarships/) |  | not listed |

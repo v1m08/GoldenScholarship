@@ -1,17 +1,11 @@
 # San Francisco State University scholarships
 
-San Francisco, CA · 25 open · 44 with no date listed · 379 closed (not shown)
+San Francisco, CA · 19 open · 44 with no date listed · 385 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/san-francisco-state-university-122597)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Academic Excellence Scholarship for San Francisco State Scholars Program in Accounting](https://sfsu.academicworks.com/opportunities/23865) | $1,000 | Nov 30, 2026 |
-| [Aidan M. Dunne Endowed Scholarship for Accounting Students](https://sfsu.academicworks.com/opportunities/23938) | $1,000 | Nov 30, 2026 |
-| [Mary M. Geong Endowed Scholarship in Accounting](https://sfsu.academicworks.com/opportunities/23899) | $500 | Nov 30, 2026 |
-| [Paul Wiese Memorial Scholarship](https://sfsu.academicworks.com/opportunities/23874) | $2,500 | Nov 30, 2026 |
-| [The ASCEND Scholarship](https://sfsu.academicworks.com/opportunities/23882) | $1,000 | Nov 30, 2026 |
-| [The National Association of Black Accountants (NABA) Scholarship](https://sfsu.academicworks.com/opportunities/23392) | $1,000 | Nov 30, 2026 |
 | [Associated Students/Jack Adams Memorial Scholarship](https://sfsu.academicworks.com/opportunities/22479) | $1,500 | Jan 31, 2027 |
 | [College of Business/Associated Students Scholarship](https://sfsu.academicworks.com/opportunities/22480) | $1,500 | Jan 31, 2027 |
 | [College of Education/Associated Students Scholarship](https://sfsu.academicworks.com/opportunities/22483) | $1,500 | Jan 31, 2027 |

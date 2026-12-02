@@ -1,12 +1,11 @@
 # Concordia Seminary scholarships
 
-Saint Louis, MO · 14 open · 8 with no date listed · 0 closed (not shown)
+Saint Louis, MO · 13 open · 8 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/concordia-seminary-177092)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Wampner-Hoffmyer Scholarship](https://www.csl.edu/admissions/financial-aid/scholarships/all-scholarships/) |  | Nov 30, 2026 |
 | [Dora Maclellan Brown Ministry Scholarship](https://www.csl.edu/admissions/financial-aid/scholarships/all-scholarships/) |  | Feb 15, 2027 |
 | [Milt and Sally Knabusch Ministerial & Parochial School Teacher Endowed Scholarship Fund](https://www.csl.edu/admissions/financial-aid/scholarships/all-scholarships/) |  | Feb 21, 2027 |
 | [Juliette M. Atherton Scholarship - Seminary Studies](https://www.csl.edu/admissions/financial-aid/scholarships/all-scholarships/) |  | Feb 26, 2027 |

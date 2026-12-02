@@ -1,12 +1,11 @@
 # University of Kansas scholarships
 
-Lawrence, KS · 30 open · 73 with no date listed · 5 closed (not shown)
+Lawrence, KS · 29 open · 73 with no date listed · 6 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-kansas-155317)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [EOF Child Care Grant 2026-2027](https://ku.academicworks.com/opportunities/49931) |  | Nov 30, 2026 |
 | [KU Access Scholarship](https://admissions.ku.edu/afford/scholarships) | $32,000 | Dec 1, 2026 |
 | [Emergency Grant Application](https://ku.academicworks.com/opportunities/49837) | $500 | Dec 10, 2026 |
 | [School of Journalism and Mass Communications Incoming Student Scholarship Application](https://ku.academicworks.com/opportunities/49068) |  | Dec 15, 2026 |

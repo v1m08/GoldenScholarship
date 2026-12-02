@@ -1,12 +1,11 @@
 # University of Wyoming scholarships
 
-Laramie, WY · 181 open · 18 with no date listed · 18 closed (not shown)
+Laramie, WY · 180 open · 18 with no date listed · 19 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-wyoming-240727)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Haub School of Environment and Natural Resources Student Research and Creative Activities Grant](https://uwyo.academicworks.com/opportunities/51422) | $1,000 | Nov 30, 2026 |
 | [Western Undergraduate Exchange (WUE)/Nebraska Awards](https://www.uwyo.edu/sfa/scholarships/non-residents/wue.html) | $14,000 | Jan 5, 2027 |
 | [Western Undergraduate Exchange (WUE)/Nebraska Transfer Awards](https://www.uwyo.edu/sfa/scholarships/transfers/wue_transfer.html) | $14,000 | Jan 5, 2027 |
 | [Trustee's Scholars Award](https://www.uwyo.edu/sfa/scholarships/residents/trustees.html) |  | Jan 19, 2027 |

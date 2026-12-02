@@ -1,12 +1,11 @@
 # DePaul University scholarships
 
-Chicago, IL · 34 open · 65 with no date listed · 169 closed (not shown)
+Chicago, IL · 33 open · 65 with no date listed · 170 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/depaul-university-144740)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Joe and Jane Owen Scholarship in Economics](https://depaul.academicworks.com/opportunities/58070) | $2,500 | Nov 30, 2026 |
 | [DePaul Leadership Scholarship Application](https://depaul.academicworks.com/opportunities/18044) | $8,500 | Dec 1, 2026 |
 | [School of Music Award](https://www.depaul.edu/tuition-and-aid/scholarships) |  | Dec 1, 2026 |
 | [Dr. H. Woods Bowman Endowed Award](https://depaul.academicworks.com/opportunities/56992) |  | Dec 13, 2026 |

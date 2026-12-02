@@ -1,14 +1,11 @@
 # Salisbury University scholarships
 
-Salisbury, MD · 245 open · 8 with no date listed · 42 closed (not shown)
+Salisbury, MD · 242 open · 8 with no date listed · 45 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/salisbury-university-163851)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Presidential High-Impact Learning Experience Awards](https://salisbury.academicworks.com/opportunities/5330) | $1,200 | Nov 30, 2026 |
-| [Rick Dudley Scholarship Fund for Graduate Students with Disabilities](https://salisbury.academicworks.com/opportunities/5317) | $750 | Nov 30, 2026 |
-| [Sea Gull Sibling Scholarship](https://salisbury.academicworks.com/opportunities/6009) |  | Nov 30, 2026 |
 | [Crabtree Diversity of Thought Sales Scholarship](https://salisbury.academicworks.com/opportunities/5959) | $2,500 | Dec 1, 2026 |
 | [Faculty Memorial Scholarship](https://salisbury.academicworks.com/opportunities/5340) | $1,000 | Dec 1, 2026 |
 | [George E. Miles Scholarship](https://salisbury.academicworks.com/opportunities/5832) |  | Dec 1, 2026 |

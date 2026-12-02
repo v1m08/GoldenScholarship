@@ -1,12 +1,11 @@
 # Southern Illinois University Edwardsville scholarships
 
-Edwardsville, IL · 114 open · 41 with no date listed · 5 closed (not shown)
+Edwardsville, IL · 113 open · 41 with no date listed · 6 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/southern-illinois-university-edwardsville-149231)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Chris and Debbie Smith Pharmacy Scholarship Endowment](https://siue.academicworks.com/opportunities/19457) | $6,000 | Nov 30, 2026 |
 | [ACT Jerry Kane Public Service Award](https://siue.academicworks.com/opportunities/19354) | $5,000 | Jan 31, 2027 |
 | [Adrienne Nicole Martin Memorial Scholarship in Art Therapy](https://siue.academicworks.com/opportunities/19109) | $1,000 | Jan 31, 2027 |
 | [AIGA (Graphic Design Award)](https://siue.academicworks.com/opportunities/19690) | $50 | Jan 31, 2027 |

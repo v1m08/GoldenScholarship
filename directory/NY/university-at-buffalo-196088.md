@@ -1,12 +1,11 @@
 # University at Buffalo scholarships
 
-Buffalo, NY · 221 open · 11 with no date listed · 802 closed (not shown)
+Buffalo, NY · 220 open · 11 with no date listed · 803 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-at-buffalo-196088)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [James Hansen Memorial Endowment Fund](https://buffalo.academicworks.com/opportunities/26771) |  | Nov 30, 2026 |
 | [A.F.R.O.T.C. Scholarship Fund](https://buffalo.academicworks.com/opportunities/26045) | $250 | Dec 1, 2026 |
 | [A.G. Marcus Meads Memorial Scholarship](https://buffalo.academicworks.com/opportunities/25024) | $50 | Dec 1, 2026 |
 | [Albert and Henrietta Ziegele, Jr. Scholarship](https://buffalo.academicworks.com/opportunities/23734) |  | Dec 1, 2026 |
