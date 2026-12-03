@@ -1,12 +1,11 @@
 # University of Virginia-Main Campus scholarships
 
-Charlottesville, VA · 2 open · 65 with no date listed · 2 closed (not shown)
+Charlottesville, VA · 1 open · 65 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-virginia-main-campus-234076)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Jefferson Scholars Program](https://www.jeffersonscholars.org/scholarships/walentas-faqs) |  | Dec 1, 2026 |
 | Scholarships for Trailblazers Inc |  | Jul 31, 2027 |
 | [Alumni Family Scholarship](https://uvaalumni.org/scholarships/alumni-family-scholarship/) | $5,000 | not listed |
 | [Ann O'Brien Leone Scholarship](https://uvaalumni.org/scholarships/alumni-association-awards/ann-obrien-leone-scholarship/) |  | not listed |

@@ -1,12 +1,11 @@
 # Texas A&M University-College Station scholarships
 
-College Station, TX · 4 open · 38 with no date listed · 0 closed (not shown)
+College Station, TX · 3 open · 38 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/texas-a-and-m-university-college-station-228723)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Craig and Galen Brown Foundation Scholarships](https://www.sallie.com/scholarships/scholly/craig-and-galen-brown-foundation-scholarships) | $2,000 | Dec 1, 2026 |
 | [Diana Feierabend and Comer Family Endowed Scholarship in Business](https://disability.tamu.edu/resources/scholarships/) | $1,000 | Feb 1, 2027 |
 | [Rick and James Beck Memorial Endowed Scholarship](https://eccb.tamu.edu/undergraduate-scholarships/) |  | Mar 15, 2027 |
 | [Texas Forestry Association - W. Goodrich Jones Memorial Award](https://eccb.tamu.edu/undergraduate-scholarships/) |  | Mar 15, 2027 |

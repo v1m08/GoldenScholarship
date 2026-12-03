@@ -1,16 +1,11 @@
 # University of Kentucky scholarships
 
-Lexington, KY · 10 open · 47 with no date listed · 4 closed (not shown)
+Lexington, KY · 5 open · 47 with no date listed · 9 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-kentucky-157085)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Competitive Scholarships](https://studentsuccess.uky.edu/financial-aid-and-scholarships/academic-scholarships/incoming-freshmen-scholarships) |  | Dec 1, 2026 |
-| [Education Abroad Grants](https://honors.uky.edu/opportunities/scholarships-grants-and-awards) | $2,000 | Dec 1, 2026 |
-| [Selective Scholarships](https://studentsuccess.uky.edu/financial-aid-and-scholarships/academic-scholarships/incoming-freshmen-scholarships) |  | Dec 1, 2026 |
-| [William C. Parker Belonging Scholarship](https://studentsuccess.uky.edu/financial-aid-and-scholarships/academic-scholarships/incoming-freshmen-scholarships) |  | Dec 1, 2026 |
-| [William C. Parker Scholarship](https://studentsuccess.uky.edu/financial-aid-and-scholarships/academic-scholarships/incoming-freshmen-scholarships) |  | Dec 1, 2026 |
 | [Ashland Inc. Legal Scholarship](https://law.uky.edu/admissions/financing-your-legal-education/scholarships) | $20,000 | Feb 1, 2027 |
 | [Bert Combs Scholarship](https://law.uky.edu/admissions/financing-your-legal-education/scholarships) | $20,000 | Feb 1, 2027 |
 | [UK Army ROTC Scholarships](https://armyrotc.as.uky.edu/scholarships) | $300 | Feb 4, 2027 |

@@ -1,13 +1,11 @@
 # Abilene Christian University scholarships
 
-Abilene, TX · 4 open · 25 with no date listed · 1 closed (not shown)
+Abilene, TX · 2 open · 25 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/abilene-christian-university-222178)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Cultures of ACU Award](https://acu.edu/admissions-aid/scholarships/first-year/) |  | Dec 1, 2026 |
-| [Honors Fellowship Award](https://acu.edu/admissions-aid/scholarships/first-year/) | $2,000 | Dec 1, 2026 |
 | [Art and Design Scholarships](https://acu.edu/admissions-aid/scholarships/first-year/) |  | Mar 1, 2027 |
 | [Speech and Debate Team Scholarship](https://acu.edu/admissions-aid/scholarships/first-year/) |  | Apr 1, 2027 |
 | [ACU Academic Scholarships](https://acu.edu/admissions-aid/scholarships/first-year/) |  | not listed |

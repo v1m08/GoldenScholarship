@@ -1,13 +1,11 @@
 # DePaul University scholarships
 
-Chicago, IL · 33 open · 65 with no date listed · 170 closed (not shown)
+Chicago, IL · 31 open · 65 with no date listed · 172 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/depaul-university-144740)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [DePaul Leadership Scholarship Application](https://depaul.academicworks.com/opportunities/18044) | $8,500 | Dec 1, 2026 |
-| [School of Music Award](https://www.depaul.edu/tuition-and-aid/scholarships) |  | Dec 1, 2026 |
 | [Dr. H. Woods Bowman Endowed Award](https://depaul.academicworks.com/opportunities/56992) |  | Dec 13, 2026 |
 | [Michella McMaster Endowed Scholarship](https://depaul.academicworks.com/opportunities/57499) |  | Dec 13, 2026 |
 | [Vincent de Paul Ministry of Service Endowed Scholarship](https://depaul.academicworks.com/opportunities/57586) |  | Dec 13, 2026 |

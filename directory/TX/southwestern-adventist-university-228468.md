@@ -1,12 +1,11 @@
 # Southwestern Adventist University scholarships
 
-Keene, TX · 1 open · 18 with no date listed · 0 closed (not shown)
+Keene, TX · 0 open · 18 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/southwestern-adventist-university-228468)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [3-Way Match Scholarship](https://catalog.swau.edu/3way-match-scholarship) | $500 | Dec 1, 2026 |
 | [Admission Award](https://swau.edu/financial-aid/types-of-aid/scholarships/) | $1,000 | not listed |
 | [Clarence Dortch Memorial Scholarship](https://swau.edu/give/stories-of-scholarships/clarence-w-dortch-scholarship/) |  | not listed |
 | [Daniel A. and Ruth M. McAdams Scholarship](https://swau.edu/give/stories-of-scholarships/daniel-ruth-mcadams-scholarship/) |  | not listed |

@@ -1,12 +1,11 @@
 # Northwestern State University of Louisiana scholarships
 
-Natchitoches, LA · 1 open · 427 with no date listed · 0 closed (not shown)
+Natchitoches, LA · 0 open · 427 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/northwestern-state-university-of-louisiana-160038)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [The Kappa Iota Fidelis](https://nsula.academicworks.com/opportunities/1449) | $400 | Dec 1, 2026 |
 | [1958/1959 Anacoco High School Starting Five Sch](https://nsula.academicworks.com/opportunities/111) |  | not listed |
 | [51 The Greatest Scholarship](https://nsula.academicworks.com/opportunities/114) |  | not listed |
 | [A.A. Fredericks Scholarship](https://nsula.academicworks.com/opportunities/117) |  | not listed |

@@ -1,14 +1,11 @@
 # Seton Hall University scholarships
 
-South Orange, NJ · 15 open · 31 with no date listed · 0 closed (not shown)
+South Orange, NJ · 12 open · 31 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/seton-hall-university-186584)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Carnegie Endowment Junior Fellowship](https://www.shu.edu/scholarships/carnegie-endowment-junior-fellowship.html) | $33,000 | Dec 1, 2026 |
-| [Goldwater Scholarship](https://www.shu.edu/scholarships/goldwater-scholarship.html) | $7,500 | Dec 1, 2026 |
-| [James C. Gaither Junior Fellows Program](https://www.shu.edu/scholarships/james-c-gaither-junior-fellows-program.html) | $42,000 | Dec 1, 2026 |
 | [Catholic High School Achievement Award](https://www.shu.edu/undergraduate-admissions/scholarships.html) | $2,000 | Jan 15, 2027 |
 | [Joseph W. Cardinal Tobin Scholarship](https://www.shu.edu/undergraduate-admissions/scholarships.html) | $2,500 | Jan 15, 2027 |
 | [RISE Scholarship](https://www.shu.edu/undergraduate-admissions/scholarships.html) | $6,000 | Jan 15, 2027 |

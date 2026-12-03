@@ -1,12 +1,11 @@
 # New York University scholarships
 
-New York, NY · 2 open · 37 with no date listed · 2 closed (not shown)
+New York, NY · 1 open · 37 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/new-york-university-193900)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [AnBryce Scholarship](https://www.law.nyu.edu/financialaid/jdscholarships/anbryce) | $600 | Dec 1, 2026 |
 | [Hurst Review-AACN Nursing Scholarship](https://nursing.nyu.edu/current-students/scholarships/hurst-review-aacn-nursing-scholarship) | $2,500 | Aug 1, 2027 |
 | [Advancing Women in Business Scholarship](https://www.stern.nyu.edu/programs-admissions/full-time-mba/financial-aid/scholarships) |  | not listed |
 | [Alumni Scholarship](https://www.stern.nyu.edu/portal-partners/financial-aid/scholarships-fellowships/merit-based) | $60,000 | not listed |

@@ -1,16 +1,11 @@
 # University of Wisconsin-Madison scholarships
 
-Madison, WI · 423 open · 67 with no date listed · 507 closed (not shown)
+Madison, WI · 418 open · 67 with no date listed · 512 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-wisconsin-madison-240444)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Boren Awards](https://iris.wisc.edu/funding/students/boren/) | $30,000 | Dec 1, 2026 |
-| [Boren Scholarships/Fellowships](https://iris.wisc.edu/funding/students/boren/) | $30,000 | Dec 1, 2026 |
-| [ELPA Travel Application](https://wisc.academicworks.com/opportunities/107276) | $350 | Dec 1, 2026 |
-| [Graduate Assistance in Areas of National Need (GAANN) Fellowship - Current Students](https://wisc.academicworks.com/opportunities/107615) |  | Dec 1, 2026 |
-| [Russian Flagship Program](https://wisc.academicworks.com/opportunities/107612) | $15,000 | Dec 1, 2026 |
 | [American Family Insurance Scholarship](https://wisc.academicworks.com/opportunities/114548) | $2,500 | Dec 11, 2026 |
 | [Epic Systems Scholarship](https://wisc.academicworks.com/opportunities/114542) | $2,500 | Dec 11, 2026 |
 | [GE Healthcare Scholarship](https://wisc.academicworks.com/opportunities/114539) | $2,500 | Dec 11, 2026 |

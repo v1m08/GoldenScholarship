@@ -1,12 +1,11 @@
 # Boston University scholarships
 
-Boston, MA · 5 open · 35 with no date listed · 1 closed (not shown)
+Boston, MA · 4 open · 35 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/boston-university-164988)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Presidential Scholarship](https://www.bu.edu/admissions/tuition-aid/scholarships-financial-aid/first-year-merit/) |  | Dec 1, 2026 |
 | [Advancing the Arts Scholarship](https://www.bu.edu/met/admissions/financial-aid/scholarships/advancing-the-arts-scholarship/) | $2,500 | Mar 1, 2027 |
 | [Bunker Hill Community College Scholarship Award](https://www.bu.edu/admissions/tuition-aid/scholarships-financial-aid/transfer-merit-scholarships/) |  | Mar 1, 2027 |
 | [Phi Theta Kappa Scholarship Award](https://www.bu.edu/admissions/tuition-aid/scholarships-financial-aid/transfer-merit-scholarships/) |  | Mar 1, 2027 |

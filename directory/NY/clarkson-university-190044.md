@@ -1,12 +1,11 @@
 # Clarkson University scholarships
 
-Potsdam, NY · 3 open · 5 with no date listed · 0 closed (not shown)
+Potsdam, NY · 2 open · 5 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/clarkson-university-190044)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Clarkson Visit Scholarship](https://www.clarkson.edu/about/visit-clarkson) | $4,000 | Dec 1, 2026 |
 | [Alumni Connection Awards](https://www.clarkson.edu/admissions-aid/clarkson-school/financial-aid-costs-and-scholarships-clarkson-school) | $500 | Feb 1, 2027 |
 | [Heintzelman Cape Cod Scholars Program](https://www.clarkson.edu/heintzelman-cape-cod-scholars-program) | $12,500 | Feb 1, 2027 |
 | [Alumni Family Award](https://www.clarkson.edu/admissions-aid/transfer/financial-aid-scholarships) | $500 | not listed |

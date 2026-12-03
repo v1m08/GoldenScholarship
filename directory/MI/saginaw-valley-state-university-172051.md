@@ -1,12 +1,11 @@
 # Saginaw Valley State University scholarships
 
-University Center, MI · 342 open · 11 with no date listed · 0 closed (not shown)
+University Center, MI · 341 open · 11 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/saginaw-valley-state-university-172051)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [President's Scholarship](https://www.svsu.edu/financialaid/typesoffinancialaid/scholarships/academicscholarships/) |  | Dec 1, 2026 |
 | [Dr. Mamie T. Thorns and Dr. Martin Luther King, Jr. Leadership Award](https://svsu.academicworks.com/opportunities/19696) | $1,500 | Jan 5, 2027 |
 | [1st State Bank - The Bank for Business Endowed Scholarship](https://svsu.academicworks.com/opportunities/19577) | $700 | Mar 15, 2027 |
 | [Abou Traore Student Scholarship](https://svsu.academicworks.com/opportunities/19724) | $1,000 | Mar 15, 2027 |

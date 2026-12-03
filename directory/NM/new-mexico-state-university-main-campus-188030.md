@@ -1,14 +1,11 @@
 # New Mexico State University-Main Campus scholarships
 
-Las Cruces, NM · 5 open · 19 with no date listed · 0 closed (not shown)
+Las Cruces, NM · 2 open · 19 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/new-mexico-state-university-main-campus-188030)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Hadley Honors Scholarship](https://fa.nmsu.edu/scholarships/index.html) | $4,000 | Dec 1, 2026 |
-| [Out-of-State Scholarships](https://admissions.nmsu.edu/cost-and-aid/scholarships.html) | $2,500 | Dec 1, 2026 |
-| [President's Associates Excellence Scholarship](https://admissions.nmsu.edu/cost-and-aid/scholarships.html) | $4,000 | Dec 1, 2026 |
 | [4-H Scholarship](https://eanm.nmsu.edu/scholarships.html) | $1,000 | Mar 1, 2027 |
 | [Mary Ross Moore EANM Member Scholarship](https://eanm.nmsu.edu/scholarships.html) | $1,000 | Mar 1, 2027 |
 | [1888 Leadership Out-of-State Scholarship](https://fa.nmsu.edu/scholarships/index.html) |  | not listed |

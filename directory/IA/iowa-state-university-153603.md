@@ -1,12 +1,11 @@
 # Iowa State University scholarships
 
-Ames, IA · 53 open · 731 with no date listed · 2,124 closed (not shown)
+Ames, IA · 52 open · 731 with no date listed · 2,125 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/iowa-state-university-153603)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Thamodaran Family Innovation in Agriculture Fund](https://iastate.academicworks.com/opportunities/65993) | $4,000 | Dec 1, 2026 |
 | [Robert Watkins and Mary Swartz Athletic Training Student Achievement Award](https://www.istatesportsmed.com/scholarships-and-awards) |  | Feb 25, 2027 |
 | Edwin and June Gibson Scholarship Foundation |  | Feb 28, 2027 |
 | A Vern & Pauline Crawford Scholarship Trust |  | Mar 1, 2027 |

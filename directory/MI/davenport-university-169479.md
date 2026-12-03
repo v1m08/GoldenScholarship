@@ -1,12 +1,11 @@
 # Davenport University scholarships
 
-Grand Rapids, MI · 4 open · 4 with no date listed · 0 closed (not shown)
+Grand Rapids, MI · 3 open · 4 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/davenport-university-169479)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [MLK Inherit the Dream Scholarship](https://www.davenport.edu/financial-aid/scholarships/MLK-inherit-the-dream) | $10,000 | Dec 1, 2026 |
 | [United Farmworker Scholarship](https://www.davenport.edu/financial-aid/scholarships/United-Farmworker) |  | Jan 16, 2027 |
 | [Gerald R. Ford Memorial Scholarship](https://www.davenport.edu/financial-aid/scholarships/ford-memorial) | $2,000 | Mar 1, 2027 |
 | [Mary Walsh Kole Memorial Nursing Scholarship](https://www.davenport.edu/financial-aid/scholarships/Foundation-Essay-Scholarships) |  | Oct 1, 2027 |

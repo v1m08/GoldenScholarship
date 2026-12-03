@@ -1,12 +1,11 @@
 # University of Central Missouri scholarships
 
-Warrensburg, MO · 661 open · 19 with no date listed · 18 closed (not shown)
+Warrensburg, MO · 660 open · 19 with no date listed · 19 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-central-missouri-176965)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Shirley and Charlotte Hauser Scholarship in Elementary Education](https://ucmo.academicworks.com/opportunities/37928) |  | Dec 1, 2026 |
 | [Graduate Student Achievement Award](https://ucmo.academicworks.com/opportunities/37809) |  | Jan 14, 2027 |
 | [A. Ralph Boxell Eagle Scout Scholarship](https://ucmo.academicworks.com/opportunities/36818) |  | Feb 1, 2027 |
 | [A. Ralph Boxell N0OHD Scholarship](https://ucmo.academicworks.com/opportunities/36642) |  | Feb 1, 2027 |

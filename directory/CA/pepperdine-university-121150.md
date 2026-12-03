@@ -1,12 +1,11 @@
 # Pepperdine University scholarships
 
-Malibu, CA · 18 open · 61 with no date listed · 1 closed (not shown)
+Malibu, CA · 17 open · 61 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/pepperdine-university-121150)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [AERA Minority Dissertation Fellowship](https://gsep.pepperdine.edu/admission/financial-aid/scholarships/) | $1,000 | Dec 1, 2026 |
 | [JVS Scholarship Program](https://gsep.pepperdine.edu/admission/financial-aid/scholarships/) |  | Jan 1, 2027 |
 | [AERA Dissertation/Research Grant](https://gsep.pepperdine.edu/admission/financial-aid/scholarships/) | $20,000 | Jan 10, 2027 |
 | [California Teachers Association Scholarships](https://gsep.pepperdine.edu/admission/financial-aid/scholarships/) | $3,000 | Jan 27, 2027 |

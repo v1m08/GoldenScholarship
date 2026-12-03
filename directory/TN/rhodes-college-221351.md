@@ -1,13 +1,11 @@
 # Rhodes College scholarships
 
-Memphis, TN · 4 open · 14 with no date listed · 0 closed (not shown)
+Memphis, TN · 2 open · 14 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/rhodes-college-221351)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Jack H Taylor Scholarship in Physics](https://www.rhodes.edu/admission-aid/cost-affordability/rhodes-institutional-aid/jack-h-taylor-scholarship-physics) | $18,500 | Dec 1, 2026 |
-| [Taylor Scholarship in Physics](https://www.rhodes.edu/academics/majors-minors/physics/jack-h-taylor-scholarship-physics) | $18,500 | Dec 1, 2026 |
 | [Clarence Day Scholarship](https://www.rhodes.edu/admission-aid/cost-affordability/rhodes-institutional-aid/clarence-day-scholarship) | $12,500 | Jan 15, 2027 |
 | [Day Scholarship](https://www.rhodes.edu/admission-aid/cost-affordability/rhodes-institutional-aid/clarence-day-scholarship) | $12,500 | Jan 15, 2027 |
 | [Aim Scholars Program Award](https://www.rhodes.edu/admission-aid/cost-affordability/rhodes-institutional-aid) |  | not listed |

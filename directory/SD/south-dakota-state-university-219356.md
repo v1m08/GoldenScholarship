@@ -1,12 +1,11 @@
 # South Dakota State University scholarships
 
-Brookings, SD · 9 open · 47 with no date listed · 1 closed (not shown)
+Brookings, SD · 8 open · 47 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/south-dakota-state-university-219356)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [South Dakota State University Transfer Scholarship](https://www.sdstate.edu/admissions/transfer-student-scholarships) |  | Dec 1, 2026 |
 | [Music scholarship applications and details](https://www.sdstate.edu/school-performing-arts/music-sdsu/music-scholarships-sdsu) |  | Mar 1, 2027 |
 | [Music Scholarships at SDSU](https://www.sdstate.edu/school-performing-arts/music-sdsu/music-scholarships-sdsu) |  | Mar 1, 2027 |
 | [South Dakota Education Access Foundation Grant (SDEAF)](https://www.sdstate.edu/office-financial-aid-scholarships/first-year-aid-offer-information) |  | Mar 1, 2027 |

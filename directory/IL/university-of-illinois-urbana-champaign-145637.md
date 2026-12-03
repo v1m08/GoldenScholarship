@@ -1,12 +1,11 @@
 # University of Illinois Urbana-Champaign scholarships
 
-Champaign, IL · 8 open · 79 with no date listed · 0 closed (not shown)
+Champaign, IL · 7 open · 79 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-illinois-urbana-champaign-145637)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Kate Neal Kinley Memorial Fellowship](https://faa.illinois.edu/research/research-funding-resources/kate-neal-kinley-memorial-fellowship/) | $20,000 | Dec 1, 2026 |
 | [ACES Student Scholarships](https://aces.illinois.edu/student-opportunities/financial-aid-scholarships) |  | Dec 22, 2026 |
 | [Frances Grant Triebel Memorial NSDAR Scholarship](https://cfnil.org/students/scholarships/frances-grant-triebel-memorial-nsdar-scholarship) |  | Feb 1, 2027 |
 | [Juliann Gustafson Memorial Scholarship](https://cfnil.org/students/scholarships/juliann-gustafson-memorial-scholarship) |  | Feb 1, 2027 |

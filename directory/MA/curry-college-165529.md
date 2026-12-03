@@ -1,12 +1,11 @@
 # Curry College scholarships
 
-Milton, MA · 1 open · 34 with no date listed · 0 closed (not shown)
+Milton, MA · 0 open · 34 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/curry-college-165529)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Dean's Award](https://www.curry.edu/admission-and-aid/tuition-and-financial-aid/scholarships-and-grants/institutional-programs) | $2,000 | Dec 1, 2026 |
 | [Benjamin Gordon Scholarship](https://www.curry.edu/admission-and-aid/tuition-and-financial-aid/scholarships-and-grants/institutional-programs) |  | not listed |
 | [Bernice and Samuel Shapiro Scholarship](https://www.curry.edu/admission-and-aid/tuition-and-financial-aid/scholarships-and-grants/institutional-programs) |  | not listed |
 | [Bernice and Samuel Shapiro, Jr. Scholarship](https://www.curry.edu/admission-and-aid/tuition-and-financial-aid/scholarships-and-grants/institutional-programs) |  | not listed |

@@ -1,12 +1,11 @@
 # Emory University scholarships
 
-Atlanta, GA · 7 open · 22 with no date listed · 0 closed (not shown)
+Atlanta, GA · 6 open · 22 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/emory-university-139658)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Barkley Forum Scholarships](https://barkleyforum.emory.edu/prospective_students/scholarship.html) |  | Dec 1, 2026 |
 | [Competitive Scholarships](https://oue.college.emory.edu/scholars/scholarships/competitive-scholarships.html) | $25,000 | May 16, 2027 |
 | [Competitive Scholarships ( current )](https://oue.college.emory.edu/scholars/scholarships/competitive-scholarships.html) | $25,000 | May 16, 2027 |
 | [Martin Luther King, Jr. Scholarship](https://oue.college.emory.edu/scholars/scholarships/woodruff-scholarships/mlk-jr.html) |  | Nov 15, 2027 |

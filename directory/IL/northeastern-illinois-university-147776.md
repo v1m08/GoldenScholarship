@@ -1,14 +1,11 @@
 # Northeastern Illinois University scholarships
 
-Chicago, IL · 12 open · 57 with no date listed · 21 closed (not shown)
+Chicago, IL · 9 open · 57 with no date listed · 24 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/northeastern-illinois-university-147776)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Brommel Determination Against All Odds Scholarships (Open to Undergraduate Students in Any Major)](https://neiu.academicworks.com/opportunities/2699) | $1,700–$2,000 | Dec 1, 2026 |
-| [Presidential Scholarship Program](https://www.neiu.edu/financial-aid/scholarships/presidential) | $60,000 | Dec 1, 2026 |
-| [The Peace Scholarship](https://neiu.academicworks.com/opportunities/2701) | $2,900 | Dec 1, 2026 |
 | [Albert, Ruth, and Donna Terry Katz Scholarship (Must be a Counselor Education Major)](https://neiu.academicworks.com/opportunities/2672) | $1,500 | Dec 4, 2026 |
 | [Daniel K Kuzuhara Hope Center Scholarship (Must be a Psychology, Anthropology, or Counselor Education Major)](https://neiu.academicworks.com/opportunities/2709) | $1,800 | Dec 4, 2026 |
 | [The Mueller Family, USMC, Veterans Memorial Scholarship](https://neiu.academicworks.com/opportunities/2030) | $1,650 | Dec 4, 2026 |

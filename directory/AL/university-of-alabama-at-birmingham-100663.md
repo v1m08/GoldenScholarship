@@ -1,13 +1,11 @@
 # University of Alabama at Birmingham scholarships
 
-Birmingham, AL · 85 open · 402 with no date listed · 1 closed (not shown)
+Birmingham, AL · 83 open · 402 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-alabama-at-birmingham-100663)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Pat Tillman Scholarship](https://www.uab.edu/students/veterans/academic-support/scholarships) | $10,000 | Dec 1, 2026 |
-| [Phi Theta Kappa Scholarship for Joint Enrollment Spring Admits](https://uab.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |
 | [Blazer Scholarship](https://uab.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Jan 15, 2027 |
 | [In-State Freshman Scholarships](https://www.uab.edu/admissions/cost/scholarships/in-state-students) | $4,000 | Jan 15, 2027 |
 | [Ave P. Jack Endowed Scholarship in Business](https://uab.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Feb 1, 2027 |

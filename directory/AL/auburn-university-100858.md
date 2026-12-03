@@ -1,12 +1,11 @@
 # Auburn University scholarships
 
-Auburn, AL · 12 open · 68 with no date listed · 0 closed (not shown)
+Auburn, AL · 11 open · 68 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/auburn-university-100858)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Competitive Merit Scholarships](https://www.auburn.edu/administration/finaid/apply/first-year-students.php) | $20,000 | Dec 1, 2026 |
 | [AU Choral Scholarships page](https://cla.auburn.edu/music/choirs/choral-scholarships/) |  | Feb 1, 2027 |
 | [Auburn Alumni Association Endowed Scholarship](https://auburn.edu/administration/finaid/scholarship/index.php) | $2,000 | Feb 1, 2027 |
 | [Department of Music Scholarships](https://cla.auburn.edu/music/future-students/scholarships/) |  | Feb 1, 2027 |

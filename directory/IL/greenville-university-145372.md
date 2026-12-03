@@ -1,13 +1,11 @@
 # Greenville University scholarships
 
-Greenville, IL · 3 open · 13 with no date listed · 0 closed (not shown)
+Greenville, IL · 1 open · 13 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/greenville-university-145372)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Illinois Student Assistance Commission (ISAC) MAP Grant (Monetary Award Program)](https://www.greenville.edu/tuition-aid/scholarships-grants/all-scholarships-grants/isac-map-grant) |  | Dec 1, 2026 |
-| [ISAC MAP Grant](https://www.greenville.edu/tuition-aid/scholarships-grants/all-scholarships-grants/isac-map-grant) |  | Dec 1, 2026 |
 | [Church Match Scholarship Program](https://www.greenville.edu/tuition-aid/scholarships-grants/all-scholarships-grants) | $1,000 | May 1, 2027 |
 | [Esports Scholarship](https://www.greenville.edu/tuition-aid/scholarships-grants/all-scholarships-grants) |  | not listed |
 | [Free Methodist Scholarship](https://www.greenville.edu/tuition-aid/scholarships-grants/all-scholarships-grants) |  | not listed |

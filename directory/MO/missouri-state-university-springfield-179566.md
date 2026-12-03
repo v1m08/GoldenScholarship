@@ -1,12 +1,11 @@
 # Missouri State University-Springfield scholarships
 
-Springfield, MO · 2 open · 6 with no date listed · 0 closed (not shown)
+Springfield, MO · 1 open · 6 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/missouri-state-university-springfield-179566)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Mo State Opportunity Award](https://www.missouristate.edu/FinancialAid/Scholarships/MoStateOpAward.htm) |  | Dec 1, 2026 |
 | [MSU Foundation Scholarships](https://www.missouristate.edu/FinancialAid/Scholarships/msu-annual-scholarships.htm) |  | Mar 1, 2027 |
 | [Captain Andrew W. Long Jr. Scholarship](https://www.cfozarks.org/resources/scholarship-criteria) | $2,500 | not listed |
 | [Dwain and Donna Hammons Scholarship](https://www.cfozarks.org/resources/scholarship-criteria) |  | not listed |

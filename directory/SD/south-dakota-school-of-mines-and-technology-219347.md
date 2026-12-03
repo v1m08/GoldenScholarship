@@ -1,12 +1,11 @@
 # South Dakota School of Mines and Technology scholarships
 
-Rapid City, SD · 1 open · 6 with no date listed · 0 closed (not shown)
+Rapid City, SD · 0 open · 6 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/south-dakota-school-of-mines-and-technology-219347)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Mines Merit Scholarship Program](https://www.sdsmt.edu/admissions-aid/financial-aid-and-scholarships/scholarships/index.html) | $37,500 | Dec 1, 2026 |
 | [Dakota Corps Scholarship Program](https://www.sdsmt.edu/admissions-aid/financial-aid-and-scholarships/scholarships/) |  | not listed |
 | [Multi-Year Scholarships](https://www.sdsmt.edu/admissions-aid/financial-aid-and-scholarships/scholarships/) |  | not listed |
 | [South Dakota Freedom Scholarship](https://www.sdsmt.edu/admissions-aid/financial-aid-and-scholarships/scholarships/) |  | not listed |

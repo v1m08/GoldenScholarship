@@ -1,12 +1,11 @@
 # Augsburg University scholarships
 
-Minneapolis, MN · 2 open · 13 with no date listed · 0 closed (not shown)
+Minneapolis, MN · 1 open · 13 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/augsburg-university-173045)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Early Auggie Scholarship](https://www.augsburg.edu/firstyear/scholarships/) | $2,000 | Dec 1, 2026 |
 | [Impact Scholarship webpage](https://www.augsburg.edu/schoolofthearts/scholarship/) | $47,600 | Mar 1, 2027 |
 | [Alumni Grant](https://www.augsburg.edu/studentfinancial/financial-aid/scholarships/) | $50–$80 | not listed |
 | [Augsburg Partnership Grant](https://www.augsburg.edu/studentfinancial/financial-aid/scholarships/) | $50–$80 | not listed |

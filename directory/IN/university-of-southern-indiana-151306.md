@@ -1,14 +1,11 @@
 # University of Southern Indiana scholarships
 
-Evansville, IN · 4 open · 15 with no date listed · 1 closed (not shown)
+Evansville, IN · 1 open · 15 with no date listed · 4 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-southern-indiana-151306)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Deans Scholarship](https://www.usi.edu/financial-aid/manage-your-aid/scholarship-guidelines/deans-scholarship) | $2,000 | Dec 1, 2026 |
-| [Distinguished Scholar Award](https://www.usi.edu/financial-aid/manage-your-aid/scholarship-guidelines/distinguished-scholar-award) | $1,000 | Dec 1, 2026 |
-| [Harolyn Atwater Torain Leadership Scholarship](https://www.usi.edu/financial-aid/manage-your-aid/scholarship-guidelines/harolyn-atwater-torain-leadership-scholarship) | $5,000 | Dec 1, 2026 |
 | [Provost Scholarship](https://www.usi.edu/financial-aid/manage-your-aid/scholarship-guidelines/provost-scholarship) |  | Mar 1, 2027 |
 | [Baccalaureate/Doctor of Medicine Scholarship (B/MD)](https://www.usi.edu/financial-aid/manage-your-aid/scholarship-guidelines/baccalaureate-doctor-of-medicine-scholarship) |  | not listed |
 | [Continue the Tradition Award](https://www.usi.edu/admissions/scholarships/transfer-students) |  | not listed |

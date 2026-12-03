@@ -1,17 +1,11 @@
 # Hobart William Smith Colleges scholarships
 
-Geneva, NY · 6 open · 14 with no date listed · 0 closed (not shown)
+Geneva, NY · 0 open · 14 with no date listed · 6 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/hobart-william-smith-colleges-191630)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Centennial Center Leadership Scholarship](https://www.hws.edu/admissions/tuition-scholarships-and-aid/merit-based-awards.aspx) |  | Dec 1, 2026 |
-| [Details On the Centennial Center Leadership Scholarship](https://www.hws.edu/admissions/tuition-scholarships-and-aid/centennial-center-leadership-scholarship.aspx) | $10,000 | Dec 1, 2026 |
-| [Details On the Civic Engagement Scholarship](https://www.hws.edu/admissions/tuition-scholarships-and-aid/civic-engagement-scholarship.aspx) | $2,500 | Dec 1, 2026 |
-| [Details On the Edward E. Rigney '31 Debate Scholarship](https://www.hws.edu/admissions/tuition-scholarships-and-aid/edward-e-rigney-31-debate-scholarship.aspx) | $3,000 | Dec 1, 2026 |
-| [Edward E. Rigney '31 Debate Scholarship](https://www.hws.edu/admissions/tuition-scholarships-and-aid/merit-based-awards.aspx) |  | Dec 1, 2026 |
-| [Melly Scholarship](https://www.hws.edu/admissions/tuition-scholarships-and-aid/merit-based-awards.aspx) | $46,000 | Dec 1, 2026 |
 | [Alumni Scholarship](https://www.hws.edu/admissions/tuition-scholarships-and-aid/merit-based-awards.aspx) |  | not listed |
 | [Arthur Dove '03 Scholarship for Studio, Fine Art, and Architecture](https://www.hws.edu/admissions/tuition-scholarships-and-aid/arts-scholarships.aspx) |  | not listed |
 | [Bicentennial Scholarship](https://www.hws.edu/admissions/tuition-scholarships-and-aid/merit-based-awards.aspx) |  | not listed |

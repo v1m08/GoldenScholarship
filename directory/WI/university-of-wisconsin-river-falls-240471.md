@@ -1,12 +1,11 @@
 # University of Wisconsin-River Falls scholarships
 
-River Falls, WI · 384 open · 0 with no date listed · 13 closed (not shown)
+River Falls, WI · 383 open · 0 with no date listed · 14 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-wisconsin-river-falls-240471)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Tommy G. Thompson Leadership Scholarship](https://uwrf.academicworks.com/opportunities/19989) | $3,000 | Dec 1, 2026 |
 | [Chancellor's Scholars Scholarship](https://uwrf.academicworks.com/opportunities/20109) | $4,500 | Jan 5, 2027 |
 | [Falcon Scholars Scholarship](https://uwrf.academicworks.com/opportunities/20175) | $1,000–$2,000 | Jan 5, 2027 |
 | [1959 Aggies CAFES Scholarship](https://uwrf.academicworks.com/opportunities/19973) |  | Feb 1, 2027 |

@@ -1,12 +1,11 @@
 # Auburn University at Montgomery scholarships
 
-Montgomery, AL · 7 open · 29 with no date listed · 4 closed (not shown)
+Montgomery, AL · 6 open · 29 with no date listed · 5 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/auburn-university-at-montgomery-100830)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Excellent Leadership Award](https://www.aum.edu/scholarship/excellent-leadership-award/) | $800 | Dec 1, 2026 |
 | [Excellent Effort Award](https://www.aum.edu/scholarship/excellent-effort-award/) | $500 | Jan 1, 2027 |
 | [Excellent Perseverance Award](https://www.aum.edu/scholarship/excellent-perseverance-award/) | $500 | Jan 7, 2027 |
 | [AUM Freshman Leadership Scholarship](https://www.aum.edu/scholarship/aum-freshman-leadership-scholarship/) | $40,000 | Mar 1, 2027 |

@@ -1,12 +1,11 @@
 # University of Maine scholarships
 
-Orono, ME · 5 open · 24 with no date listed · 2 closed (not shown)
+Orono, ME · 4 open · 24 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-maine-161253)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Visual & Performing Arts Scholarships](https://umaine.edu/admissions/cost-aid/merit-scholarships/visual-and-performing-arts-scholarships/) |  | Dec 1, 2026 |
 | [Boren Graduate Fellowship](https://umaine.edu/majorscholarships/all-scholarships/boren-graduate-fellowships/) | $12,000–$25,000 | Jan 10, 2027 |
 | [Killam Fellowship](https://umaine.edu/majorscholarships/all-scholarships/killam-fellowships/) | $6,000 | Jan 15, 2027 |
 | [Boren Undergrad Scholarship](https://umaine.edu/majorscholarships/all-scholarships/boren-undergraduate-scholarships/) | $8,000–$25,000 | Jan 27, 2027 |

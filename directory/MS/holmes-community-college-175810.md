@@ -1,12 +1,11 @@
 # Holmes Community College scholarships
 
-Goodman, MS · 6 open · 16 with no date listed · 0 closed (not shown)
+Goodman, MS · 5 open · 16 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/holmes-community-college-175810)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Completing the Dream Scholarship](https://holmescc.edu/financial-aid/grants-scholarships-2/) | $2,500 | Dec 1, 2026 |
 | [Development Foundation Scholarships](https://holmescc.edu/financial-aid/grants-scholarships-2/) |  | May 1, 2027 |
 | [Calhoun County Tuition Assistance Grant](https://holmescc.edu/financial-aid/grants-scholarships-2/) |  | Sep 15, 2027 |
 | [Fostering Access and Inspiring True Hope Scholarship (FAITH) -](https://holmescc.edu/financial-aid/grants-scholarships-2/) |  | Sep 15, 2027 |

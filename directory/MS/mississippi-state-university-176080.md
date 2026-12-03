@@ -1,37 +1,11 @@
 # Mississippi State University scholarships
 
-Mississippi State, MS · 216 open · 90 with no date listed · 3 closed (not shown)
+Mississippi State, MS · 190 open · 90 with no date listed · 29 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/mississippi-state-university-176080)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [4-H Academic Scholarship](https://msstate.academicworks.com/opportunities/95570) | $500 | Dec 1, 2026 |
-| [Anchor Club Scholarship](https://msstate.academicworks.com/opportunities/95553) |  | Dec 1, 2026 |
-| [Art Scholarships](https://www.caad.msstate.edu/scholarships/art) | $100 | Dec 1, 2026 |
-| [Boys Nation/Girls Nation Scholarship](https://msstate.academicworks.com/opportunities/95724) | $2,000 | Dec 1, 2026 |
-| [Bulldog Engineering Transfer Student (BETS) Scholarship](https://msstate.academicworks.com/opportunities/61703) | $3,750 | Dec 1, 2026 |
-| [College Board National Recognition Program Scholarship Application](https://msstate.academicworks.com/opportunities/97443) | $5,000–$10,000 | Dec 1, 2026 |
-| [Congressional Bronze Medal Scholarship](https://msstate.academicworks.com/opportunities/95715) | $500 | Dec 1, 2026 |
-| [Congressional Gold Medal Scholarship](https://msstate.academicworks.com/opportunities/95588) | $1,000 | Dec 1, 2026 |
-| [Congressional Silver Medal Scholarship](https://msstate.academicworks.com/opportunities/95728) | $750 | Dec 1, 2026 |
-| [James Patterson Teacher Education Scholarship](https://msstate.academicworks.com/opportunities/97040) |  | Dec 1, 2026 |
-| [JROTC Scholarship](https://msstate.academicworks.com/opportunities/95738) | $500 | Dec 1, 2026 |
-| [Key Club Scholarship](https://msstate.academicworks.com/opportunities/95740) |  | Dec 1, 2026 |
-| [L. L. "Red" Monroe Cooperative Endowed Scholarship](https://msstate.academicworks.com/opportunities/97562) |  | Dec 1, 2026 |
-| [Mississippi Boys State/Girls State Scholarship](https://msstate.academicworks.com/opportunities/95742) | $1,000 | Dec 1, 2026 |
-| [Outstanding 4-H Member Scholarship](https://msstate.academicworks.com/opportunities/95659) | $1,000 | Dec 1, 2026 |
-| [Permalink for Boys Nation/Girls Nation Scholarship](https://www.sfa.msstate.edu/scholarships/details/boys-nationgirls-nation-scholarship) | $2,000 | Dec 1, 2026 |
-| [Permalink for Key Club Scholarship](https://www.sfa.msstate.edu/scholarships/details/key-club-scholarship) | $250 | Dec 1, 2026 |
-| [Permalink for Maroon and White Scholarship](https://www.sfa.msstate.edu/scholarships/details/maroon-and-white-scholarship) |  | Dec 1, 2026 |
-| [Permalink for Presidential Endowed Scholarship Package](https://www.sfa.msstate.edu/scholarships/details/presidential-endowed-scholarship-package) |  | Dec 1, 2026 |
-| [Permalink for Study Abroad Scholarship for Entering Freshmen](https://www.sfa.msstate.edu/scholarships/details/study-abroad-scholarship-entering-freshmen) | $2,000 | Dec 1, 2026 |
-| [Shirley Olson Endowed Scholarship](https://msstate.academicworks.com/opportunities/94739) |  | Dec 1, 2026 |
-| [Stacey Goff Endowed English Scholarship](https://msstate.academicworks.com/opportunities/96144) |  | Dec 1, 2026 |
-| [Student Body President Scholarship, Entering Freshman](https://msstate.academicworks.com/opportunities/95094) | $2,000 | Dec 1, 2026 |
-| [Study Abroad Scholarship Application](https://msstate.academicworks.com/opportunities/95107) | $2,000 | Dec 1, 2026 |
-| [Study Abroad Scholarship Application for Current Students](https://msstate.academicworks.com/opportunities/98746) | $2,000 | Dec 1, 2026 |
-| [Zack Martin Memorial Scholarship](https://msstate.academicworks.com/opportunities/97043) |  | Dec 1, 2026 |
 | [Phi Theta Kappa Officer Scholarship](https://msstate.academicworks.com/opportunities/97149) | $1,000 | Jan 1, 2027 |
 | [Application for MSU M-Club Scholarships](https://msstate.academicworks.com/opportunities/98384) |  | Jan 31, 2027 |
 | [ACS - Hach Scientific Foundation Scholarship](https://msstate.academicworks.com/opportunities/96583) |  | Mar 1, 2027 |

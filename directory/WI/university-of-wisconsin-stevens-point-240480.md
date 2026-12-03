@@ -1,13 +1,11 @@
 # University of Wisconsin-Stevens Point scholarships
 
-Stevens Point, WI · 5 open · 7 with no date listed · 2 closed (not shown)
+Stevens Point, WI · 3 open · 7 with no date listed · 4 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-wisconsin-stevens-point-240480)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Uwsp Foundation Scholarships](https://www.uwsp.edu/wausau/wausau-scholarships/) |  | Dec 1, 2026 |
-| [Wausau Scholarships](https://www.uwsp.edu/wausau/wausau-scholarships/) | $1,500 | Dec 1, 2026 |
 | [Polish Women's Cultural Club of Milwaukee Scholarship](https://www.uwsp.edu/financial-aid-and-veteran-services/scholarships/) |  | Jan 10, 2027 |
 | [Newberry Creativity Award](https://www.uwsp.edu/wausau/wausau-scholarships/) | $100–$500 | Apr 1, 2027 |
 | [Sheboygan County Conservation Association Scholarships](https://www.uwsp.edu/financial-aid-and-veteran-services/scholarships/) | $1,000 | Jul 1, 2027 |

@@ -1,12 +1,11 @@
 # Southern Utah University scholarships
 
-Cedar City, UT · 210 open · 222 with no date listed · 0 closed (not shown)
+Cedar City, UT · 209 open · 222 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/southern-utah-university-230603)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [T-Bird Promise Promise Scholarship](https://www.suu.edu/finaid/newstudents/tbird-promise.html?kudos_platform=Google&kudos_source=MaxConnect&kudos_medium=PaidSearch&kudos_adid=719219679769&utm_source=MaxConnect&utm_medium=PaidSearch&utm_term=&utm_campaign=MaxConnectDynamicSearch&gad_source=1) | $6,908 | Dec 1, 2026 |
 | [Alumni Legacy Non-Resident Scholarship](https://www.suu.edu/finaid//scholarships.html) | $6,908 | Mar 1, 2027 |
 | [C. Scott & Dorothy E. Watkins Charitable Foundation Scholarship](https://my.suu.edu/scholarships/public/2061/) |  | Mar 1, 2027 |
 | [Douglas & Mary Bennett Advocacy Scholarship](https://my.suu.edu/scholarships/public/2082/) |  | Mar 1, 2027 |

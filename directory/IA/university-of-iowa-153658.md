@@ -1,12 +1,11 @@
 # University of Iowa scholarships
 
-Iowa City, IA · 37 open · 86 with no date listed · 450 closed (not shown)
+Iowa City, IA · 36 open · 86 with no date listed · 451 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-iowa-153658)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Phi Theta Kappa Scholarship](https://admissions.uiowa.edu/cost-aid/transfer-scholarships) | $2,000 | Dec 1, 2026 |
 | [Allied Van Lines Military Scholarship](https://veterans.uiowa.edu/scholarships/scholarships-list) | $1,000 | Dec 15, 2026 |
 | [North American Van Lines Military Scholarship](https://veterans.uiowa.edu/scholarships/scholarships-list) | $1,000 | Dec 15, 2026 |
 | [John C. and Blanche Lee Lindsay Memorial Scholarship](https://veterans.uiowa.edu/scholarships/scholarships-list) | $13,600 | Jan 1, 2027 |

@@ -1,12 +1,11 @@
 # The Southern Baptist Theological Seminary scholarships
 
-Louisville, KY · 30 open · 26 with no date listed · 0 closed (not shown)
+Louisville, KY · 29 open · 26 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/southern-baptist-theological-seminary-157748)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Trey Porter Law Scholarship](https://www.sbts.edu/financial-aid/scholarships-and-grants/online-scholarships/) |  | Dec 1, 2026 |
 | [Missions Grants](https://www.sbts.edu/financial-aid/scholarships-and-grants/missions-grants/) |  | Jan 1, 2027 |
 | [Daniel R. Hoover Scholarship](https://www.sbts.edu/financial-aid/scholarships-and-grants/state-scholarships/) | $2,500 | Jan 10, 2027 |
 | [Risden P. Reece Scholarship](https://www.sbts.edu/financial-aid/scholarships-and-grants/state-scholarships/) |  | Jan 27, 2027 |

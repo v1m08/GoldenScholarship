@@ -1,12 +1,11 @@
 # Nova Southeastern University scholarships
 
-Fort Lauderdale, FL · 6 open · 14 with no date listed · 1 closed (not shown)
+Fort Lauderdale, FL · 5 open · 14 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/nova-southeastern-university-136215)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Florida Bright Futures Scholarship](https://www.nova.edu/financial-aid/grants-scholarships/graduate-professional.html) |  | Dec 1, 2026 |
 | [Annual Award Limits](https://www.nova.edu/financial-aid/grants-scholarships/undergraduate.html) | $2,000 | Mar 15, 2027 |
 | [Make the Most of the Dash/Ashley Kaye Hess Changing Lives Scholarship](https://osteopathic.nova.edu/admissions/scholarships.html) | $1,000 | Mar 31, 2027 |
 | [Physical Therapy General Scholarship Fund](https://osteopathic.nova.edu/admissions/scholarships.html) | $1,000 | May 1, 2027 |

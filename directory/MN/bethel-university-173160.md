@@ -1,12 +1,11 @@
 # Bethel University scholarships
 
-Saint Paul, MN · 10 open · 11 with no date listed · 7 closed (not shown)
+Saint Paul, MN · 9 open · 11 with no date listed · 8 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/bethel-university-173160)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Seminary Merit Scholarship](https://www.bethel.edu/seminary/financial-aid/types/scholarships/) | $3,000 | Dec 1, 2026 |
 | [Physics and Engineering Scholarship](https://www.bethel.edu/undergrad/financial-aid/types/scholarships/details/physics-engineering) | $5,000 | Jan 31, 2027 |
 | [Bethel Leadership & Service Scholarship](https://www.bethel.edu/undergrad/financial-aid/types/scholarships/details/leadership-service-scholarship) | $1,500 | Feb 1, 2027 |
 | [Holman Chemistry Scholarship](https://www.bethel.edu/undergrad/financial-aid/types/scholarships/details/holman-chemistry) | $4,000 | Feb 1, 2027 |

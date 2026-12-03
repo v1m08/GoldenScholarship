@@ -1,12 +1,11 @@
 # East Carolina University scholarships
 
-Greenville, NC · 1,166 open · 20 with no date listed · 22 closed (not shown)
+Greenville, NC · 1,165 open · 20 with no date listed · 23 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/east-carolina-university-198464)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [The Honors College Scholarship for International Students](https://ecu.academicworks.com/opportunities/37412) |  | Dec 1, 2026 |
 | [The A.T. Gurkin Family Heirs Scholarship](https://ecu.academicworks.com/opportunities/36935) |  | Jan 15, 2027 |
 | [The Academic Scholarship Pool](https://ecu.academicworks.com/opportunities/38301) | $1,000 | Jan 15, 2027 |
 | [The Access Scholarship (R)](https://ecu.academicworks.com/opportunities/38305) | $20,000 | Jan 15, 2027 |

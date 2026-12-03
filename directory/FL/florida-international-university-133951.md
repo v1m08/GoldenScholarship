@@ -1,13 +1,11 @@
 # Florida International University scholarships
 
-Miami, FL · 26 open · 27 with no date listed · 40 closed (not shown)
+Miami, FL · 24 open · 27 with no date listed · 42 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/florida-international-university-133951)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Golden Scholars Bridge Program](https://fiu.academicworks.com/opportunities/22707) |  | Dec 1, 2026 |
-| [Rosado Miami Scholars Award](https://fiu.academicworks.com/opportunities/22916) | $1,000 | Dec 1, 2026 |
 | [B&N Book Scholarship](https://fiu.academicworks.com/opportunities/22843) | $300 | Dec 7, 2026 |
 | [John Bell Construction Scholarship](https://fiu.academicworks.com/opportunities/22722) |  | Dec 7, 2026 |
 | [Padron Family Foundation Scholarship](https://fiu.academicworks.com/opportunities/22982) | $1,600 | Dec 7, 2026 |

@@ -1,12 +1,11 @@
 # Temple University scholarships
 
-Philadelphia, PA · 48 open · 198 with no date listed · 3 closed (not shown)
+Philadelphia, PA · 47 open · 198 with no date listed · 4 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/temple-university-216339)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Tuition Exchange Scholarships at Member Institutions](https://sfs.temple.edu/financial-aid-types/scholarships/scholarship-opportunities-temple/new-incoming-students/tuition-exchange-scholarships) |  | Dec 1, 2026 |
 | [Sonkin-Weisman Scholars Program](https://liberalarts.temple.edu/students/awards-and-scholarships/sonkin-weisman-scholars-program) | $1,000 | Jan 18, 2027 |
 | [Boren Graduate Fellowships- National Security Education Program (NSEP)](https://studyabroad.temple.edu/planning-resources/financing-study-abroad/scholarships/boren-graduate-fellowships-national-security-education-program-nsep) |  | Jan 31, 2027 |
 | [Boren Undergraduate Scholarships- National Security Education Program (NSEP)](https://studyabroad.temple.edu/planning-resources/financing-study-abroad/scholarships/boren-undergraduate-scholarships-national-security-education-program-nsep) |  | Jan 31, 2027 |

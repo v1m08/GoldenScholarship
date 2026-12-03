@@ -1,12 +1,11 @@
 # Linfield University scholarships
 
-McMinnville, OR · 3 open · 12 with no date listed · 0 closed (not shown)
+McMinnville, OR · 2 open · 12 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/linfield-university-209065)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Linfield Competitive Scholarships](https://www.linfield.edu/financial-aid/incoming-students/mcminnville-students/first-year-scholarships.html) |  | Dec 1, 2026 |
 | [Linfield First Scholarship at the time of admission](https://www.linfield.edu/first-scholarship/index.html) |  | Feb 1, 2027 |
 | [Linfield Scholarship and Visit Weekend](https://www.linfield.edu/admission/visit/visit-weekend/index.html) |  | Feb 5, 2027 |
 | [Join us for Linfield Scholarship and Visit Weekend](https://www.linfield.edu/admission/visit/visit-weekend/index.html) |  | not listed |

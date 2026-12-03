@@ -1,20 +1,11 @@
 # Montana State University scholarships
 
-Bozeman, MT · 1,236 open · 33 with no date listed · 25 closed (not shown)
+Bozeman, MT · 1,227 open · 33 with no date listed · 34 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/montana-state-university-180461)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Cory and Diane Knapp Pulfrey Rural Teaching Scholarship](https://montana.academicworks.com/opportunities/26930) |  | Dec 1, 2026 |
-| [Kiesling Family Scholarship](https://montana.academicworks.com/opportunities/27901) |  | Dec 1, 2026 |
-| [Lersbak Family Rural Education Scholarship](https://montana.academicworks.com/opportunities/29641) |  | Dec 1, 2026 |
-| [Marshall and Betty Bjork Rural Student Teacher Scholarship](https://montana.academicworks.com/opportunities/28142) |  | Dec 1, 2026 |
-| [MSU Presidential Scholarship](https://www.montana.edu/international/admissions/INTL_UG_Scholarships.html) |  | Dec 1, 2026 |
-| [Presidential Scholarship](https://montana.academicworks.com/opportunities/30968) |  | Dec 1, 2026 |
-| [Robert Raskind Nursing Scholarship](https://www.montana.edu/nursing/current_students/raskind.html) |  | Dec 1, 2026 |
-| [Sigrid Haugstad Woodward Thornby Student Teacher Scholarship](https://montana.academicworks.com/opportunities/28848) |  | Dec 1, 2026 |
-| [Student Teaching SPRING Semester Scholarship](https://montana.academicworks.com/opportunities/28940) |  | Dec 1, 2026 |
 | [Edna Berg Scholarship](https://montana.academicworks.com/opportunities/27207) |  | Dec 15, 2026 |
 | [Western Undergraduate Exchange (WUE)](https://montana.academicworks.com/opportunities/30740) |  | Jan 7, 2027 |
 | [Jabs Scholarships](https://www.montana.edu/business/scholarships/) |  | Jan 31, 2027 |

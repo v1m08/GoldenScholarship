@@ -1,12 +1,11 @@
 # Idaho State University scholarships
 
-Pocatello, ID · 17 open · 27 with no date listed · 800 closed (not shown)
+Pocatello, ID · 16 open · 27 with no date listed · 801 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/idaho-state-university-142276)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Honors Research Funding Award](https://isu.academicworks.com/opportunities/25702) |  | Dec 1, 2026 |
 | [National Science Foundation Spark a Fire Transfer Student Scholarship](https://isu.academicworks.com/opportunities/25582) | $10,000 | Dec 4, 2026 |
 | [Jakers Education Appreciation Scholarship (One Time Only)](https://isu.academicworks.com/opportunities/9965) | $500 | Dec 15, 2026 |
 | [Section 702 Veterans Access, Choice, & Accountability Act for Non-Resident G.I.Bill¬Æ Students](https://isu.academicworks.com/opportunities/25748) |  | Dec 18, 2026 |

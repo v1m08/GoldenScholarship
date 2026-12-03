@@ -1,12 +1,11 @@
 # Oakland University scholarships
 
-Rochester Hills, MI · 5 open · 13 with no date listed · 0 closed (not shown)
+Rochester Hills, MI · 4 open · 13 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/oakland-university-171571)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [OU Scholarships and Grants for Future Students](https://www.oakland.edu/financialaid/available-financial-assistance/undergrad/) |  | Dec 1, 2026 |
 | [Gold Presidential Scholar Award - Oakland University](https://www.oakland.edu/financialaid/available-financial-assistance/undergrad/) | $9,000 | Mar 1, 2027 |
 | [OU Annual Scholarships](https://www.oakland.edu/financialaid/available-financial-assistance/) |  | Mar 1, 2027 |
 | [YHC Seekers Travel Award](https://www.oakland.edu/hc/scholarships/) |  | Mar 31, 2027 |

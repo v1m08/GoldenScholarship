@@ -1,12 +1,11 @@
 # University of Wisconsin-Platteville scholarships
 
-Platteville, WI · 562 open · 6 with no date listed · 39 closed (not shown)
+Platteville, WI · 561 open · 6 with no date listed · 40 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-wisconsin-platteville-240462)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Undergraduate Research, Scholarly and Creative Activity Scholarship](https://uwplatt.academicworks.com/opportunities/11660) | $1,000 | Dec 1, 2026 |
 | [Dawn Drake Excellence Scholarship in Distance Education](https://uwplatt.academicworks.com/opportunities/11951) |  | Feb 1, 2027 |
 | [Dion D. Shaw Disability Scholarship in Distance Education](https://uwplatt.academicworks.com/opportunities/12868) |  | Feb 1, 2027 |
 | [Dion D. Shaw Disability Scholarship in Distance Education for Graduate Students](https://uwplatt.academicworks.com/opportunities/12426) |  | Feb 1, 2027 |

@@ -1,13 +1,11 @@
 # Texas Tech University scholarships
 
-Lubbock, TX · 6 open · 21 with no date listed · 0 closed (not shown)
+Lubbock, TX · 4 open · 21 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/texas-tech-university-229115)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Presidential Merit Scholarships](https://www.depts.ttu.edu/scholarships/incFreshman.php) | $9,000 | Dec 1, 2026 |
-| [Terry Foundation ® Scholarship for First Time in College Students](https://www.depts.ttu.edu/scholarships/terrys/) |  | Dec 1, 2026 |
 | [Terry Foundation Scholarship](https://www.depts.ttu.edu/scholarships/terrys/) |  | Jan 15, 2027 |
 | [Jean & Jim Gulley Texas Tech Scholarship](https://etcf.org/scholarships/) | $5,000 | Mar 1, 2027 |
 | [Employee's Dependent Scholarship](https://www.depts.ttu.edu/scholarships/EmployeeDependentScholarship.php) | $1,000 | Sep 1, 2027 |

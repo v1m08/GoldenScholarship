@@ -1,12 +1,11 @@
 # University of Houston-Downtown scholarships
 
-Houston, TX · 9 open · 39 with no date listed · 14 closed (not shown)
+Houston, TX · 8 open · 39 with no date listed · 15 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-houston-downtown-225432)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Scholars Academy Program Scholarship](https://www.uhd.edu/academics/sciences/sciences-scholarships.html) | $5,000 | Dec 1, 2026 |
 | [Welch Foundation Scholarships for NS](https://www.uhd.edu/academics/sciences/sciences-scholarships.html) | $1,000 | Feb 2, 2027 |
 | [CST Graduate Second Year Excellence Scholarship](https://www.uhd.edu/academics/sciences/sciences-scholarships.html) | $1,000 | Jul 1, 2027 |
 | [Department Scholarships](https://www.uhd.edu/academics/business/scholarships/department-scholarships.html) | $7,500 | Aug 1, 2027 |

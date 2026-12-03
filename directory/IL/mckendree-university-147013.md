@@ -1,13 +1,11 @@
 # McKendree University scholarships
 
-Lebanon, IL · 14 open · 26 with no date listed · 9 closed (not shown)
+Lebanon, IL · 12 open · 26 with no date listed · 11 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/mckendree-university-147013)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Insurance Providers - Look Twice, Save A Life Scholarship (Annual Scholarship)](https://www.mckendree.edu/offices/financial-aid/undergraduate/first-year/additional-scholarships.php) |  | Dec 1, 2026 |
-| [Mental Health Scholarship (Annual Scholarship)](https://www.mckendree.edu/offices/financial-aid/undergraduate/first-year/additional-scholarships.php) |  | Dec 1, 2026 |
 | [Gold Law firm Scholarship](https://www.mckendree.edu/offices/financial-aid/undergraduate/first-year/additional-scholarships.php) | $1,000 | Dec 14, 2026 |
 | [Geraldine "Polly" Bednash Scholarship (Annual Scholarship)](https://www.mckendree.edu/offices/financial-aid/undergraduate/first-year/additional-scholarships.php) | $5,000 | Jan 31, 2027 |
 | [Blossom Law Caregiver Scholarship](https://www.mckendree.edu/offices/financial-aid/undergraduate/first-year/additional-scholarships.php) |  | Feb 8, 2027 |

@@ -1,17 +1,11 @@
 # Saint Louis University scholarships
 
-Saint Louis, MO · 21 open · 29 with no date listed · 11 closed (not shown)
+Saint Louis, MO · 15 open · 29 with no date listed · 17 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/saint-louis-university-179159)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Billiken Scholarship](https://www.slu.edu/financial-aid/types-of-aid/scholarships.php) | $15,500 | Dec 1, 2026 |
-| [Catholic High School Award](https://www.slu.edu/financial-aid/types-of-aid/scholarships.php) | $4,000 | Dec 1, 2026 |
-| [Jesuit Community Scholarship](https://www.slu.edu/financial-aid/types-of-aid/scholarships.php) | $5,000 | Dec 1, 2026 |
-| [Presidential Scholarship](https://www.slu.edu/financial-aid/types-of-aid/scholarships.php) |  | Dec 1, 2026 |
-| [Saint Louis University National Merit Award](https://www.slu.edu/financial-aid/types-of-aid/scholarships.php) | $2,000 | Dec 1, 2026 |
-| [Saint Peter Claver Service Scholarship](https://www.slu.edu/financial-aid/types-of-aid/scholarships.php) | $28,000 | Dec 1, 2026 |
 | [Dissertation Fellowship](https://www.slu.edu/academics/graduate/graduate-scholarships-fellowships-assistantships-awards.php) | $33,000 | Dec 14, 2026 |
 | [Evans & Dixon Diversity Scholarship Fund](https://slu.academicworks.com/opportunities/23301) | $1,500 | Dec 14, 2026 |
 | [The Simon Law Firm PC Endowed Diversity Scholarship](https://slu.academicworks.com/opportunities/23303) | $1,875 | Dec 14, 2026 |

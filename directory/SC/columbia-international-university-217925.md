@@ -1,12 +1,11 @@
 # Columbia International University scholarships
 
-Columbia, SC · 7 open · 26 with no date listed · 0 closed (not shown)
+Columbia, SC · 6 open · 26 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/columbia-international-university-217925)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Pastor or Missionary Kid Scholarship](https://ciu.edu/cost-aid/undergraduate/) |  | Dec 1, 2026 |
 | [Campus Visit Scholarship](https://ciu.edu/cost-aid/undergraduate/) | $500 | May 1, 2027 |
 | [Early Deposit Scholarship](https://ciu.edu/cost-aid/undergraduate/) |  | May 1, 2027 |
 | [National Merit Finalist & Semi-Finalist Scholars Scholarship](https://ciu.edu/cost-aid/undergraduate/) |  | May 1, 2027 |

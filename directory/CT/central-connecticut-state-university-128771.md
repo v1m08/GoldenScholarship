@@ -1,12 +1,11 @@
 # Central Connecticut State University scholarships
 
-New Britain, CT · 145 open · 104 with no date listed · 4 closed (not shown)
+New Britain, CT · 144 open · 104 with no date listed · 5 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/central-connecticut-state-university-128771)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [American Association of University Women (AAUW) International Fellowship](https://www.ccsu.edu/tuition-aid/graduate-scholarships) | $18,000–$30,000 | Dec 1, 2026 |
 | [44 Club Scholarship](https://ccsu.academicworks.com/opportunities/9198) |  | Dec 15, 2026 |
 | [A. Todd Sagraves Scholarship Fund](https://ccsu.academicworks.com/opportunities/9512) |  | Dec 15, 2026 |
 | [Abraham Family Scholarship](https://ccsu.academicworks.com/opportunities/9023) |  | Dec 15, 2026 |

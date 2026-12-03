@@ -1,12 +1,11 @@
 # University of Rhode Island scholarships
 
-Kingston, RI · 2 open · 22 with no date listed · 933 closed (not shown)
+Kingston, RI · 1 open · 22 with no date listed · 934 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-rhode-island-217484)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Leviton Foundation Inc. Scholarship](https://uri.academicworks.com/opportunities/19410) |  | Dec 1, 2026 |
 | [Yang Innovation Award](https://uri.academicworks.com/opportunities/20232) | $1,000 | Dec 20, 2026 |
 | [A. Robert Rainville Scholarship Student Leadership Award](https://uri.academicworks.com/opportunities/2101) |  | not listed |
 | [Annual Scholarship Fund](https://uri.academicworks.com/opportunities/2443) |  | not listed |

@@ -1,21 +1,11 @@
 # University of Wisconsin-Milwaukee scholarships
 
-Milwaukee, WI · 1,066 open · 19 with no date listed · 15 closed (not shown)
+Milwaukee, WI · 1,056 open · 19 with no date listed · 25 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-wisconsin-milwaukee-240453)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Amelia Lucas Memorial Award](https://uwm.academicworks.com/opportunities/25030) |  | Dec 1, 2026 |
-| [Berquist Study Abroad Scholarship](https://uwm.academicworks.com/opportunities/25545) | $2,500 | Dec 1, 2026 |
-| [Electa Quinney Institute's Indigenous Kinship & Responsibility Scholarship](https://uwm.academicworks.com/opportunities/22797) | $5,000 | Dec 1, 2026 |
-| [Froedtert Memorial Hospital Scholarship](https://uwm.academicworks.com/opportunities/25154) | $8,000 | Dec 1, 2026 |
-| [John Paul Jones Scholarship](https://uwm.academicworks.com/opportunities/24868) | $500 | Dec 1, 2026 |
-| [John R. Johnson Scholarship](https://uwm.academicworks.com/opportunities/25012) | $850 | Dec 1, 2026 |
-| [Nadella Scholarship in Tech Education](https://uwm.academicworks.com/opportunities/25206) |  | Dec 1, 2026 |
-| [Renee A. Meyers Scholarship](https://uwm.academicworks.com/opportunities/26412) | $2,000 | Dec 1, 2026 |
-| [Ruth McGaffey Scholarship](https://uwm.academicworks.com/opportunities/23622) | $5,000 | Dec 1, 2026 |
-| [UWM Signature Scholarships](https://uwm.edu/finances/scholarships/milwaukee-high-school-student-scholarships/) | $8,000 | Dec 1, 2026 |
 | [Tommy G. Thompson Leadership Scholarship](https://uwm.academicworks.com/opportunities/23813) | $3,000 | Dec 4, 2026 |
 | [Greater Milwaukee Foundation Juney Foundation Scholarship](https://uwm.academicworks.com/opportunities/26202) |  | Dec 10, 2026 |
 | [Edward & Diane Zore Honors College Scholarship](https://uwm.academicworks.com/opportunities/26604) |  | Dec 11, 2026 |

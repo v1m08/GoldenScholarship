@@ -1,14 +1,11 @@
 # Sam Houston State University scholarships
 
-Huntsville, TX · 742 open · 2 with no date listed · 5 closed (not shown)
+Huntsville, TX · 739 open · 2 with no date listed · 8 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/sam-houston-state-university-227881)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Doctoral/Professional Only Graduate Student Scholarship Application Spring 2027](https://shsu.academicworks.com/opportunities/48370) | $1,000 | Dec 1, 2026 |
-| [Jimmy P. Ferris Family Ring Scholarship](https://shsu.academicworks.com/opportunities/48417) | $2,000 | Dec 1, 2026 |
-| [Master's Only Graduate Student Scholarship Application Spring 2027](https://shsu.academicworks.com/opportunities/48372) | $1,000 | Dec 1, 2026 |
 | [CHSS Graduate Scholarship for Incoming Students](https://shsu.academicworks.com/opportunities/48410) | $1,000 | Jan 6, 2027 |
 | [Arleigh B Templeton Endowed Graduate Fellow](https://shsu.academicworks.com/opportunities/48284) | $2,000 | Feb 1, 2027 |
 | [COHS Bridge Program](https://shsu.academicworks.com/opportunities/47115) | $2,000 | Feb 1, 2027 |

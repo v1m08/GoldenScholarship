@@ -1,12 +1,11 @@
 # Florida State University scholarships
 
-Tallahassee, FL · 663 open · 37 with no date listed · 128 closed (not shown)
+Tallahassee, FL · 662 open · 37 with no date listed · 129 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/florida-state-university-134097)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Presidential Scholars Program - FSU](https://presidentialscholars.fsu.edu/) | $14,000 | Dec 1, 2026 |
 | [International Programs Scholarship - Summer Application](https://fsu.academicworks.com/opportunities/43621) |  | Dec 30, 2026 |
 | [A. Pauline "Polly" Shelley Endowment - Summer Application](https://fsu.academicworks.com/opportunities/43208) |  | Feb 1, 2027 |
 | [Beverly Health and Rehabilitation Services, Inc. Teaching Nursing Home Fund - Summer Application](https://fsu.academicworks.com/opportunities/42880) |  | Feb 1, 2027 |

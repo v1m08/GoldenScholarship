@@ -1,78 +1,11 @@
 # University at Buffalo scholarships
 
-Buffalo, NY · 220 open · 11 with no date listed · 803 closed (not shown)
+Buffalo, NY · 153 open · 11 with no date listed · 870 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-at-buffalo-196088)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [A.F.R.O.T.C. Scholarship Fund](https://buffalo.academicworks.com/opportunities/26045) | $250 | Dec 1, 2026 |
-| [A.G. Marcus Meads Memorial Scholarship](https://buffalo.academicworks.com/opportunities/25024) | $50 | Dec 1, 2026 |
-| [Albert and Henrietta Ziegele, Jr. Scholarship](https://buffalo.academicworks.com/opportunities/23734) |  | Dec 1, 2026 |
-| [Amelia J. Bargar Scholarship](https://buffalo.academicworks.com/opportunities/23912) |  | Dec 1, 2026 |
-| [Arlene Kaukus Award for First Generation Students](https://buffalo.academicworks.com/opportunities/24208) | $600 | Dec 1, 2026 |
-| [Barbara and Enrique Tejerina Scholarship Fund](https://buffalo.academicworks.com/opportunities/26225) |  | Dec 1, 2026 |
-| [Beulah Hunter Temple Memorial Fund](https://buffalo.academicworks.com/opportunities/26472) |  | Dec 1, 2026 |
-| [Board Of Managers Senior Scholarship](https://buffalo.academicworks.com/opportunities/24205) | $100 | Dec 1, 2026 |
-| [Centennial Campaign Scholarship](https://buffalo.academicworks.com/opportunities/24200) |  | Dec 1, 2026 |
-| [Charles H. McCullough, Jr. Scholarship](https://buffalo.academicworks.com/opportunities/23858) |  | Dec 1, 2026 |
-| [Charles S. and Myra Jacobowitz Scholarship Fund](https://buffalo.academicworks.com/opportunities/25656) |  | Dec 1, 2026 |
-| [Clara M. Hendershot Scholarship Fund](https://buffalo.academicworks.com/opportunities/24488) |  | Dec 1, 2026 |
-| [Clarence Macgregor Scholarship](https://buffalo.academicworks.com/opportunities/24111) | $50 | Dec 1, 2026 |
-| [Continuing Education Student Support Fund](https://buffalo.academicworks.com/opportunities/24996) |  | Dec 1, 2026 |
-| [D.A.R. Florence Lee Scholarship Fund](https://buffalo.academicworks.com/opportunities/24377) |  | Dec 1, 2026 |
-| [Dawn Paretto Hawley and Robert C. Hawley Family Scholarship](https://buffalo.academicworks.com/opportunities/25622) |  | Dec 1, 2026 |
-| [De Alva Stanwood Alexander Scholarship](https://buffalo.academicworks.com/opportunities/25256) | $2,000 | Dec 1, 2026 |
-| [Delaware Avenue Baptist Church Scholarship](https://buffalo.academicworks.com/opportunities/26431) |  | Dec 1, 2026 |
-| [Dr. Harry G. LaForge Scholarship Endowment Fund](https://buffalo.academicworks.com/opportunities/23861) | $1,250–$2,500 | Dec 1, 2026 |
-| [Dr. Henry Dewitt Duryea Scholarship Fund](https://buffalo.academicworks.com/opportunities/25950) |  | Dec 1, 2026 |
-| [Dr. Judith A. Sutin Undergraduate Student Support Fund](https://buffalo.academicworks.com/opportunities/24071) |  | Dec 1, 2026 |
-| [Edward W. Houck Memorial Scholarship](https://buffalo.academicworks.com/opportunities/24350) | $50 | Dec 1, 2026 |
-| [Eleanor Fitzgerald Fairbairn Scholarship Fund](https://buffalo.academicworks.com/opportunities/25227) | $2,500 | Dec 1, 2026 |
-| [Ellicott Club Scholarships](https://buffalo.academicworks.com/opportunities/26251) |  | Dec 1, 2026 |
-| [Emanuel and Bessie J. Boasberg Student Scholarship Fund](https://buffalo.academicworks.com/opportunities/25633) | $500 | Dec 1, 2026 |
-| [Engineering Alumni Association Endowed Scholarship Fund](https://buffalo.academicworks.com/opportunities/24672) |  | Dec 1, 2026 |
-| [Eric R. Mittlefehldt Scholarship Fund](https://buffalo.academicworks.com/opportunities/24138) |  | Dec 1, 2026 |
-| [Frederick S. and Phyllis Wendt Pierce Scholarship](https://buffalo.academicworks.com/opportunities/24473) |  | Dec 1, 2026 |
-| [George E. Smith Memorial Scholarship](https://buffalo.academicworks.com/opportunities/26106) | $50 | Dec 1, 2026 |
-| [George K. Fraley Scholarship Fund](https://buffalo.academicworks.com/opportunities/25953) |  | Dec 1, 2026 |
-| [Greater Buffalo Advertising Club Scholarship](https://buffalo.academicworks.com/opportunities/24809) |  | Dec 1, 2026 |
-| [Highland Lodge Scholarship](https://buffalo.academicworks.com/opportunities/26620) |  | Dec 1, 2026 |
-| [Houston Scholarship Fund](https://buffalo.academicworks.com/opportunities/26469) |  | Dec 1, 2026 |
-| [Hutchinson Central Evening High School Scholarship](https://buffalo.academicworks.com/opportunities/26290) |  | Dec 1, 2026 |
-| [James Nicoll Johnston Scholarship](https://buffalo.academicworks.com/opportunities/26394) |  | Dec 1, 2026 |
-| [Jane Faulman Scholarship for Part-Time Students](https://buffalo.academicworks.com/opportunities/26220) |  | Dec 1, 2026 |
-| [Jewish War Veterans Scholarship Fund](https://buffalo.academicworks.com/opportunities/23897) |  | Dec 1, 2026 |
-| [Kevin W. Lanighan, MD and Kelly A. Lanighan Student Assistance Fund](https://buffalo.academicworks.com/opportunities/26430) |  | Dec 1, 2026 |
-| [M. Smith Thomas Scholarship Fund](https://buffalo.academicworks.com/opportunities/26219) | $50 | Dec 1, 2026 |
-| [Mary A. Osborne Trust Fund](https://buffalo.academicworks.com/opportunities/25106) |  | Dec 1, 2026 |
-| [Mary Norton Thompson Scholarship](https://buffalo.academicworks.com/opportunities/25018) |  | Dec 1, 2026 |
-| [Masonic Patriotic Association Scholarship](https://buffalo.academicworks.com/opportunities/24170) |  | Dec 1, 2026 |
-| [Mayflower Scholarship](https://buffalo.academicworks.com/opportunities/24651) |  | Dec 1, 2026 |
-| [Melvin H. Baker Scholarship](https://buffalo.academicworks.com/opportunities/24906) |  | Dec 1, 2026 |
-| [Mukund and Revathi Krishna Engineering Entrepreneurship Scholarship](https://buffalo.academicworks.com/opportunities/25785) |  | Dec 1, 2026 |
-| [Oliver Arey Memorial Scholarship](https://buffalo.academicworks.com/opportunities/26303) |  | Dec 1, 2026 |
-| [Opportunity Fund](https://buffalo.academicworks.com/opportunities/26268) |  | Dec 1, 2026 |
-| [Parent-Teacher Associations Scholarship Fund](https://buffalo.academicworks.com/opportunities/24229) |  | Dec 1, 2026 |
-| [Phi Delta Kappa Scholarship Fund, Alpha Psi Chapter](https://buffalo.academicworks.com/opportunities/24328) |  | Dec 1, 2026 |
-| [Philip Becker Goetz Student Scholarship Fund](https://buffalo.academicworks.com/opportunities/23689) |  | Dec 1, 2026 |
-| [Rachel Miller Manchester Scholarship Fund](https://buffalo.academicworks.com/opportunities/25970) |  | Dec 1, 2026 |
-| [Ralph D. Hochstetter Fund II](https://buffalo.academicworks.com/opportunities/23832) |  | Dec 1, 2026 |
-| [Regina H. Sapona STEM Scholarship](https://buffalo.academicworks.com/opportunities/25580) |  | Dec 1, 2026 |
-| [Richard A. and Leona P. Zimmerman Scholarship Fund](https://buffalo.academicworks.com/opportunities/26423) |  | Dec 1, 2026 |
-| [Robert G. and Gloria L. Biedenkopf Endowed Scholarship Fund](https://buffalo.academicworks.com/opportunities/24421) |  | Dec 1, 2026 |
-| [Thomas Walker Kennedy Memorial Scholarship](https://buffalo.academicworks.com/opportunities/24693) |  | Dec 1, 2026 |
-| [Tilmon F. Brown and Jonnie R. Brown Scholarship Fund](https://buffalo.academicworks.com/opportunities/26038) |  | Dec 1, 2026 |
-| [UB Scholarship Fund](https://buffalo.academicworks.com/opportunities/25876) | $1,000 | Dec 1, 2026 |
-| [Undergraduate College Scholarship Fund](https://buffalo.academicworks.com/opportunities/26404) |  | Dec 1, 2026 |
-| [Vaughan and Eleanor Graham Endowment Scholarships](https://buffalo.academicworks.com/opportunities/26204) |  | Dec 1, 2026 |
-| [Walter A. Surdam Fund](https://buffalo.academicworks.com/opportunities/24757) |  | Dec 1, 2026 |
-| [William A. Galpin Scholarship](https://buffalo.academicworks.com/opportunities/23984) |  | Dec 1, 2026 |
-| [William E. Weafer Memorial Scholarship](https://buffalo.academicworks.com/opportunities/25927) | $50 | Dec 1, 2026 |
-| [William H. Dawson Scholarship](https://buffalo.academicworks.com/opportunities/24140) |  | Dec 1, 2026 |
-| [William, Frances and Marion Tallman Scholarship Fund](https://buffalo.academicworks.com/opportunities/25000) |  | Dec 1, 2026 |
-| [WNY September 11th Scholarship Fund](https://buffalo.academicworks.com/opportunities/24548) |  | Dec 1, 2026 |
-| [Women's Club Of UB Scholarship](https://buffalo.academicworks.com/opportunities/26263) |  | Dec 1, 2026 |
 | [Drs. Henry J. and Bonita R. Durand Scholarship Fund](https://buffalo.academicworks.com/opportunities/26332) | $250–$5,000 | Dec 5, 2026 |
 | [Daniel and Gail Alexander Scholarships](https://buffalo.academicworks.com/opportunities/24199) |  | Dec 7, 2026 |
 | [David Paul Hughes, MD Memorial Scholarship](https://buffalo.academicworks.com/opportunities/24690) |  | Dec 7, 2026 |

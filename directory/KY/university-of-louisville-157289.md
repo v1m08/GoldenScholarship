@@ -1,12 +1,11 @@
 # University of Louisville scholarships
 
-Louisville, KY · 5 open · 32 with no date listed · 0 closed (not shown)
+Louisville, KY · 4 open · 32 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-louisville-157289)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Porter Scholarship](https://louisville.edu/porter-scholarship) |  | Dec 1, 2026 |
 | [Admissions Scholarships](https://louisville.edu/cost-aid/undergraduate-scholarships-aid/out-state-scholarships-aid) |  | Dec 6, 2026 |
 | [Kentucky & Southern Indiana Scholarships & Aid](https://louisville.edu/cost-aid/undergraduate-scholarships-aid/kentucky-southern-indiana-scholarships-aid) | $10,000 | Dec 6, 2026 |
 | [Out-Of-State Scholarships & Aid](https://louisville.edu/cost-aid/undergraduate-scholarships-aid/out-state-scholarships-aid) | $6,500 | Dec 6, 2026 |

@@ -1,13 +1,11 @@
 # University of New Mexico-Main Campus scholarships
 
-Albuquerque, NM · 10 open · 42 with no date listed · 2 closed (not shown)
+Albuquerque, NM · 8 open · 42 with no date listed · 4 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-new-mexico-main-campus-187985)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Joseph C. Gallagher Scholarship for Study in Ireland and Europe](https://studyabroad.unm.edu/getting-started/joseph-c.-gallagher-scholarship.html) | $25,000 | Dec 1, 2026 |
-| [Regents' Scholarship](https://scholarship.unm.edu/) | $15,500 | Dec 1, 2026 |
 | [HED Scholarship for New Mexico High School Graduates in STEM](https://grad.unm.edu/funding/scholarships/hed-scholarship.html) |  | Jan 15, 2027 |
 | [NMHED New Mexico Graduate Scholarships](https://grad.unm.edu/funding/scholarships/hed-scholarship.html) | $7,200 | Jan 15, 2027 |
 | [Doris Gregory Memorial Journalism Scholarship](https://scholarship.unm.edu/Resources/websites/undergrad.html) |  | Jan 30, 2027 |

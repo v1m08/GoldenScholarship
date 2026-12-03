@@ -1,12 +1,11 @@
 # Valparaiso University scholarships
 
-Valparaiso, IN · 5 open · 34 with no date listed · 1 closed (not shown)
+Valparaiso, IN · 4 open · 34 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/valparaiso-university-152600)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Guild Cookbook Scholarship](https://www.valpo.edu/aid/scholarships/other/) | $5,000 | Dec 1, 2026 |
 | [Going Abroad Scholarship](https://www.valpo.edu/academics/study-abroad/financial-planning/scholarships/) | $2,000 | Feb 15, 2027 |
 | [Rotary District 6540 Study Abroad Summer Scholarship](https://www.valpo.edu/academics/study-abroad/financial-planning/scholarships/) |  | Feb 15, 2027 |
 | [Multicultural Scholarships](https://www.valpo.edu/aid/scholarships/program-based/multicultural/) | $1,000 | Apr 10, 2027 |

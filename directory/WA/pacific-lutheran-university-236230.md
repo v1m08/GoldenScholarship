@@ -1,16 +1,11 @@
 # Pacific Lutheran University scholarships
 
-Tacoma, WA · 13 open · 23 with no date listed · 0 closed (not shown)
+Tacoma, WA · 8 open · 23 with no date listed · 5 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/pacific-lutheran-university-236230)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [International Grant - Pacific Lutheran University](https://www.plu.edu/admission-international/cost-scholarship/international-scholarships-and-grants/) | $32,000 | Dec 1, 2026 |
-| [Presidential Scholarships](https://www.plu.edu/admission-international/cost-scholarship/international-scholarships-and-grants/) |  | Dec 1, 2026 |
-| [Presidential Scholarships - $5,000](https://www.plu.edu/admission/first-year/scholarships/) | $5,000 | Dec 1, 2026 |
-| [Presidential Scholarships - President's and Regents](https://www.plu.edu/financial-services/students/financial-aid/types-of-aid/scholarships-and-grants/) |  | Dec 1, 2026 |
-| [Visit Scholarship](https://www.plu.edu/admission/visit/) | $1,000 | Dec 1, 2026 |
 | [Army ROTC Scholarship - National Boards](https://www.plu.edu/rotc/high-school-students/) |  | Jan 10, 2027 |
 | [Artistic Achievement Awards - $1,000-$7,500](https://www.plu.edu/admission/first-year/scholarships/) | $7,500 | Feb 11, 2027 |
 | [Arts Scholarships](https://www.plu.edu/professional-studies/arts-scholarships/) | $7,500 | Feb 11, 2027 |

@@ -1,12 +1,11 @@
 # Asbury University scholarships
 
-Wilmore, KY · 8 open · 1 with no date listed · 0 closed (not shown)
+Wilmore, KY · 7 open · 1 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/asbury-university-156213)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Henry Clay Morrison Scholarships](https://www.asbury.edu/undergraduate/cost-and-aid/scholarships/) | $15,000 | Dec 1, 2026 |
 | [Asbury University Secures $400,000 for Nursing Education Scholarships](https://www.asbury.edu/schools/shaw-school-of-sciences/nursing-department/nursing-scholarship/) |  | Feb 1, 2027 |
 | [Faithful Commanders Scholarship](https://www.asbury.edu/undergraduate/cost-and-aid/scholarships/) |  | Feb 1, 2027 |
 | [Major-Specific/Endowed Scholarships](https://www.asbury.edu/undergraduate/cost-and-aid/scholarships/) | $10,000 | Feb 1, 2027 |

@@ -1,13 +1,11 @@
 # Centre College scholarships
 
-Danville, KY · 2 open · 9 with no date listed · 0 closed (not shown)
+Danville, KY · 0 open · 9 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/centre-college-156408)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Grissom Scholars Program](https://www.centre.edu/grissom-scholars/) | $32,500 | Dec 1, 2026 |
-| [Premier Scholarships](https://www.centre.edu/admission-aid/scholarships-fellowships) |  | Dec 1, 2026 |
 | [Austin E. Knowlton Memorial Scholarship: Math & STEM Fields (Ohio Residents)](https://www.centre.edu/admission-aid/scholarships-fellowships) | $5,000 | not listed |
 | [Community-Based Scholarships](https://www.centre.edu/admission-aid/scholarships-fellowships) |  | not listed |
 | [Language Scholarship](https://www.centre.edu/admission-aid/scholarships-fellowships) | $5,000 | not listed |

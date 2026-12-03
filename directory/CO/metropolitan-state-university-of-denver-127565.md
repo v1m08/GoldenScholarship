@@ -1,12 +1,11 @@
 # Metropolitan State University of Denver scholarships
 
-Denver, CO · 179 open · 6 with no date listed · 13 closed (not shown)
+Denver, CO · 178 open · 6 with no date listed · 14 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/metropolitan-state-university-of-denver-127565)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [MSU Denver Online Scholarship](https://www.msudenver.edu/online/scholarships/) | $1,000 | Dec 1, 2026 |
 | [Cybersecurity Bill 18-086 Scholarship](https://msudenver.academicworks.com/opportunities/10343) | $1,500 | Mar 1, 2027 |
 | [Department of Nutrition Undergraduate Scholarship](https://msudenver.academicworks.com/opportunities/10099) |  | Mar 1, 2027 |
 | [Master of Science in Nutrition Scholarship](https://msudenver.academicworks.com/opportunities/10377) |  | Mar 1, 2027 |

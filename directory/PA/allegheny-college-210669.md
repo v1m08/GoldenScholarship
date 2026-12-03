@@ -1,12 +1,11 @@
 # Allegheny College scholarships
 
-Meadville, PA · 17 open · 18 with no date listed · 2 closed (not shown)
+Meadville, PA · 16 open · 18 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/allegheny-college-210669)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Allegheny Referral Scholarship](https://allegheny.edu/cost-and-aid/scholarship-opportunities/) | $1,000 | Dec 1, 2026 |
 | [PA Forward Scholarship Sweepstakes](https://allegheny.edu/cost-and-aid/scholarship-opportunities/) | $10,000 | Dec 15, 2026 |
 | [Life Reimagined First-Gen Scholarship](https://allegheny.edu/cost-and-aid/scholarship-opportunities/) |  | Dec 31, 2026 |
 | [Boren Scholarship](https://allegheny.edu/cost-and-aid/scholarship-opportunities/study-away-scholarship-opportunities/) | $20,000 | Feb 1, 2027 |

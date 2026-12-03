@@ -1,15 +1,11 @@
 # Morgan State University scholarships
 
-Baltimore, MD · 5 open · 278 with no date listed · 0 closed (not shown)
+Baltimore, MD · 1 open · 278 with no date listed · 4 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/morgan-state-university-163453)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [J.C Bozeman Need Grant](https://www.morgan.edu/finaid/scholarships) | $2,000 | Dec 1, 2026 |
-| [ROTC Scholarships](https://www.morgan.edu/finaid/scholarships) |  | Dec 1, 2026 |
-| [Troy E. Quinn Award](https://www.morgan.edu/finaid/scholarships) | $6,000 | Dec 1, 2026 |
-| [Troy E. Quinn Merit Award](https://www.morgan.edu/finaid/scholarships) | $6,000 | Dec 1, 2026 |
 | [Morgan State Actuarial Scholarship](https://www.morgan.edu/actuarial-science/prospective-students/scholarship/internship-opportunities) | $20,000 | Mar 31, 2027 |
 | [$5 Fund Endowment](https://morgan.academicworks.com/opportunities/12205) |  | not listed |
 | [A. Bernice Suggs Hunley Endowed Scholarship Fund](https://morgan.academicworks.com/opportunities/12562) |  | not listed |

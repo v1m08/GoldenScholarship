@@ -1,12 +1,11 @@
 # Louisiana State University and Agricultural & Mechanical College scholarships
 
-Baton Rouge, LA · 6 open · 142 with no date listed · 17 closed (not shown)
+Baton Rouge, LA · 5 open · 142 with no date listed · 18 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/louisiana-state-university-and-agricultural-and-mechanical-college-159391)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [LSUAM \| Rick and Lisa Ampil Endowed Scholarship](https://lsu.academicworks.com/opportunities/51403) |  | Dec 1, 2026 |
 | [Chatelain Endowment for Experiential Opportunities](https://lsu.academicworks.com/opportunities/46194) |  | Dec 30, 2026 |
 | [LSU School of Art Scholarships & Awards](https://design.lsu.edu/student-life/scholarships/art-scholarships/) |  | Mar 1, 2027 |
 | [SLIS Frank & Margaret McEntee Travel Fellowship Fund](https://lsu.academicworks.com/opportunities/50342) |  | May 1, 2027 |

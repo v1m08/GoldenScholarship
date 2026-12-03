@@ -1,12 +1,11 @@
 # Allegany College of Maryland scholarships
 
-Cumberland, MD · 342 open · 56 with no date listed · 41 closed (not shown)
+Cumberland, MD · 341 open · 56 with no date listed · 42 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/allegany-college-of-maryland-161688)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Centenary United Methodist Church - Spring 2016](https://allegany.academicworks.com/opportunities/5416) | $750 | Dec 1, 2026 |
 | [Allegany County Opportunity Merit (Spring 2027)](https://allegany.academicworks.com/opportunities/14707) | $500 | Jan 12, 2027 |
 | [Allegany County Opportunity Tuition Subsidy for Credit Students (Spring 2027)](https://allegany.academicworks.com/opportunities/14826) |  | Jan 12, 2027 |
 | [Fuller - Ronda Fuller - Spring 2016](https://allegany.academicworks.com/opportunities/5429) | $250 | Jan 15, 2027 |

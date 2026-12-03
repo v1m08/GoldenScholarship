@@ -1,12 +1,11 @@
 # Bellarmine University scholarships
 
-Louisville, KY · 8 open · 10 with no date listed · 0 closed (not shown)
+Louisville, KY · 7 open · 10 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/bellarmine-university-156286)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Bellarmine Scholars Award](https://www.bellarmine.edu/academics/honors/honors-scholarships.php) |  | Dec 1, 2026 |
 | [Century Scholars Scholarship Program](https://www.bellarmine.edu/financial-aid/scholarships-funding/institutional.php) |  | Jan 15, 2027 |
 | [Alumni Association Legacy Scholarship](https://www.bellarmine.edu/financial-aid/scholarships-funding/institutional.php) | $4,000 | Feb 1, 2027 |
 | [Bellarmine Scholarships & Grants](https://www.bellarmine.edu/financial-aid/scholarships-funding/institutional.php) | $33,000 | Feb 1, 2027 |

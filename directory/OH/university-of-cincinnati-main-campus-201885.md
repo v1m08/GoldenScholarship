@@ -1,13 +1,11 @@
 # University of Cincinnati-Main Campus scholarships
 
-Cincinnati, OH · 19 open · 32 with no date listed · 0 closed (not shown)
+Cincinnati, OH · 17 open · 32 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-cincinnati-main-campus-201885)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Choose Ohio First Scholarships](https://www.uc.edu/about/financial-aid/aid/scholarships/choose-ohio-first.html) | $5,000 | Dec 1, 2026 |
-| [UC Alumni Association Scholarships](https://www.alumni.uc.edu/resources-and-perks/ucaa-scholarships.html) | $1,000 | Dec 1, 2026 |
 | [Phi Theta Kappa Scholarship - UC](https://www.uc.edu/about/financial-aid/aid/scholarships.html) | $6,000 | Apr 30, 2027 |
 | [UC Transfer Scholarships](https://www.uc.edu/about/financial-aid/aid/scholarships/scholars/transfer.html) |  | Apr 30, 2027 |
 | [Transition Student Scholarships](https://www.admissions.uc.edu/tuition-aid/scholarships/transition.html) | $2,500 | Jun 15, 2027 |

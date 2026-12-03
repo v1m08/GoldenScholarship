@@ -1,13 +1,11 @@
 # University of Dallas scholarships
 
-Irving, TX · 10 open · 7 with no date listed · 19 closed (not shown)
+Irving, TX · 8 open · 7 with no date listed · 21 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-dallas-224323)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Cicero Leadership Scholarship](https://udallas.edu/admissions-aid/financial-aid/types-of-aid-scholarships/achievement-based-awards/cicero-leadership-scholarship.php) | $5,000 | Dec 1, 2026 |
-| [Regional Catholic High School Scholarship](https://udallas.edu/admissions-aid/financial-aid/types-of-aid-scholarships/achievement-based-awards/cicero-leadership-scholarship.php) | $5,000 | Dec 1, 2026 |
 | [Legatus Scholarship Benefit for Legatus Affiliates](https://udallas.edu/admissions-aid/financial-aid/legatus-scholarship.php) | $35,000 | Jan 30, 2027 |
 | [DFW Catholic High School Scholarships](https://udallas.edu/admissions-aid/financial-aid/types-of-aid-scholarships/achievement-based-awards/dfw-catholic-high-school.php) | $5,000 | Mar 1, 2027 |
 | [UD Sibling Grant](https://udallas.edu/admissions-aid/financial-aid/types-of-aid-scholarships/) | $4,000 | Apr 1, 2027 |

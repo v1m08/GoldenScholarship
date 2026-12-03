@@ -1,13 +1,11 @@
 # Transylvania University scholarships
 
-Lexington, KY · 3 open · 8 with no date listed · 0 closed (not shown)
+Lexington, KY · 1 open · 8 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/transylvania-university-157818)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Campus Visit Scholarship](https://www.transy.edu/financial-aid/scholarships/) | $4,000 | Dec 1, 2026 |
-| [Premier Scholarship Program](https://www.transy.edu/financial-aid/scholarships/) | $36,000 | Dec 1, 2026 |
 | [Pell Guarantee Scholarship](https://www.transy.edu/financial-aid/) |  | Feb 1, 2027 |
 | [Bluegrass Bound Scholarship](https://www.transy.edu/financial-aid/scholarships/) | $8,000 | not listed |
 | [Cardwell French Language Scholarship](https://www.transy.edu/financial-aid/scholarships/) | $1,500 | not listed |

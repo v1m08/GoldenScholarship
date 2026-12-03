@@ -1,12 +1,11 @@
 # University of Wisconsin-La Crosse scholarships
 
-La Crosse, WI · 4 open · 33 with no date listed · 47 closed (not shown)
+La Crosse, WI · 3 open · 33 with no date listed · 48 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-wisconsin-la-crosse-240329)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [I-Engage Scholarship](https://www.uwlax.edu/international-education/study-at-uwl/scholarships/) |  | Dec 1, 2026 |
 | [Non-Resident Merit-Based Scholarships](https://www.uwlax.edu/admissions/tuition-and-aid/non-resident-scholarship-and-tuition-programs/) |  | Feb 1, 2027 |
 | [Alice DeBower Undergraduate Distinguished Service Award for Graduating Seniors in Recreation Management & Therapeutic Recreation](https://uwlax.academicworks.com/opportunities/13) |  | Feb 17, 2027 |
 | [Lou McGlothian Memorial Scholarship](https://uwlax.academicworks.com/opportunities/12692) | $2,500 | Oct 31, 2027 |

@@ -1,12 +1,11 @@
 # Babson College scholarships
 
-Wellesley, MA · 5 open · 10 with no date listed · 0 closed (not shown)
+Wellesley, MA · 4 open · 10 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/babson-college-164580)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Arthur M. Blank School for Entrepreneurial Leadership Scholarship](https://www.babson.edu/undergraduate/tuition-and-financial-aid/merit-awards/arthur-m-blank-school-for-entrepreneurial-leadership-scholarship/) |  | Dec 1, 2026 |
 | [Babson DECA Scholarship](https://www.babson.edu/tuition-and-financial-aid/undergraduate/financial-aid/deca-ja-and-nfte-scholarships/) | $5,000 | Feb 1, 2027 |
 | [Babson Junior Achievement Scholarship](https://www.babson.edu/tuition-and-financial-aid/undergraduate/financial-aid/deca-ja-and-nfte-scholarships/) | $20,000 | Feb 1, 2027 |
 | [Babson NFTE Scholarship](https://www.babson.edu/tuition-and-financial-aid/undergraduate/financial-aid/deca-ja-and-nfte-scholarships/) |  | Feb 1, 2027 |

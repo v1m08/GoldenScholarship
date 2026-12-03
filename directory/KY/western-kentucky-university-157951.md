@@ -1,12 +1,11 @@
 # Western Kentucky University scholarships
 
-Bowling Green, KY · 1,259 open · 24 with no date listed · 6 closed (not shown)
+Bowling Green, KY · 1,258 open · 24 with no date listed · 7 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/western-kentucky-university-157951)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Cherry Presidential Scholarship](https://www.wku.edu/financialaid/scholarships/awards/cherrypresidential.php) | $64,000 | Dec 1, 2026 |
 | [Automatic Scholarships](https://www.wku.edu/financialaid/scholarships/) |  | Dec 31, 2026 |
 | [Congratulations for being selected as a First-time Freshman to receive a scholarship](https://www.wku.edu/financialaid/scholarships/award.php) |  | Dec 31, 2026 |
 | [First-Time Freshmen Scholarships for Fall 2027](https://www.wku.edu/financialaid/scholarships/freshmenscholarships.php) | $1,500 | Dec 31, 2026 |

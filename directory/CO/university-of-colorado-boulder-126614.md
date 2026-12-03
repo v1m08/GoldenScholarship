@@ -1,12 +1,11 @@
 # University of Colorado Boulder scholarships
 
-Boulder, CO · 572 open · 117 with no date listed · 1 closed (not shown)
+Boulder, CO · 571 open · 117 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-colorado-boulder-126614)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [CU Boulder High School ACCESS Scholarship](https://ce.colorado.edu/programs/high-school-access/#tuition-and-fees) |  | Dec 1, 2026 |
 | [Arts & Humanities Merit Scholarship](https://www.colorado.edu/scholarships/ah-scholarship) | $4,000 | Jan 15, 2027 |
 | [CU Boulder Chancellor's Achievement Scholarship](https://www.colorado.edu/scholarships/chancellors-achievement-scholarship) | $6,250 | Jan 15, 2027 |
 | [CU Boulder Esteemed Scholars Program-Joseph A. Sewall Award](https://www.colorado.edu/scholarships/esteemed-scholars) | $7,000 | Jan 15, 2027 |

@@ -1,12 +1,11 @@
 # Cerro Coso Community College scholarships
 
-Ridgecrest, CA · 9 open · 15 with no date listed · 1 closed (not shown)
+Ridgecrest, CA · 8 open · 15 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/cerro-coso-community-college-111896)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Drug Rehab USA - Mental Health Scholarship](https://www.cerrocoso.edu/enrollment-aid/scholarships/) | $2,000 | Dec 1, 2026 |
 | [Jack Kent Cooke Scholarship](https://www.cerrocoso.edu/enrollment-aid/scholarships/) | $1,000 | Dec 9, 2026 |
 | [Foreclosure.com Scholarship Program](https://www.cerrocoso.edu/enrollment-aid/scholarships/) | $4,000 | Dec 15, 2026 |
 | [Top Ten List Scholarship](https://www.cerrocoso.edu/enrollment-aid/scholarships/) | $1,500 | Dec 31, 2026 |

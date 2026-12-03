@@ -1,12 +1,11 @@
 # Indiana State University scholarships
 
-Terre Haute, IN · 2 open · 9 with no date listed · 0 closed (not shown)
+Terre Haute, IN · 1 open · 9 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/indiana-state-university-151324)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Rules for Freshman Scholarships for 2027-28](https://www.indianastate.edu/costs-aid/scholarships/freshman-scholarships) |  | Dec 1, 2026 |
 | [Phi Theta Kappa Scholarship](https://www.indianastate.edu/costs-aid/scholarships/quick-look) | $5,000 | Jun 1, 2027 |
 | [Bridging the Dream Scholarship for Graduate Students](https://www.indianastate.edu/costs-aid/scholarships) | $10,000 | not listed |
 | [Denise D. and John C. Bell Scholarship Fund](https://wvcf.org/scholarships/denise-d-and-john-c-bell-scholarship-fund/) |  | not listed |

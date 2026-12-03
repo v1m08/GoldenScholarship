@@ -1,12 +1,11 @@
 # Western Carolina University scholarships
 
-Cullowhee, NC · 3 open · 648 with no date listed · 0 closed (not shown)
+Cullowhee, NC · 2 open · 648 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/western-carolina-university-200004)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [NCDVA Scholarship](https://www.wcu.edu/learn/academic-services/military-student-services/Scholarships.aspx) |  | Dec 1, 2026 |
 | [Phipps Tholkes Singleton Scholarship](https://wcu.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Feb 1, 2027 |
 | [Engage Scholarship](https://www.wcu.edu/apply/scholarships/engage-scholarship.aspx) | $1,000 | Apr 1, 2027 |
 | [Adah C. and Horatio A. Helder Scholarship](https://wcu.scholarships.ngwebsolutions.com/Scholarships/Search) |  | not listed |

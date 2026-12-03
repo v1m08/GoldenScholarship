@@ -1,12 +1,11 @@
 # Samford University scholarships
 
-Birmingham, AL · 1 open · 94 with no date listed · 0 closed (not shown)
+Birmingham, AL · 0 open · 94 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/samford-university-102049)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Davis Scholarship](https://www.samford.edu/admission/scholarships) | $2,000 | Dec 1, 2026 |
 | [323 Leadership Scholarship (Colossians 3:23)](https://www.samford.edu/business/undergraduate-scholarships) |  | not listed |
 | [Abrams Scholarship](https://www.samford.edu/arts-and-sciences/scholarships) |  | not listed |
 | [Alabama Baptist Foundation Scholarships](https://www.samford.edu/arts-and-sciences/scholarships) |  | not listed |

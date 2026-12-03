@@ -28,11 +28,11 @@
       <td align="center"><b>151,331</b><br /><sub>scholarships</sub></td>
       <td align="center"><b>2,258</b><br /><sub>schools</sub></td>
       <td align="center"><b>11,964</b><br /><sub>foundations</sub></td>
-      <td align="center"><b>55,497</b><br /><sub>open right now</sub></td>
+      <td align="center"><b>53,838</b><br /><sub>open right now</sub></td>
     </tr>
   </table>
 
-  <sub>Listings updated Dec 1, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
+  <sub>Listings updated Dec 3, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
 </div>
 
 ## Contents
@@ -69,19 +69,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | School | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Saving Smiles Scholarship](https://www.cuw.edu/admissions/financial-aid/scholarships-grants.html) | [Concordia University-Wisconsin](directory/WI/concordia-university-wisconsin-238616.md) | $1,000 | Dec 2, 2026 |
-| [Theodora Jackson Cummings Education Scholarship (College of Education)](https://memphis.academicworks.com/opportunities/31289) | [University of Memphis](directory/TN/university-of-memphis-220862.md) |  | Dec 2, 2026 |
-| [Beverly Hope Presley Scholarship (College of Education)](https://memphis.academicworks.com/opportunities/31313) | [University of Memphis](directory/TN/university-of-memphis-220862.md) |  | Dec 2, 2026 |
-| [Saving Smiles Scholarship](https://www.cuaa.edu/admissions/financial-aid/scholarships-grants.html) | [Concordia University Ann Arbor](directory/MI/concordia-university-ann-arbor-169363.md) | $1,000 | Dec 2, 2026 |
-| [CISAC Fellowship Program](https://cisac.fsi.stanford.edu/) | [Stanford University](directory/CA/stanford-university-243744.md) | $1,500 | Dec 2, 2026 |
-| [MAD Scholarship](https://westliberty.edu/academics/colleges-departments/college-of-liberal-and-creative-arts/media-and-visual-arts/mad-scholarship/) | [West Liberty University](directory/WV/west-liberty-university-237932.md) | $4,700 | Dec 2, 2026 |
-| [Carthage College Kenosha/Racine Scholarship](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/kenosha-racine-scholarships/) | [Carthage College](directory/WI/carthage-college-238476.md) | $33,000 | Dec 3, 2026 |
-| [Engineering/Computer Science/Game Development Scholarships](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/) | [Carthage College](directory/WI/carthage-college-238476.md) | $33,000 | Dec 3, 2026 |
-| [Carthage College Fine Art History Scholarships](https://www.carthage.edu/admissions/scholarships/competitive-scholarships/) | [Carthage College](directory/WI/carthage-college-238476.md) | $33,000 | Dec 3, 2026 |
-| [Emergency Grant and Scholarships](https://undocu.berkeley.edu/financial-support/uc-berkeley-support/emergency-grants) | [University of California-Berkeley](directory/CA/university-of-california-berkeley-110635.md) | $1,200 | Dec 3, 2026 |
-| [Banyan Next Generation Healers Scholarship](https://www.vcom.edu/admissions/tuition-and-fees/scholarships/banyan-next-generation-healers-scholarship) | [Edward Via College of Osteopathic Medicine](directory/VA/edward-via-college-of-osteopathic-medicine-442806.md) | $1,000 | Dec 3, 2026 |
-| [Banyan Scholarship for Clinical Education and Healthcare Professions](https://www.bolivarcollege.edu/scholarships/) | [Bolivar Technical College](directory/MO/bolivar-technical-college-490203.md) | $1,000 | Dec 3, 2026 |
-| [Commonwealth Honors College Bloom International Fellows Program](https://umass.academicworks.com/opportunities/28440) | [University of Massachusetts-Amherst](directory/MA/university-of-massachusetts-amherst-166629.md) | $3,000 | Dec 3, 2026 |
 | [Phyllis Mork Scholarship](https://glenville.academicworks.com/opportunities/2883) | [Glenville State University](directory/WV/glenville-state-university-237385.md) | $2,000 | Dec 4, 2026 |
 | [Suffolk Community College Foundation Scholarship - Full-Time Students](https://sunysuffolk.academicworks.com/opportunities/7520) | [Suffolk County Community College](directory/NY/suffolk-county-community-college-366395.md) | $400 | Dec 4, 2026 |
 | [General Meritorious Scholarship](https://glenville.academicworks.com/opportunities/2823) | [Glenville State University](directory/WV/glenville-state-university-237385.md) |  | Dec 4, 2026 |
@@ -144,6 +131,7 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Palliative Medicine Excellence Fund for Medical Students](https://buffalo.academicworks.com/opportunities/24602) | [University at Buffalo](directory/NY/university-at-buffalo-196088.md) |  | Dec 7, 2026 |
 | [Lifeguard Heroes Scholarship](https://www.cuaa.edu/admissions/financial-aid/scholarships-grants.html) | [Concordia University Ann Arbor](directory/MI/concordia-university-ann-arbor-169363.md) | $1,000 | Dec 7, 2026 |
 | [University+ Scholarship Application](https://umass.academicworks.com/opportunities/28368) | [University of Massachusetts-Amherst](directory/MA/university-of-massachusetts-amherst-166629.md) |  | Dec 7, 2026 |
+| [David A. Cole Scholarship](https://umass.academicworks.com/opportunities/28389) | [University of Massachusetts-Amherst](directory/MA/university-of-massachusetts-amherst-166629.md) |  | Dec 7, 2026 |
 | [Padron Family Foundation Scholarship](https://fiu.academicworks.com/opportunities/22982) | [Florida International University](directory/FL/florida-international-university-133951.md) | $1,600 | Dec 7, 2026 |
 | [Mission and Meaning Scholarship](https://www.augustana.edu/admissions/scholarships) | [Augustana College](directory/IL/augustana-college-143084.md) | $1,000 | Dec 7, 2026 |
 | [Columbia Internship Award](https://www.colum.edu/student-financial-services/scholarships/columbia-internship-award) | [Columbia College Chicago](directory/IL/columbia-college-chicago-144281.md) | $2,500 | Dec 7, 2026 |
@@ -169,6 +157,18 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Mary Ellen Ridilla Memorial Nursing Scholarship](https://westmoreland.academicworks.com/opportunities/3334) | [Westmoreland County Community College](directory/PA/westmoreland-county-community-college-216825.md) |  | Dec 11, 2026 |
 | [Beverly Veterans Educational Support](https://ubalt.academicworks.com/opportunities/3974) | [University of Baltimore](directory/MD/university-of-baltimore-161873.md) |  | Dec 11, 2026 |
 | [Never Enough Boutique](https://westmoreland.academicworks.com/opportunities/3125) | [Westmoreland County Community College](directory/PA/westmoreland-county-community-college-216825.md) |  | Dec 11, 2026 |
+| [William Randolph Hearst Foundation COPA Scholarship](https://ubalt.academicworks.com/opportunities/4073) | [University of Baltimore](directory/MD/university-of-baltimore-161873.md) |  | Dec 11, 2026 |
+| [Schneider National Scholarship](https://wisc.academicworks.com/opportunities/114545) | [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | $2,500 | Dec 11, 2026 |
+| [Epic Systems Scholarship](https://wisc.academicworks.com/opportunities/114542) | [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | $2,500 | Dec 11, 2026 |
+| [Career & Technical Award Honoring John L. & Virginia S. Wandrisco](https://westmoreland.academicworks.com/opportunities/3161) | [Westmoreland County Community College](directory/PA/westmoreland-county-community-college-216825.md) |  | Dec 11, 2026 |
+| [Edward & Diane Zore Honors College Scholarship](https://uwm.academicworks.com/opportunities/26604) | [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) |  | Dec 11, 2026 |
+| [D. Randall Beirne Undergraduate Scholarship](https://ubalt.academicworks.com/opportunities/3964) | [University of Baltimore](directory/MD/university-of-baltimore-161873.md) |  | Dec 11, 2026 |
+| [Realta Fusion Scholarship](https://wisc.academicworks.com/opportunities/114551) | [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | $5,000 | Dec 11, 2026 |
+| [James Reed Scholarship](https://trinidadstate.academicworks.com/opportunities/2464) | [Trinidad State College](directory/CO/trinidad-state-college-128258.md) | $500 | Dec 11, 2026 |
+| [Froedtert Memorial Hospital Scholarship](https://www.matc.edu/costs-scholarships-aid/scholarships.html) | [Milwaukee Area Technical College](directory/WI/milwaukee-area-technical-college-239248.md) |  | Dec 11, 2026 |
+| [California College Promise Grant](https://www.mjc.edu/financialaid/ccpg.html) | [Modesto Junior College](directory/CA/modesto-junior-college-118976.md) | $8,250 | Dec 11, 2026 |
+| [Missions Programs & Scholarships](https://www.liberty.edu/student-financial-services/scholarships/missionary-scholarships/) | [Liberty University](directory/VA/liberty-university-232557.md) |  | Dec 11, 2026 |
+| [Froedtert Scholarships](https://www.matc.edu/costs-scholarships-aid/froedtert-scholarship.html) | [Milwaukee Area Technical College](directory/WI/milwaukee-area-technical-college-239248.md) | $500 | Dec 11, 2026 |
 
 </details>
 
@@ -177,18 +177,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Jon "Casey" Williams Health Care Scholarship](https://innovia.org/students/) | Innovia Foundation | $5,000 | Dec 2, 2026 |
-| [National Association of Student Councils Student (NASC) Scholarship](https://www.natstuco.org/scholarship/) | National Association of Student Councils (NASC) | $40,000 | Dec 2, 2026 |
-| [Native Forward Direct Scholarship Winter/Spring 2026-2027](https://www.nativeforward.org/scholarships/native-forward-direct-scholarship-winter-spring/) | Native Forward Scholars Fund |  | Dec 2, 2026 |
-| [Native Forward Direct Scholarship](https://www.nativeforward.org/scholarships/native-forward-direct-scholarship-winter-spring/) | Native Forward Scholars Fund | $3,700 | Dec 2, 2026 |
-| [PNM Pueblo Education Endowment Scholarship 2026-2027](https://www.nativeforward.org/scholarships/pnm-pueblo-education-endowment-scholarship/) | Native Forward Scholars Fund |  | Dec 2, 2026 |
-| [PNM Pueblo Education Endowment Scholarship](https://www.nativeforward.org/scholarships/pnm-pueblo-education-endowment-scholarship/) | Native Forward Scholars Fund |  | Dec 2, 2026 |
-| [Miller Indigenous Economic Development Fellowship 2026-2027](https://www.nativeforward.org/scholarships/miller-indigenous-scholarship/) | Native Forward Scholars Fund |  | Dec 2, 2026 |
-| [Anne and Henry Zarrow Foundation Scholarship](https://langston.edu/popups/open-scholarships/) | Langston University Foundation |  | Dec 2, 2026 |
-| [AFS-USA Student Scholarship](https://www.frenchteachers.org/awards-and-grants) | AFS-USA | $7,500 | Dec 3, 2026 |
-| [MDA College Scholarship](https://www.mda.org/scholarship) | Muscular Dystrophy Association | $5,000 | Dec 3, 2026 |
-| [Career and Technical Education Award](https://pointfoundation.org/scholarships/cte) | Point Foundation | $1,500 | Dec 3, 2026 |
-| [Buser Memorial Scholarship](https://www.the-ctf.org/scholarships) | California Department of Transportation | $1,500 | Dec 3, 2026 |
 | [Tim Fleming Memorial Scholarship](https://www.the-ctf.org/scholarships) | California Transportation Foundation | $5,000 | Dec 4, 2026 |
 | [Lilah Tov Overnight Camp Scholarship](https://www.jewishtampa.com/lilahtov) | Tampa Jccfederation Inc |  | Dec 4, 2026 |
 | [ISL Education Lending Scholarship](https://indianhills.edu/payingforcollege/exterior_scholarships.php) | Indian Hills Community College Foundation Inc | $2,500 | Dec 4, 2026 |
@@ -217,6 +205,18 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Horticultural Scholarship](https://plantwny.com/scholarships/) | Western New York Nurserymen'S Association Foundation Inc |  | Dec 7, 2026 |
 | [LAFCA Ruth Batchelor Scholarship](https://www.moorparkcollege.edu/departments/student-services/scholarship-office/scholarship-search-databases) | Los Angeles Film Critics Association (LAFCA), with support from Rotten Tomatoes | $3,000 | Dec 7, 2026 |
 | [Tx.Milesplit Scholarship](https://www.cccat.org/txmilesplit-scholarship.html) | Cross Country Coaches Association of Texas |  | Dec 7, 2026 |
+| [North Carolina State Elks Association Nursing Scholarship](https://www.ncelks.org/nursing-scholarship) | North Carolina State Elks Association | $1,000 | Dec 8, 2026 |
+| [Thierry Rautureau Scholarship Fund](https://www.afseattle.org/learn-french/scholarships/) | Alliance Francaise De Seattle |  | Dec 8, 2026 |
+| [TAAC Hailey King Memorial Scholarship](https://www.lccc.edu/paying-for-college/scholarships/transfer-scholarships/) | Lehigh Carbon Community College Foundation | $1,000 | Dec 9, 2026 |
+| [Undergraduate Transfer Scholarship](https://www.jkcf.org/our-scholarships/undergraduate-transfer-scholarship/how-to-apply/) | Jack Kent Cooke Foundation | $55,000 | Dec 9, 2026 |
+| [Burress Injury Law Scholarships](https://www.mytexasfirm.com/scholarship) | Burress Injury Law | $5,000 | Dec 9, 2026 |
+| [Mescalero Apache Tribal Scholarship](https://mescaleroapachetribe.com/tribaledu/) | Mescalero Apache Tribe |  | Dec 10, 2026 |
+| [Charles K. Mruk Scholarship](https://www.nestma.org/page-18138) | New England Sports Turf Managers Association | $1,500 | Dec 10, 2026 |
+| [Ray Dale Memorial Scholarship](https://www.capanet.org/scholarships/ray-dale-award/) | California Academy of Physician Assistants |  | Dec 11, 2026 |
+| [Nebraska Poultry Industries Scholarships](https://www.nepoultry.org/scholarships) | Nebraska Poultry Industries Inc |  | Dec 11, 2026 |
+| [Educational Scholarships Applications Open](https://www.aotf.org/funding/funding-overview/) | AOTF |  | Dec 11, 2026 |
+| [SECO Energy's Scholarship](https://secoenergy.com/youth-programs) | SECO Energy | $4,000 | Dec 11, 2026 |
+| [Sief Khafagi Scholarship](https://www.accesslex.org/databank) | Accesslex Institute |  | Dec 11, 2026 |
 
 [All 32,984 open to any school →](directory/any-school.md)
 
@@ -229,43 +229,42 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | --- | --- | ---: |
 | [The University of Alabama](directory/AL/university-of-alabama-100751.md) | AL | 2,461 |
 | [Colorado State University-Fort Collins](directory/CO/colorado-state-university-fort-collins-126818.md) | CO | 1,818 |
-| [North Dakota State University-Main Campus](directory/ND/north-dakota-state-university-main-campus-200332.md) | ND | 1,505 |
-| [University of North Dakota](directory/ND/university-of-north-dakota-200280.md) | ND | 1,388 |
-| [Western Kentucky University](directory/KY/western-kentucky-university-157951.md) | KY | 1,259 |
-| [Montana State University](directory/MT/montana-state-university-180461.md) | MT | 1,236 |
-| [East Carolina University](directory/NC/east-carolina-university-198464.md) | NC | 1,166 |
-| [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) | WI | 1,066 |
+| [North Dakota State University-Main Campus](directory/ND/north-dakota-state-university-main-campus-200332.md) | ND | 1,500 |
+| [University of North Dakota](directory/ND/university-of-north-dakota-200280.md) | ND | 1,385 |
+| [Western Kentucky University](directory/KY/western-kentucky-university-157951.md) | KY | 1,258 |
+| [Montana State University](directory/MT/montana-state-university-180461.md) | MT | 1,227 |
+| [East Carolina University](directory/NC/east-carolina-university-198464.md) | NC | 1,165 |
+| [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) | WI | 1,056 |
 | [Southern Illinois University-Carbondale](directory/IL/southern-illinois-university-carbondale-149222.md) | IL | 997 |
 | [University of Missouri-Kansas City](directory/MO/university-of-missouri-kansas-city-178402.md) | MO | 910 |
 | [Calvin University](directory/MI/calvin-university-169080.md) | MI | 885 |
 | [California State University-Fresno](directory/CA/california-state-university-fresno-110556.md) | CA | 850 |
 | [University of Arkansas](directory/AR/university-of-arkansas-106397.md) | AR | 745 |
-| [Sam Houston State University](directory/TX/sam-houston-state-university-227881.md) | TX | 742 |
+| [Sam Houston State University](directory/TX/sam-houston-state-university-227881.md) | TX | 739 |
 | [George Washington University](directory/DC/george-washington-university-131469.md) | DC | 729 |
 | [University of Nebraska at Omaha](directory/NE/university-of-nebraska-at-omaha-181394.md) | NE | 710 |
 | [California State University-Sacramento](directory/CA/california-state-university-sacramento-110617.md) | CA | 698 |
 | [University of Northern Colorado](directory/CO/university-of-northern-colorado-127741.md) | CO | 688 |
-| [Florida State University](directory/FL/florida-state-university-134097.md) | FL | 663 |
-| [University of Central Missouri](directory/MO/university-of-central-missouri-176965.md) | MO | 661 |
+| [Florida State University](directory/FL/florida-state-university-134097.md) | FL | 662 |
+| [University of Central Missouri](directory/MO/university-of-central-missouri-176965.md) | MO | 660 |
 | [Texas Woman's University](directory/TX/texas-woman-s-university-229179.md) | TX | 615 |
-| [Eastern Illinois University](directory/IL/eastern-illinois-university-144892.md) | IL | 592 |
-| [University of Colorado Boulder](directory/CO/university-of-colorado-boulder-126614.md) | CO | 572 |
-| [University of Wisconsin-Platteville](directory/WI/university-of-wisconsin-platteville-240462.md) | WI | 562 |
-| [University of Memphis](directory/TN/university-of-memphis-220862.md) | TN | 529 |
+| [Eastern Illinois University](directory/IL/eastern-illinois-university-144892.md) | IL | 588 |
+| [University of Colorado Boulder](directory/CO/university-of-colorado-boulder-126614.md) | CO | 571 |
+| [University of Wisconsin-Platteville](directory/WI/university-of-wisconsin-platteville-240462.md) | WI | 561 |
+| [University of Memphis](directory/TN/university-of-memphis-220862.md) | TN | 527 |
 | [Xavier University](directory/OH/xavier-university-206622.md) | OH | 512 |
 | [San Mateo County Community College District Office](directory/CA/san-mateo-county-community-college-district-office-122782.md) | CA | 495 |
-| [North Carolina State University at Raleigh](directory/NC/north-carolina-state-university-at-raleigh-199193.md) | NC | 483 |
-| [Wayne State College](directory/NE/wayne-state-college-181783.md) | NE | 459 |
+| [North Carolina State University at Raleigh](directory/NC/north-carolina-state-university-at-raleigh-199193.md) | NC | 482 |
 | [Arkansas State University](directory/AR/arkansas-state-university-106458.md) | AR | 456 |
 | [Montgomery College](directory/MD/montgomery-college-163426.md) | MD | 453 |
+| [Wayne State College](directory/NE/wayne-state-college-181783.md) | NE | 453 |
 | [Radford University](directory/VA/radford-university-233277.md) | VA | 453 |
-| [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | WI | 423 |
 | [Frostburg State University](directory/MD/frostburg-state-university-162584.md) | MD | 419 |
-| [East Central University](directory/OK/east-central-university-207041.md) | OK | 417 |
+| [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | WI | 418 |
 | [State University of New York at Cortland](directory/NY/state-university-of-new-york-at-cortland-196149.md) | NY | 411 |
 | [Minot State University](directory/ND/minot-state-university-200253.md) | ND | 402 |
 | [Lander University](directory/SC/lander-university-218229.md) | SC | 397 |
-| [University of Wisconsin-River Falls](directory/WI/university-of-wisconsin-river-falls-240471.md) | WI | 384 |
+| [University of Wisconsin-River Falls](directory/WI/university-of-wisconsin-river-falls-240471.md) | WI | 383 |
 | [Cape Fear Community College](directory/NC/cape-fear-community-college-198154.md) | NC | 382 |
 | [Colorado Mesa University](directory/CO/colorado-mesa-university-127556.md) | CO | 378 |
 | [Minnesota State University-Mankato](directory/MN/minnesota-state-university-mankato-173920.md) | MN | 377 |
@@ -273,20 +272,21 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Missouri Southern State University](directory/MO/missouri-southern-state-university-178341.md) | MO | 353 |
 | [Glendale Community College](directory/CA/glendale-community-college-115001.md) | CA | 351 |
 | [South Plains College](directory/TX/south-plains-college-228158.md) | TX | 347 |
-| [Allegany College of Maryland](directory/MD/allegany-college-of-maryland-161688.md) | MD | 342 |
-| [Saginaw Valley State University](directory/MI/saginaw-valley-state-university-172051.md) | MI | 342 |
+| [Allegany College of Maryland](directory/MD/allegany-college-of-maryland-161688.md) | MD | 341 |
+| [Saginaw Valley State University](directory/MI/saginaw-valley-state-university-172051.md) | MI | 341 |
 | [University of Central Arkansas](directory/AR/university-of-central-arkansas-106704.md) | AR | 338 |
 | [Vance-Granville Community College](directory/NC/vance-granville-community-college-199838.md) | NC | 338 |
 | [Tyler Junior College](directory/TX/tyler-junior-college-229355.md) | TX | 318 |
 | [Bemidji State University](directory/MN/bemidji-state-university-173124.md) | MN | 317 |
-| [Northern Illinois University](directory/IL/northern-illinois-university-147703.md) | IL | 310 |
+| [Northern Illinois University](directory/IL/northern-illinois-university-147703.md) | IL | 309 |
 | [North Carolina Central University](directory/NC/north-carolina-central-university-199157.md) | NC | 274 |
 | [Montana State University Billings](directory/MT/montana-state-university-billings-180179.md) | MT | 266 |
 | [Southeastern Oklahoma State University](directory/OK/southeastern-oklahoma-state-university-207847.md) | OK | 262 |
 | [SUNY College of Technology at Canton](directory/NY/suny-college-of-technology-at-canton-196015.md) | NY | 259 |
-| [Salisbury University](directory/MD/salisbury-university-163851.md) | MD | 242 |
+| [Salisbury University](directory/MD/salisbury-university-163851.md) | MD | 238 |
 | [Stockton University](directory/NJ/stockton-university-186876.md) | NJ | 237 |
-| [Hagerstown Community College](directory/MD/hagerstown-community-college-162690.md) | MD | 232 |
+| [Eastern Florida State College](directory/FL/eastern-florida-state-college-132693.md) | FL | 230 |
+| [Suffolk County Community College](directory/NY/suffolk-county-community-college-366395.md) | NY | 228 |
 
 </details>
 

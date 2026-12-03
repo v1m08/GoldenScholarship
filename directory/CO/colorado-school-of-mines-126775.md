@@ -1,13 +1,11 @@
 # Colorado School of Mines scholarships
 
-Golden, CO · 8 open · 18 with no date listed · 0 closed (not shown)
+Golden, CO · 6 open · 18 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/colorado-school-of-mines-126775)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Air Force ROTC Scholarships](https://www.mines.edu/financial-aid/types-of-aid/scholarships/) |  | Dec 1, 2026 |
-| [Army ROTC Scholarships](https://www.mines.edu/financial-aid/types-of-aid/scholarships/) |  | Dec 1, 2026 |
 | [Bliss First-Gen Scholarship](https://pascal.mines.edu/bliss-scholars/) | $6,000 | Dec 15, 2026 |
 | [Grewcock Presidential Scholars Program](https://pascal.mines.edu/grewcock-scholars/) |  | Dec 15, 2026 |
 | [Hope's Enduring Flame Scholarship](https://pascal.mines.edu/hopes-enduring-flame/) | $10,000 | Dec 15, 2026 |

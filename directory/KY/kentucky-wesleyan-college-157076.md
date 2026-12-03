@@ -1,12 +1,11 @@
 # Kentucky Wesleyan College scholarships
 
-Owensboro, KY · 1 open · 20 with no date listed · 0 closed (not shown)
+Owensboro, KY · 0 open · 20 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/kentucky-wesleyan-college-157076)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [James Graham Brown Scholarship](https://kwc.edu/admissions/cost-and-aid/scholarships/) | $34,510 | Dec 1, 2026 |
 | [Campus Ministries Leadership Scholarship](https://kwc.edu/admissions/cost-and-aid/scholarships/) |  | not listed |
 | [Deans Scholarship](https://kwc.edu/admissions/cost-and-aid/scholarships/) | $10,000 | not listed |
 | [Founders Scholarship](https://kwc.edu/admissions/cost-and-aid/scholarships/) | $8,000 | not listed |

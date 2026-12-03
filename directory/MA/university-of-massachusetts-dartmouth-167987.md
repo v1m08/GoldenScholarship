@@ -1,12 +1,11 @@
 # University of Massachusetts-Dartmouth scholarships
 
-North Dartmouth, MA · 68 open · 257 with no date listed · 2 closed (not shown)
+North Dartmouth, MA · 67 open · 257 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-massachusetts-dartmouth-167987)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Melanson, Philip H. Memorial Scholarship - Graduate](https://umassd.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |
 | [Bridging the Gap Fall Scholarship](https://umassd.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 10, 2026 |
 | [AmeriCorps Innovation Scholarship](https://umassd.scholarships.ngwebsolutions.com/Scholarships/Search) | $1,000 | Feb 1, 2027 |
 | [S-STEM Scholarships to accelerate Engineering Leadership and Identity in Graduate Students](https://umassd.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Mar 1, 2027 |

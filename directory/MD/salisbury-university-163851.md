@@ -1,15 +1,11 @@
 # Salisbury University scholarships
 
-Salisbury, MD · 242 open · 8 with no date listed · 45 closed (not shown)
+Salisbury, MD · 238 open · 8 with no date listed · 49 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/salisbury-university-163851)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Crabtree Diversity of Thought Sales Scholarship](https://salisbury.academicworks.com/opportunities/5959) | $2,500 | Dec 1, 2026 |
-| [Faculty Memorial Scholarship](https://salisbury.academicworks.com/opportunities/5340) | $1,000 | Dec 1, 2026 |
-| [George E. Miles Scholarship](https://salisbury.academicworks.com/opportunities/5832) |  | Dec 1, 2026 |
-| [Tom Westcott Award for Future Educators](https://salisbury.academicworks.com/opportunities/5518) | $4,975 | Dec 1, 2026 |
 | [Diriker Family Community-Based Internship Award](https://salisbury.academicworks.com/opportunities/6218) | $1,000 | Dec 31, 2026 |
 | [Perdue ABLE Sustainability Fund](https://salisbury.academicworks.com/opportunities/6215) | $1,000 | Dec 31, 2026 |
 | [Alan and Patti Guerrieri Scholarship](https://salisbury.academicworks.com/opportunities/6453) | $2,000 | Feb 14, 2027 |

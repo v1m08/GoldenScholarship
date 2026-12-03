@@ -1,12 +1,11 @@
 # Eastern New Mexico University-Roswell Campus scholarships
 
-Roswell, NM · 1 open · 18 with no date listed · 4 closed (not shown)
+Roswell, NM · 0 open · 18 with no date listed · 5 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/eastern-new-mexico-university-roswell-campus-187666)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [ENMU-Roswell Skills and Technical Training Scholarship](https://www.roswell.enmu.edu/financial-aid/scholarships/) |  | Dec 1, 2026 |
 | [Chewning / Sertoma Scholarship](https://www.roswell.enmu.edu/financial-aid/scholarships/) |  | not listed |
 | [Elizabeth Tulk Nursing Scholarship](https://www.roswell.enmu.edu/financial-aid/scholarships/) |  | not listed |
 | [ENMU-Roswell Dr. Stevens Gamble Scholarship](https://www.roswell.enmu.edu/financial-aid/scholarships/) | $1,250 | not listed |

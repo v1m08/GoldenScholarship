@@ -1,13 +1,11 @@
 # University of Nebraska at Kearney scholarships
 
-Kearney, NE · 10 open · 36 with no date listed · 0 closed (not shown)
+Kearney, NE · 8 open · 36 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-nebraska-at-kearney-181215)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Omaha World-Herald Scholarship](https://www.unk.edu/academics/honors/honors-admission-requirements.php) |  | Dec 1, 2026 |
-| [University of Nebraska at Kearney Honors Program](https://www.unk.edu/academics/honors/honors-admission-requirements.php) | $7,500 | Dec 1, 2026 |
 | [Barry M. Goldwater Scholarship and Excellence in Education Program](https://www.unk.edu/academics/honors/national-scholarships-and-fellowships.php) | $7,500 | Jan 23, 2027 |
 | [Helen and Barney Wood Nepalese Scholarship](https://www.unk.edu/international/international-admissions/scholarship-opportunities.php) |  | Feb 1, 2027 |
 | [Honors Program Omaha World Herald Scholarships](https://www.unk.edu/first-time-freshmen-scholarships.php) | $1,000 | Mar 1, 2027 |

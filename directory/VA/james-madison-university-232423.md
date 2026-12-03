@@ -1,18 +1,11 @@
 # James Madison University scholarships
 
-Harrisonburg, VA · 28 open · 659 with no date listed · 0 closed (not shown)
+Harrisonburg, VA · 21 open · 659 with no date listed · 7 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/james-madison-university-232423)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Changemaker Engagement Endowment for the Center for Multicultural Student Services](https://jmu.academicworks.com/opportunities/16128) |  | Dec 1, 2026 |
-| [College of Arts and Letters Opportunity Scholarship](https://jmu.academicworks.com/opportunities/15634) |  | Dec 1, 2026 |
-| [Fern & George Terry Memorial Scholarship Endowment for Study Abroad](https://jmu.academicworks.com/opportunities/15780) | $500 | Dec 1, 2026 |
-| [Study Away/Study Abroad Endowment in the College of Education](https://jmu.academicworks.com/opportunities/16904) | $1,000 | Dec 1, 2026 |
-| [Thesa L. Jolly Study Abroad Scholarship in the College of Education](https://jmu.academicworks.com/opportunities/15447) |  | Dec 1, 2026 |
-| [Two-Year College Transfer Grant - Fall Semester](https://jmu.academicworks.com/opportunities/17152) |  | Dec 1, 2026 |
-| [Warren Lloyd Braun, Jr. Scholarship Endowment for Study Abroad in the International Business Program in the College of Business](https://jmu.academicworks.com/opportunities/15594) |  | Dec 1, 2026 |
 | [Hart School of Hospitality, Sport and Recreation Management Marrin and Pippert Scholarship Endowment for Study Abroad & Experiential Learning](https://jmu.academicworks.com/opportunities/17233) |  | Dec 15, 2026 |
 | [Kathleen G. Arthur Scholarship Endowment for International Study in Art History in Florence, Italy](https://jmu.academicworks.com/opportunities/16449) |  | Dec 29, 2026 |
 | [Second Century Scholarship](https://jmu.academicworks.com/opportunities/18651) |  | Jan 1, 2027 |

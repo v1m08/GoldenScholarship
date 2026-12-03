@@ -1,12 +1,11 @@
 # Chadron State College scholarships
 
-Chadron, NE · 4 open · 51 with no date listed · 0 closed (not shown)
+Chadron, NE · 3 open · 51 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/chadron-state-college-180948)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [RHOP Scholarship page](https://www.csc.edu/academics/pre-health-professions/rhop/) |  | Dec 1, 2026 |
 | [Davis-Chambers Transfer Scholarship](https://www.csc.edu/start/financial-aid/scholarships/) |  | Feb 1, 2027 |
 | [Agricultural Scholarships](https://www.csc.edu/start/financial-aid/scholarships/) |  | Apr 1, 2027 |
 | [CSC RLOP Scholarship Page](https://www.csc.edu/academics/rlop/) |  | Nov 15, 2027 |

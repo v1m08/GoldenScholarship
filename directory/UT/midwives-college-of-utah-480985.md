@@ -1,12 +1,11 @@
 # Midwives College of Utah scholarships
 
-Salt Lake City, UT · 11 open · 4 with no date listed · 10 closed (not shown)
+Salt Lake City, UT · 10 open · 4 with no date listed · 11 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/midwives-college-of-utah-480985)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [PrimePutt Putting Mat Women in Golf Annual Scholarship](https://www.midwifery.edu/scholarship-resources/) |  | Dec 1, 2026 |
 | [ValueCPR Scholarship Program](https://www.midwifery.edu/scholarship-resources/) |  | Dec 27, 2026 |
 | [Live it Up's Quarterly Women in Healthcare Scholarship](https://www.midwifery.edu/scholarship-resources/) | $5,000 | Jan 15, 2027 |
 | [Learner Tutoring Innovators of Color in STEM Scholarship](https://www.midwifery.edu/scholarship-resources/) |  | Mar 4, 2027 |

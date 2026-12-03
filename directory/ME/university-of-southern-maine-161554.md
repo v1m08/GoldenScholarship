@@ -1,12 +1,11 @@
 # University of Southern Maine scholarships
 
-Portland, ME · 15 open · 20 with no date listed · 3 closed (not shown)
+Portland, ME · 14 open · 20 with no date listed · 4 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-southern-maine-161554)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Campbell Family Endowed Scholarship](https://usm.maine.edu/scholarships/) | $500 | Dec 1, 2026 |
 | [Boyne Family Nursing Scholarship](https://usm.maine.edu/scholarships/) |  | Jan 31, 2027 |
 | [Churchill Family Music Scholarship](https://usm.maine.edu/scholarships/) |  | Feb 28, 2027 |
 | [Edith Speziali Music Scholarship](https://usm.maine.edu/scholarships/scholarships/edith-speziali-music-scholarship/) |  | Feb 28, 2027 |

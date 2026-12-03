@@ -1,14 +1,11 @@
 # Ohio Wesleyan University scholarships
 
-Delaware, OH · 8 open · 8 with no date listed · 0 closed (not shown)
+Delaware, OH · 5 open · 8 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/ohio-wesleyan-university-204909)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Dr. Charles Thomas Scholarship](https://www.owu.edu/admission/financial-aid-scholarships-tuition/first-year-students/merit-scholarships-awards/) |  | Dec 1, 2026 |
-| [OWU Referral Award](https://www.owu.edu/admission/financial-aid-scholarships-tuition/first-year-students/merit-scholarships-awards/) | $4,000 | Dec 1, 2026 |
-| [OWU Visit Award](https://www.owu.edu/admission/financial-aid-scholarships-tuition/first-year-students/merit-scholarships-awards/) | $6,000 | Dec 1, 2026 |
 | [Choose Ohio First Scholarship](https://www.owu.edu/admission/financial-aid-scholarships-tuition/first-year-students/merit-scholarships-awards/) |  | Jan 15, 2027 |
 | [Meek Community Service and Leadership Scholarship](https://www.owu.edu/admission/financial-aid-scholarships-tuition/first-year-students/merit-scholarships-awards/) | $10,000 | Jan 15, 2027 |
 | [Manos Family Fund Scholarship](https://delawarecf.org/scholarship/manos-family-fund-scholarship/) |  | Feb 28, 2027 |

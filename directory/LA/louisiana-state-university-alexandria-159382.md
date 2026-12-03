@@ -1,13 +1,11 @@
 # Louisiana State University-Alexandria scholarships
 
-Alexandria, LA · 26 open · 1 with no date listed · 1 closed (not shown)
+Alexandria, LA · 24 open · 1 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/louisiana-state-university-alexandria-159382)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [HeySunday Eco-Warriors Scholarship](https://www.lsua.edu/admissions/scholarships/) | $1,000 | Dec 1, 2026 |
-| [PrimePutt Scholarship for Women Golfers](https://www.lsua.edu/admissions/scholarships/) | $1,000 | Dec 1, 2026 |
 | [Ownage Pranks Semi-Annual Scholarship](https://www.lsua.edu/admissions/scholarships/) | $1,000 | Dec 31, 2026 |
 | [JMJ Phillip Group College Scholarship](https://www.lsua.edu/admissions/scholarships/) | $1,000 | Jan 1, 2027 |
 | [Online Learning Innovator Scholarship for Veterans](https://www.lsua.edu/admissions/scholarships/) | $1,000 | Jan 1, 2027 |

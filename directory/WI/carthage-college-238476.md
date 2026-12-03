@@ -1,12 +1,11 @@
 # Carthage College scholarships
 
-Kenosha, WI · 21 open · 19 with no date listed · 2 closed (not shown)
+Kenosha, WI · 20 open · 19 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/carthage-college-238476)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Spring Scholarships](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/) | $31,000 | Dec 1, 2026 |
 | [Carthage Alumni Association Scholarships](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/) | $2,000 | Dec 3, 2026 |
 | [Carthage College Business Scholarships](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/business-scholarships/) | $33,000 | Dec 3, 2026 |
 | [Carthage College Fine Art History Scholarships](https://www.carthage.edu/admissions/scholarships/competitive-scholarships/) | $33,000 | Dec 3, 2026 |

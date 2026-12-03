@@ -1,12 +1,11 @@
 # Patrick Henry College scholarships
 
-Purcellville, VA · 1 open · 15 with no date listed · 0 closed (not shown)
+Purcellville, VA · 0 open · 15 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/patrick-henry-college-451927)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Early Commitment Award](https://www.phc.edu/merit-based-application-required-scholarships) | $500 | Dec 1, 2026 |
 | [Awana Scholarship](https://www.phc.edu/merit-based-application-required-scholarships) | $500 | not listed |
 | [Bre Payton Memorial Scholarship for Excellence in Journalism](https://www.phc.edu/endowed-scholarships) |  | not listed |
 | [Claire Davis and Kyle Brueggeman Honorary Student Scholarship](https://www.phc.edu/endowed-scholarships) |  | not listed |

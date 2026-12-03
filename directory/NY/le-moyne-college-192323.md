@@ -1,12 +1,11 @@
 # Le Moyne College scholarships
 
-Syracuse, NY · 1 open · 28 with no date listed · 0 closed (not shown)
+Syracuse, NY · 0 open · 28 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/le-moyne-college-192323)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Early Action Grant](https://www.lemoyne.edu/admission-financial-aid/cost-financial-aid/types-of-aid/awards-scholarships/) | $8,000 | Dec 1, 2026 |
 | [Alumni Scholarship Fund](https://www.lemoyne.edu/admission-financial-aid/cost-financial-aid/types-of-aid/endowed-scholarships/) |  | not listed |
 | [Brandhorst-Gamboa Family Scholarship Fund](https://www.lemoyne.edu/admission-financial-aid/cost-financial-aid/types-of-aid/endowed-scholarships/) |  | not listed |
 | [Calder Scholarship Fund](https://www.lemoyne.edu/admission-financial-aid/cost-financial-aid/types-of-aid/endowed-scholarships/) |  | not listed |

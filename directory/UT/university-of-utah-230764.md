@@ -1,17 +1,11 @@
 # University of Utah scholarships
 
-Salt Lake City, UT · 20 open · 40 with no date listed · 15 closed (not shown)
+Salt Lake City, UT · 14 open · 40 with no date listed · 21 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-utah-230764)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Bonneville Scholarship](https://financialaid.utah.edu/types-of-aid/scholarships/freshman/bonneville-scholarship.php) | $6,000 | Dec 1, 2026 |
-| [Great Salt Lake Scholarship](https://financialaid.utah.edu/types-of-aid/scholarships/freshman/great-salt-lake-scholarship.php) | $3,000 | Dec 1, 2026 |
-| [Great Salt Lake Scholarship - University of Utah](https://financialaid.utah.edu/types-of-aid/scholarships/freshman/great-salt-lake-scholarship.php) | $3,000 | Dec 1, 2026 |
-| [Lone Star Scholarship](https://financialaid.utah.edu/types-of-aid/scholarships/freshman/lone-star-scholarship.php) | $15,000 | Dec 1, 2026 |
-| [Provost's Scholarship](https://financialaid.utah.edu/types-of-aid/scholarships/freshman/provosts-scholarship.php) | $8,000 | Dec 1, 2026 |
-| [Utah Promise Scholarship](https://financialaid.utah.edu/types-of-aid/scholarships/freshman/utah-promise-scholarship.php) |  | Dec 1, 2026 |
 | [Marriner S. Eccles Graduate Fellowship in Political Economy](https://gradschool.utah.edu/funding/fellowships-scholarships-awards/grad-school-administered/marriner-eccles.php) | $12,000 | Dec 16, 2026 |
 | [Ramona W. Cannon Award for Graduate Student Teaching](https://humanities.utah.edu/students/grad-scholarships.php) | $1,500 | Dec 16, 2026 |
 | [Steffensen Cannon Scholarship](https://gradschool.utah.edu/funding/fellowships-scholarships-awards/grad-school-administered/steffensen-cannon/how-to-apply.php) | $28,500 | Dec 16, 2026 |

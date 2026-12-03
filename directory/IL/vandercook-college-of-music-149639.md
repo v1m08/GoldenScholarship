@@ -1,12 +1,11 @@
 # VanderCook College of Music scholarships
 
-Chicago, IL · 3 open · 22 with no date listed · 2 closed (not shown)
+Chicago, IL · 2 open · 22 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/vandercook-college-of-music-149639)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [VanderCook Need Grant](https://www.vandercook.edu/financial-aid-resources/music-scholarships-grants/) | $2,000 | Dec 1, 2026 |
 | [Nellie Love Butcher Scholarship](https://www.appily.com/scholarships/nellie-love-butcher-music-scholarship) | $1,000 | Jan 31, 2027 |
 | [Phoebe Ann Rose Scholarship](https://www.appily.com/scholarships/phoebe-ann-rose-scholarship) | $1,000 | Mar 1, 2027 |
 | [Blake E. Wiener Woodwind Scholarship](https://www.vandercook.edu/financial-aid-resources/music-scholarships-grants/) |  | not listed |

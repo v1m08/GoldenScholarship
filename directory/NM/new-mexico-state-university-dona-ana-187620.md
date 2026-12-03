@@ -1,13 +1,11 @@
 # New Mexico State University-Dona Ana scholarships
 
-Las Cruces, NM · 2 open · 20 with no date listed · 0 closed (not shown)
+Las Cruces, NM · 0 open · 20 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/new-mexico-state-university-dona-ana-187620)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Hadley Honors Scholarship](https://fa.nmsu.edu/scholarships/) | $4,000 | Dec 1, 2026 |
-| [President's Associates Excellence Scholarship](https://fa.nmsu.edu/scholarships/) | $4,000 | Dec 1, 2026 |
 | [1888 Leadership Out-of-State Scholarship](https://fa.nmsu.edu/scholarships/) |  | not listed |
 | [1888 Leadership Scholarship](https://fa.nmsu.edu/scholarships/) | $2,000 | not listed |
 | [1888 Leadership Transfer Scholarship](https://fa.nmsu.edu/scholarships/) | $2,500 | not listed |

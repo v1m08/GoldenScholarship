@@ -1,13 +1,11 @@
 # University of Memphis scholarships
 
-Memphis, TN · 529 open · 55 with no date listed · 65 closed (not shown)
+Memphis, TN · 527 open · 55 with no date listed · 67 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-memphis-220862)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Beverly Hope Presley Scholarship (College of Education)](https://memphis.academicworks.com/opportunities/31313) |  | Dec 2, 2026 |
-| [Theodora Jackson Cummings Education Scholarship (College of Education)](https://memphis.academicworks.com/opportunities/31289) |  | Dec 2, 2026 |
 | [Community College Transfer Scholarship - Spring 2027](https://memphis.academicworks.com/opportunities/30732) | $3,000 | Jan 5, 2027 |
 | [Phi Theta Kappa Scholarship - Spring 2027](https://memphis.academicworks.com/opportunities/30730) | $1,000 | Jan 5, 2027 |
 | [University Transfer Scholarship - Spring 2027](https://memphis.academicworks.com/opportunities/30734) | $3,000 | Jan 5, 2027 |

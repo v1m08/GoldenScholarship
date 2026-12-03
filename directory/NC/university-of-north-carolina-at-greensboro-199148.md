@@ -1,12 +1,11 @@
 # University of North Carolina at Greensboro scholarships
 
-Greensboro, NC · 5 open · 37 with no date listed · 1 closed (not shown)
+Greensboro, NC · 4 open · 37 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-north-carolina-at-greensboro-199148)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Uncg Blue & Gold Merit Scholarship S](https://spartancentral.uncg.edu/financial-aid/scholarships/) |  | Dec 1, 2026 |
 | [Blue & Gold Merit Scholarships](https://spartancentral.uncg.edu/financial-aid/scholarships/blue-gold-merit-scholarships/) |  | Jan 15, 2027 |
 | [UNCG Blue & Gold Merit Scholarship](https://spartancentral.uncg.edu/financial-aid/scholarships/) | $6,000 | Jan 15, 2027 |
 | [Uncg Chancellor and Spartan Scholarships](https://spartancentral.uncg.edu/financial-aid/scholarships/) |  | Mar 1, 2027 |

@@ -1,12 +1,11 @@
 # Mount St. Joseph University scholarships
 
-Cincinnati, OH · 5 open · 6 with no date listed · 0 closed (not shown)
+Cincinnati, OH · 4 open · 6 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/mount-st-joseph-university-204200)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Traditional Student Merit Scholarships](https://www.msj.edu/tuition-aid/financial-aid-grants-loans-scholarships/scholarships/index.html) |  | Dec 1, 2026 |
 | [Art & Design Scholarship page](https://www.msj.edu/art-scholarship/index.html) | $1,000 | Jan 15, 2027 |
 | [Art Scholarship](https://www.msj.edu/art-scholarship/index.html) |  | Jan 15, 2027 |
 | [Moore - Eckel Scholarship](https://www.msj.edu/tuition-aid/financial-aid-grants-loans-scholarships/scholarships/index.html) | $5,000 | Jan 20, 2027 |

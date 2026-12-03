@@ -1,12 +1,11 @@
 # University of Maine-System Central Office scholarships
 
-Orono, ME · 3 open · 3 with no date listed · 2 closed (not shown)
+Orono, ME · 2 open · 3 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-maine-system-central-office-161280)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Brian C. Hodgkin Dean's Scholarship](https://usm.maine.edu/scholarships/) | $2,350 | Dec 1, 2026 |
 | [USM Alumni Association Scholarship](https://usm.maine.edu/scholarships/) |  | May 1, 2027 |
 | [Dr. and Mrs. Newell A. Augur, Jr. Scholarship](https://usm.maine.edu/scholarships/) | $23,500 | May 14, 2027 |
 | [James W. Hastings Family Fund](https://usm.maine.edu/scholarships/) |  | not listed |

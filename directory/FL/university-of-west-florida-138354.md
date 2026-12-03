@@ -1,12 +1,11 @@
 # University of West Florida scholarships
 
-Pensacola, FL · 6 open · 39 with no date listed · 252 closed (not shown)
+Pensacola, FL · 5 open · 39 with no date listed · 253 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-west-florida-138354)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Argos Community Impact Scholarship (Spring Cycle)](https://uwf.academicworks.com/opportunities/9023) | $1,000 | Dec 1, 2026 |
 | [National Merit Finalist Scholarship](https://uwf.edu/admissions/undergraduate/cost-and-financial-aid/awards-and-scholarships/freshman-scholarships/) |  | Mar 1, 2027 |
 | [Pensacola Pledge Scholarship](https://uwf.edu/admissions/undergraduate/cost-and-financial-aid/awards-and-scholarships/pensacola-pledge-scholarship/) | $2,000 | Mar 1, 2027 |
 | [Coastal Plains Chapter Scholarship](https://uwf.academicworks.com/opportunities/1260) | $1,000 | Mar 29, 2027 |

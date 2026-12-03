@@ -1,12 +1,11 @@
 # Northeast Alabama Community College scholarships
 
-Rainsville, AL · 5 open · 20 with no date listed · 0 closed (not shown)
+Rainsville, AL · 4 open · 20 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/northeast-alabama-community-college-101897)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Gene Haas MTT Scholarship](https://www.nacc.edu/admission-financial-aid/financial-aid/scholarships/) |  | Dec 1, 2026 |
 | [ACCS Information Services Association Patricia Falk Memorial Scholarship](https://www.nacc.edu/admission-financial-aid/financial-aid/scholarships/) | $500 | Jan 22, 2027 |
 | [Ariene and Norman Grede Academic Scholarship](https://www.nacc.edu/admission-financial-aid/financial-aid/scholarships/) | $1,000 | Jan 22, 2027 |
 | [Home > Admission & Financial Aid > Financial Aid > Scholarships](https://www.nacc.edu/admission-financial-aid/financial-aid/scholarships/) |  | Jan 22, 2027 |

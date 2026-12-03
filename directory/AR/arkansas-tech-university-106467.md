@@ -1,12 +1,11 @@
 # Arkansas Tech University scholarships
 
-Russellville, AR · 1 open · 7 with no date listed · 0 closed (not shown)
+Russellville, AR · 0 open · 7 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/arkansas-tech-university-106467)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [SMART Scholarship](https://www.atu.edu/scholarships/smart/) | $15,000 | Dec 1, 2026 |
 | [Junior Auxiliary of Russellville Judy Thacker Fund Scholarship](https://www.atu.edu/scholarships/policies.php) |  | not listed |
 | [Junior Auxiliary of Russellville Marge Crabaugh Scholarship](https://www.atu.edu/scholarships/policies.php) |  | not listed |
 | [Junior Auxiliary of Russellville Nursing Scholarship - ATU](https://www.atu.edu/scholarships/policies.php) |  | not listed |

@@ -1,12 +1,11 @@
 # Kansas State University scholarships
 
-Manhattan, KS · 9 open · 36 with no date listed · 1 closed (not shown)
+Manhattan, KS · 8 open · 36 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/kansas-state-university-155399)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [K-State Salina Competitive Scholarships](https://www.salina.k-state.edu/admissions/tuition-scholarships-financial-aid/scholarships/salina-competitive/) | $25,000 | Dec 1, 2026 |
 | [Edgerley-Franklin Leadership Scholarship](https://www.k-state.edu/sfa/scholarships-aid/awards/additional-opportunities/freshman/competitive/edgerley-franklin-leadership-scholarship.html) | $20,000 | Dec 15, 2026 |
 | [Four-year award](https://www.k-state.edu/sfa/scholarships-aid/awards/additional-opportunities/freshman/competitive/robert-e-campbell-scholarship.html) | $6,000 | Dec 15, 2026 |
 | [Kansas State University Presidential Scholarship - Manhattan Campus](https://www.k-state.edu/sfa/scholarships-aid/scholarships/future-students/additional-opportunities/freshman/competitive/presidential-scholarship.html) | $10,000 | Dec 15, 2026 |

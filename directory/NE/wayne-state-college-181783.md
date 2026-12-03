@@ -1,17 +1,11 @@
 # Wayne State College scholarships
 
-Wayne, NE · 459 open · 16 with no date listed · 9 closed (not shown)
+Wayne, NE · 453 open · 16 with no date listed · 15 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/wayne-state-college-181783)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Art and music scholarships](https://www.wsc.edu/scholarships/freshman-scholarships/3) |  | Dec 1, 2026 |
-| [Bryan Nursing Access Program](https://wsc.academicworks.com/opportunities/8953) |  | Dec 1, 2026 |
-| [Leadership Award](https://wsc.academicworks.com/opportunities/8214) |  | Dec 1, 2026 |
-| [Neihardt Scholars Program](https://wsc.academicworks.com/opportunities/7929) | $500 | Dec 1, 2026 |
-| [Presidential Scholarship](https://wsc.academicworks.com/opportunities/8104) |  | Dec 1, 2026 |
-| [Rural Health Opportunities Program (RHOP)](https://wsc.academicworks.com/opportunities/8087) |  | Dec 1, 2026 |
 | [A.V. Teed Memorial Scholarship](https://wsc.academicworks.com/opportunities/8863) |  | Jan 4, 2027 |
 | [AHU Annual Scholarship](https://wsc.academicworks.com/opportunities/8146) |  | Jan 4, 2027 |
 | [Albert G. Carlson Memorial Music Scholarship](https://wsc.academicworks.com/opportunities/7902) |  | Jan 4, 2027 |

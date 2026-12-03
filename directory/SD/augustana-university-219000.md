@@ -1,12 +1,11 @@
 # Augustana University scholarships
 
-Sioux Falls, SD · 8 open · 20 with no date listed · 0 closed (not shown)
+Sioux Falls, SD · 7 open · 20 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/augustana-university-219000)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Horatio Alger Denny Sanford Scholarship](https://www.augie.edu/admission-financial-aid/financial-aid-costs-scholarships/need-based-financial-aid) | $25,000 | Dec 1, 2026 |
 | [Pro Musica Scholarship](https://www.augie.edu/admission-financial-aid/financial-aid-costs-scholarships/additional-scholarships) | $8,000 | Feb 1, 2027 |
 | [Pro Artis Scholarship](https://www.augie.edu/admission-financial-aid/financial-aid-costs-scholarships/additional-scholarships) |  | Mar 1, 2027 |
 | [Pro Dramatis Scholarship](https://www.augie.edu/admission-financial-aid/financial-aid-costs-scholarships/additional-scholarships) | $3,000 | Mar 1, 2027 |

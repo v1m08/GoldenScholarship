@@ -1,13 +1,11 @@
 # Western Michigan University scholarships
 
-Kalamazoo, MI · 11 open · 18 with no date listed · 0 closed (not shown)
+Kalamazoo, MI · 9 open · 18 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/western-michigan-university-172699)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Medallion Scholarship Program](https://wmich.edu/finaid/aid-types/institutional-offers/first-year-scholarships) | $16,000 | Dec 1, 2026 |
-| [Medallion Scholarship webpage](https://wmich.edu/medallion/about) | $16,000 | Dec 1, 2026 |
 | [MLK GOLD scholarship](https://wmich.edu/finaid/aid-types/institutional-offers/first-year-scholarships) | $48,000 | Feb 15, 2027 |
 | [Western Michigan University Foundation Scholarship](https://wmich.edu/admissions/foundation) | $16,000 | Feb 15, 2027 |
 | [WMU Alumni Association Legacy Scholarship](https://wmich.edu/transfer/cost) | $500 | Feb 15, 2027 |

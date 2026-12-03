@@ -1,12 +1,11 @@
 # Murray State University scholarships
 
-Murray, KY · 3 open · 31 with no date listed · 0 closed (not shown)
+Murray, KY · 2 open · 31 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/murray-state-university-157401)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Presidential Fellowship](https://www.murraystate.edu/admissions/scholarships/freshmen.aspx) |  | Dec 1, 2026 |
 | [Murray State University Art and Design Scholarship](https://www.murraystate.edu/academics/CollegesDepartments/CollegeOfHumanitiesAndFineArts/ArtAndDesign/Scholarships.aspx) |  | Feb 1, 2027 |
 | [Murray State University Music Scholarship](https://www.murraystate.edu/academics/CollegesDepartments/CollegeOfHumanitiesAndFineArts/Music/AdmissionScholarships/index.aspx) |  | Feb 1, 2027 |
 | [Alumni Legacy Tuition Grant](https://www.murraystate.edu/admissions/scholarships/freshmen.aspx) |  | not listed |

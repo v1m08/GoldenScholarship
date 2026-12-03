@@ -1,23 +1,11 @@
 # University of Massachusetts-Amherst scholarships
 
-Amherst, MA · 192 open · 96 with no date listed · 29 closed (not shown)
+Amherst, MA · 180 open · 96 with no date listed · 41 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-massachusetts-amherst-166629)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Bryan Hilliard Memorial Scholarship](https://umass.academicworks.com/opportunities/28240) |  | Dec 1, 2026 |
-| [E.W. Eldridge Jr. Memorial Fund](https://umass.academicworks.com/opportunities/27315) | $500 | Dec 1, 2026 |
-| [Economic Department Opportunity Fund (James Kindahl Award)](https://umass.academicworks.com/opportunities/27057) | $1,000 | Dec 1, 2026 |
-| [George N. Parks Endowed Scholarship](https://umass.academicworks.com/opportunities/27101) |  | Dec 1, 2026 |
-| [Howard J Holmes Scholarship in honor of George N. Parks](https://umass.academicworks.com/opportunities/27578) |  | Dec 1, 2026 |
-| [Jacqueline Dorfman Scholarship](https://umass.academicworks.com/opportunities/27105) | $2,500 | Dec 1, 2026 |
-| [Joseph A. Quinlan and The Daily Collegian Alumni Scholarship for Journalism](https://umass.academicworks.com/opportunities/27672) | $1,200 | Dec 1, 2026 |
-| [Lisa B. '87 and John C. Desforge Scholarship](https://umass.academicworks.com/opportunities/26048) |  | Dec 1, 2026 |
-| [The Lawrence Dana Pinkham Study Abroad Scholarship](https://umass.academicworks.com/opportunities/26671) | $1,000 | Dec 1, 2026 |
-| [The Megan S. Daley Scholarship](https://umass.academicworks.com/opportunities/26438) | $2,000 | Dec 1, 2026 |
-| [Thom Hannum Marching Band Percussion Scholarship](https://umass.academicworks.com/opportunities/26964) |  | Dec 1, 2026 |
-| [UMass Band Alumni Scholarship Fund](https://umass.academicworks.com/opportunities/26764) |  | Dec 1, 2026 |
 | [Commonwealth Honors College Bloom International Fellows Program](https://umass.academicworks.com/opportunities/28440) | $3,000 | Dec 3, 2026 |
 | [David A. Cole Scholarship](https://umass.academicworks.com/opportunities/28389) |  | Dec 7, 2026 |
 | [Miriam Williford Scholarship](https://umass.academicworks.com/opportunities/28387) |  | Dec 7, 2026 |

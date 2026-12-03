@@ -1,12 +1,11 @@
 # Florida Southern College scholarships
 
-Lakeland, FL · 4 open · 27 with no date listed · 0 closed (not shown)
+Lakeland, FL · 3 open · 27 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/florida-southern-college-134079)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Southern Experience Scholarship](https://www.flsouthern.edu/admissions-and-aid/undergraduate/financial-aid/scholarships/southern-experience-scholarship.html) | $2,000 | Dec 1, 2026 |
 | [Hollis Fellows Scholarship](https://www.flsouthern.edu/admissions-and-aid/undergraduate/financial-aid/scholarships/hollis-fellows-scholarship-application.html) |  | Jan 31, 2027 |
 | [Faith-Based Scholarships](https://www.flsouthern.edu/admissions-and-aid/undergraduate/financial-aid/scholarships/faith-based-scholarships.html) | $5,000 | Apr 1, 2027 |
 | [Prestige Scholarships](https://www.flsouthern.edu/admissions-and-aid/undergraduate/financial-aid/scholarships/prestige-scholarships.html) |  | Nov 1, 2027 |

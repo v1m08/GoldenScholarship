@@ -1,12 +1,11 @@
 # University of North Texas scholarships
 
-Denton, TX · 10 open · 28 with no date listed · 4 closed (not shown)
+Denton, TX · 9 open · 28 with no date listed · 5 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-north-texas-227216)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [UNT Presidential Graduate Scholarship](https://financialaid.unt.edu/unt-presidential-graduate-scholarship.html) |  | Dec 1, 2026 |
 | [Morris and Stewart Udall Scholarships in (a) Environmentalism, or (b) Native American](https://honors.unt.edu/scholarships/national-scholarships/index.html) |  | Feb 15, 2027 |
 | [CSE scholarships will be awarded to selected applicant(s) on a yearly basis](https://engineering.unt.edu/cse/students/scholarships.html) |  | Mar 1, 2027 |
 | [Dean's Scholarship](https://engineering.unt.edu/support/scholarships.html) |  | Mar 1, 2027 |

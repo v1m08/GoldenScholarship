@@ -1,12 +1,11 @@
 # Virginia Polytechnic Institute and State University scholarships
 
-Blacksburg, VA · 101 open · 200 with no date listed · 57 closed (not shown)
+Blacksburg, VA · 100 open · 200 with no date listed · 58 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/virginia-polytechnic-institute-and-state-university-233921)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [MIT Scholars](https://vt.academicworks.com/opportunities/66663) | $2,000 | Dec 1, 2026 |
 | [Global Education Office (GEO) Scholarship Application](https://vt.academicworks.com/opportunities/75713) |  | Dec 6, 2026 |
 | [Lee R. and Regina Aultice Steeneck Experiential Learning Scholarship](https://vt.academicworks.com/opportunities/73580) |  | Dec 10, 2026 |
 | [The Virginia Tech Tribal Match Scholarship](https://vt.academicworks.com/opportunities/60463) | $2,500 | Dec 31, 2026 |

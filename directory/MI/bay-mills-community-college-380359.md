@@ -1,12 +1,11 @@
 # Bay Mills Community College scholarships
 
-Brimley, MI · 24 open · 36 with no date listed · 13 closed (not shown)
+Brimley, MI · 23 open · 36 with no date listed · 14 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/bay-mills-community-college-380359)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Puerto Rican Heritage Month Scholarship Award Program](https://bmcc.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |
 | [Jack Kent Cooke Foundation Undergraduate Transfer Scholarship Program (opens in a new tab)](https://bmcc.scholarships.ngwebsolutions.com/Scholarships/Search) | $30,000 | Dec 9, 2026 |
 | [SAE Engineering Scholarships (opens in a new tab)](https://bmcc.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 15, 2026 |
 | [Tuition Waivers & Scholarships](https://bmcc.edu/admissions/financial-aid/scholarships.html) | $1,500 | Jan 26, 2027 |

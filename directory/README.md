@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 48,784 scholarships open now · updated Dec 1, 2026
+2,258 schools · 47,262 scholarships open now · updated Dec 3, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
@@ -10,10 +10,10 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [University of Alaska System of Higher Education](AK/university-of-alaska-system-of-higher-education-103529.md) | 5 | 7 |
+| [University of Alaska System of Higher Education](AK/university-of-alaska-system-of-higher-education-103529.md) | 4 | 7 |
 | [University of Alaska Fairbanks](AK/university-of-alaska-fairbanks-102614.md) | 3 | 62 |
-| [University of Alaska Anchorage](AK/university-of-alaska-anchorage-102553.md) | 2 | 6 |
 | [Alaska Pacific University](AK/alaska-pacific-university-102669.md) | 1 | 14 |
+| [University of Alaska Anchorage](AK/university-of-alaska-anchorage-102553.md) | 1 | 6 |
 | [University of Alaska Southeast](AK/university-of-alaska-southeast-102632.md) | 1 | 1 |
 | [Ilisagvik College](AK/ilisagvik-college-434584.md) | 0 | 3 |
 
@@ -22,12 +22,12 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | School | Open | No date |
 | --- | ---: | ---: |
 | [The University of Alabama](AL/university-of-alabama-100751.md) | 2,461 | 56 |
-| [University of Alabama at Birmingham](AL/university-of-alabama-at-birmingham-100663.md) | 85 | 402 |
-| [Auburn University](AL/auburn-university-100858.md) | 12 | 68 |
+| [University of Alabama at Birmingham](AL/university-of-alabama-at-birmingham-100663.md) | 83 | 402 |
+| [Auburn University](AL/auburn-university-100858.md) | 11 | 68 |
 | [University of South Alabama](AL/university-of-south-alabama-102094.md) | 10 | 17 |
-| [Auburn University at Montgomery](AL/auburn-university-at-montgomery-100830.md) | 7 | 29 |
-| [Northeast Alabama Community College](AL/northeast-alabama-community-college-101897.md) | 5 | 20 |
+| [Auburn University at Montgomery](AL/auburn-university-at-montgomery-100830.md) | 6 | 29 |
 | [Jacksonville State University](AL/jacksonville-state-university-101480.md) | 4 | 6 |
+| [Northeast Alabama Community College](AL/northeast-alabama-community-college-101897.md) | 4 | 20 |
 | [John C Calhoun State Community College](AL/john-c-calhoun-state-community-college-101514.md) | 3 | 70 |
 | [University of Montevallo](AL/university-of-montevallo-101709.md) | 3 | 21 |
 | [University of North Alabama](AL/university-of-north-alabama-101879.md) | 3 | 8 |
@@ -41,7 +41,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Coastal Alabama Community College](AL/coastal-alabama-community-college-101161.md) | 1 | 17 |
 | [H Councill Trenholm State Community College](AL/h-councill-trenholm-state-community-college-102313.md) | 1 | 12 |
 | [Reid State Technical College](AL/reid-state-technical-college-101994.md) | 1 | 3 |
-| [Samford University](AL/samford-university-102049.md) | 1 | 94 |
 | [Troy University](AL/troy-university-102368.md) | 1 | 9 |
 | [University of Mobile](AL/university-of-mobile-101693.md) | 1 | 98 |
 | [Alabama College of Osteopathic Medicine](AL/alabama-college-of-osteopathic-medicine-483975.md) | 0 | 4 |
@@ -58,6 +57,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Marion Military Institute](AL/marion-military-institute-101648.md) | 0 | 4 |
 | [Miles College](AL/miles-college-101675.md) | 0 | 1 |
 | [Oakwood University](AL/oakwood-university-101912.md) | 0 | 3 |
+| [Samford University](AL/samford-university-102049.md) | 0 | 94 |
 | [Selma University](AL/selma-university-102058.md) | 0 | 2 |
 | [Shelton State Community College](AL/shelton-state-community-college-102067.md) | 0 | 9 |
 | [Stillman College](AL/stillman-college-102270.md) | 0 | 1 |
@@ -84,7 +84,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [University of Arkansas Community College-Morrilton](AR/university-of-arkansas-community-college-morrilton-107585.md) | 2 | 13 |
 | [University of Arkansas-Pulaski Technical College](AR/university-of-arkansas-pulaski-technical-college-107664.md) | 2 | 8 |
 | [Arkansas State University-Beebe](AR/arkansas-state-university-beebe-106449.md) | 1 | 28 |
-| [Arkansas Tech University](AR/arkansas-tech-university-106467.md) | 1 | 7 |
 | [Champion Christian College](AR/champion-christian-college-492069.md) | 1 | 0 |
 | [Crowley's Ridge College](AR/crowley-s-ridge-college-106810.md) | 1 | 3 |
 | [Hendrix College](AR/hendrix-college-107080.md) | 1 | 12 |
@@ -98,6 +97,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Arkansas Northeastern College](AR/arkansas-northeastern-college-107327.md) | 0 | 54 |
 | [Arkansas State University System](AR/arkansas-state-university-system-448336.md) | 0 | 3 |
 | [Arkansas State University-Newport](AR/arkansas-state-university-newport-440402.md) | 0 | 2 |
+| [Arkansas Tech University](AR/arkansas-tech-university-106467.md) | 0 | 7 |
 | [Central Baptist College](AR/central-baptist-college-106713.md) | 0 | 10 |
 | [Cossatot Community College of the University of Arkansas](AR/cossatot-community-college-of-the-university-of-arkansas-106795.md) | 0 | 4 |
 | [Ecclesia College](AR/ecclesia-college-446233.md) | 0 | 5 |
@@ -149,20 +149,20 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Los Medanos College](CA/los-medanos-college-117894.md) | 32 | 0 |
 | [Biola University](CA/biola-university-110097.md) | 21 | 157 |
 | [San Francisco State University](CA/san-francisco-state-university-122597.md) | 19 | 44 |
-| [Pepperdine University](CA/pepperdine-university-121150.md) | 18 | 61 |
+| [Pepperdine University](CA/pepperdine-university-121150.md) | 17 | 61 |
 | [California State University-Northridge](CA/california-state-university-northridge-110608.md) | 12 | 7 |
-| [Cerro Coso Community College](CA/cerro-coso-community-college-111896.md) | 9 | 15 |
 | [San Diego Miramar College](CA/san-diego-miramar-college-122384.md) | 9 | 0 |
 | [University of California-Riverside](CA/university-of-california-riverside-110671.md) | 9 | 35 |
+| [Cerro Coso Community College](CA/cerro-coso-community-college-111896.md) | 8 | 15 |
 | [University of California-Santa Barbara](CA/university-of-california-santa-barbara-110705.md) | 8 | 15 |
 | [California State University-Fullerton](CA/california-state-university-fullerton-110565.md) | 7 | 45 |
 | [University of California-Santa Cruz](CA/university-of-california-santa-cruz-110714.md) | 7 | 105 |
 | [Vanguard University of Southern California](CA/vanguard-university-of-southern-california-123651.md) | 7 | 11 |
 | [California Lutheran University](CA/california-lutheran-university-110413.md) | 6 | 22 |
-| [Chapman University](CA/chapman-university-111948.md) | 5 | 20 |
 | [University of San Francisco](CA/university-of-san-francisco-122612.md) | 5 | 70 |
 | [University of the West](CA/university-of-the-west-449870.md) | 5 | 3 |
 | [California State University-Chico](CA/california-state-university-chico-110538.md) | 4 | 120 |
+| [Chapman University](CA/chapman-university-111948.md) | 4 | 20 |
 | [San Joaquin College of Law](CA/san-joaquin-college-of-law-122649.md) | 4 | 1 |
 | [The Master's University and Seminary](CA/master-s-university-and-seminary-117751.md) | 4 | 17 |
 | [William Jessup University](CA/william-jessup-university-122728.md) | 4 | 9 |
@@ -189,7 +189,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [California Institute of Integral Studies](CA/california-institute-of-integral-studies-110316.md) | 1 | 3 |
 | [California Institute of the Arts](CA/california-institute-of-the-arts-111081.md) | 1 | 6 |
 | [California Polytechnic State University-San Luis Obispo](CA/california-polytechnic-state-university-san-luis-obispo-110422.md) | 1 | 14 |
-| [California State University-Long Beach](CA/california-state-university-long-beach-110583.md) | 1 | 10 |
 | [Coalinga College](CA/coalinga-college-125462.md) | 1 | 3 |
 | [Dominican School of Philosophy & Theology](CA/dominican-school-of-philosophy-and-theology-113704.md) | 1 | 1 |
 | [Fullerton College](CA/fullerton-college-114859.md) | 1 | 1 |
@@ -218,7 +217,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Shasta College](CA/shasta-college-123299.md) | 1 | 1 |
 | [Skyline College](CA/skyline-college-123509.md) | 1 | 10 |
 | [Southwestern College](CA/southwestern-college-123800.md) | 1 | 0 |
-| [Stanford University](CA/stanford-university-243744.md) | 1 | 0 |
 | [Touro University California](CA/touro-university-california-459736.md) | 1 | 7 |
 | [Touro University Worldwide](CA/touro-university-worldwide-459727.md) | 1 | 4 |
 | [University of California-Berkeley](CA/university-of-california-berkeley-110635.md) | 1 | 34 |
@@ -238,6 +236,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [California State Polytechnic University-Humboldt](CA/california-state-polytechnic-university-humboldt-115755.md) | 0 | 4 |
 | [California State University-Chancellors Office](CA/california-state-university-chancellors-office-110501.md) | 0 | 11 |
 | [California State University-Channel Islands](CA/california-state-university-channel-islands-441937.md) | 0 | 3 |
+| [California State University-Long Beach](CA/california-state-university-long-beach-110583.md) | 0 | 10 |
 | [California State University-Los Angeles](CA/california-state-university-los-angeles-110592.md) | 0 | 0 |
 | [California State University-Monterey Bay](CA/california-state-university-monterey-bay-409698.md) | 0 | 0 |
 | [California State University-Stanislaus](CA/california-state-university-stanislaus-110495.md) | 0 | 4 |
@@ -298,6 +297,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [South Baylo University](CA/south-baylo-university-123633.md) | 0 | 3 |
 | [Southern California University of Health Sciences](CA/southern-california-university-of-health-sciences-117672.md) | 0 | 1 |
 | [Southwestern Law School](CA/southwestern-law-school-123970.md) | 0 | 3 |
+| [Stanford University](CA/stanford-university-243744.md) | 0 | 0 |
 | [Starr King School for the Ministry](CA/starr-king-school-for-the-ministry-123916.md) | 0 | 5 |
 | [The Colleges of Law at Ventura](CA/colleges-of-law-at-ventura-125037.md) | 0 | 6 |
 | [Thomas Jefferson School of Law](CA/thomas-jefferson-school-of-law-126049.md) | 0 | 6 |
@@ -322,16 +322,16 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | --- | ---: | ---: |
 | [Colorado State University-Fort Collins](CO/colorado-state-university-fort-collins-126818.md) | 1,818 | 81 |
 | [University of Northern Colorado](CO/university-of-northern-colorado-127741.md) | 688 | 10 |
-| [University of Colorado Boulder](CO/university-of-colorado-boulder-126614.md) | 572 | 117 |
+| [University of Colorado Boulder](CO/university-of-colorado-boulder-126614.md) | 571 | 117 |
 | [Colorado Mesa University](CO/colorado-mesa-university-127556.md) | 378 | 4 |
-| [Metropolitan State University of Denver](CO/metropolitan-state-university-of-denver-127565.md) | 179 | 6 |
+| [Metropolitan State University of Denver](CO/metropolitan-state-university-of-denver-127565.md) | 178 | 6 |
 | [University of Colorado Colorado Springs](CO/university-of-colorado-colorado-springs-126580.md) | 156 | 0 |
 | [Community College of Denver](CO/community-college-of-denver-126942.md) | 36 | 2 |
-| [Colorado School of Mines](CO/colorado-school-of-mines-126775.md) | 8 | 18 |
+| [Colorado School of Mines](CO/colorado-school-of-mines-126775.md) | 6 | 18 |
 | [Otero College](CO/otero-college-127778.md) | 4 | 8 |
-| [University of Colorado Denver/Anschutz Medical Campus](CO/university-of-colorado-denver-anschutz-medical-campus-126562.md) | 4 | 3 |
 | [Fort Lewis College](CO/fort-lewis-college-127185.md) | 3 | 219 |
 | [Red Rocks Community College](CO/red-rocks-community-college-127909.md) | 3 | 1 |
+| [University of Colorado Denver/Anschutz Medical Campus](CO/university-of-colorado-denver-anschutz-medical-campus-126562.md) | 3 | 3 |
 | [Iliff School of Theology](CO/iliff-school-of-theology-127273.md) | 2 | 1 |
 | [Morgan Community College](CO/morgan-community-college-127617.md) | 2 | 31 |
 | [Rocky Mountain College of Art and Design](CO/rocky-mountain-college-of-art-and-design-127945.md) | 2 | 13 |
@@ -358,7 +358,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Central Connecticut State University](CT/central-connecticut-state-university-128771.md) | 145 | 104 |
+| [Central Connecticut State University](CT/central-connecticut-state-university-128771.md) | 144 | 104 |
 | [Eastern Connecticut State University](CT/eastern-connecticut-state-university-129215.md) | 54 | 6 |
 | [Quinnipiac University](CT/quinnipiac-university-130226.md) | 8 | 13 |
 | [University of New Haven](CT/university-of-new-haven-129941.md) | 7 | 0 |
@@ -403,27 +403,26 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Florida State University](FL/florida-state-university-134097.md) | 663 | 37 |
+| [Florida State University](FL/florida-state-university-134097.md) | 662 | 37 |
 | [Eastern Florida State College](FL/eastern-florida-state-college-132693.md) | 230 | 23 |
-| [Florida International University](FL/florida-international-university-133951.md) | 26 | 27 |
+| [Florida International University](FL/florida-international-university-133951.md) | 24 | 27 |
 | [University of Florida](FL/university-of-florida-134130.md) | 16 | 85 |
 | [Florida Atlantic University](FL/florida-atlantic-university-133669.md) | 12 | 51 |
 | [Florida Gulf Coast University](FL/florida-gulf-coast-university-433660.md) | 7 | 13 |
 | [University of Miami](FL/university-of-miami-135726.md) | 7 | 66 |
-| [Nova Southeastern University](FL/nova-southeastern-university-136215.md) | 6 | 14 |
 | [University of South Florida](FL/university-of-south-florida-137351.md) | 6 | 124 |
-| [University of West Florida](FL/university-of-west-florida-138354.md) | 6 | 39 |
 | [Eckerd College](FL/eckerd-college-133492.md) | 5 | 5 |
+| [Nova Southeastern University](FL/nova-southeastern-university-136215.md) | 5 | 14 |
 | [Rollins College](FL/rollins-college-136950.md) | 5 | 19 |
+| [University of West Florida](FL/university-of-west-florida-138354.md) | 5 | 39 |
 | [Florida Polytechnic University](FL/florida-polytechnic-university-482936.md) | 4 | 6 |
-| [Florida Southern College](FL/florida-southern-college-134079.md) | 4 | 27 |
 | [University of Central Florida](FL/university-of-central-florida-132903.md) | 4 | 26 |
 | [Florida Institute of Technology](FL/florida-institute-of-technology-133881.md) | 3 | 13 |
+| [Florida Southern College](FL/florida-southern-college-134079.md) | 3 | 27 |
 | [The College of the Florida Keys](FL/college-of-the-florida-keys-133960.md) | 3 | 11 |
 | [Barry University](FL/barry-university-132471.md) | 2 | 17 |
 | [Jacksonville University](FL/jacksonville-university-134945.md) | 2 | 13 |
 | [The University of Tampa](FL/university-of-tampa-137847.md) | 2 | 5 |
-| [Trinity College of Florida](FL/trinity-college-of-florida-137962.md) | 2 | 13 |
 | [University of North Florida](FL/university-of-north-florida-136172.md) | 2 | 489 |
 | [Ave Maria University](FL/ave-maria-university-446048.md) | 1 | 3 |
 | [Dragon Rises College of Oriental Medicine](FL/dragon-rises-college-of-oriental-medicine-449481.md) | 1 | 1 |
@@ -433,7 +432,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Gulf Coast State College](FL/gulf-coast-state-college-134343.md) | 1 | 2 |
 | [Lake-Sumter State College](FL/lake-sumter-state-college-135188.md) | 1 | 2 |
 | [Miami Dade College](FL/miami-dade-college-135717.md) | 1 | 7 |
-| [New College of Florida](FL/new-college-of-florida-262129.md) | 1 | 7 |
 | [Northwest Florida State College](FL/northwest-florida-state-college-136233.md) | 1 | 4 |
 | [Seminole State College of Florida](FL/seminole-state-college-of-florida-137209.md) | 1 | 44 |
 | [St Petersburg College](FL/st-petersburg-college-137078.md) | 1 | 18 |
@@ -457,6 +455,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Hillsborough Community College](FL/hillsborough-community-college-134495.md) | 0 | 19 |
 | [Jones Technical Institute](FL/jones-technical-institute-487311.md) | 0 | 2 |
 | [Manatee Technical College](FL/manatee-technical-college-135407.md) | 0 | 1 |
+| [New College of Florida](FL/new-college-of-florida-262129.md) | 0 | 7 |
 | [Orange Technical College-South Campus](FL/orange-technical-college-south-campus-135735.md) | 0 | 1 |
 | [Palm Beach State College](FL/palm-beach-state-college-136358.md) | 0 | 18 |
 | [Pasco-Hernando State College](FL/pasco-hernando-state-college-136400.md) | 0 | 3 |
@@ -470,6 +469,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [State College of Florida-Manatee-Sarasota](FL/state-college-of-florida-manatee-sarasota-135391.md) | 0 | 5 |
 | [Stetson University](FL/stetson-university-137546.md) | 0 | 1 |
 | [Tallahassee State College](FL/tallahassee-state-college-137759.md) | 0 | 1 |
+| [Trinity College of Florida](FL/trinity-college-of-florida-137962.md) | 0 | 13 |
 | [Ultimate Medical Academy](FL/ultimate-medical-academy-441371.md) | 0 | 1 |
 | [University of Fort Lauderdale](FL/university-of-fort-lauderdale-457402.md) | 0 | 1 |
 | [Valencia College](FL/valencia-college-138187.md) | 0 | 3 |
@@ -484,7 +484,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [University of Georgia](GA/university-of-georgia-139959.md) | 25 | 52 |
 | [Georgia State University](GA/georgia-state-university-139940.md) | 9 | 60 |
 | [Ogeechee Technical College](GA/ogeechee-technical-college-366465.md) | 9 | 56 |
-| [Emory University](GA/emory-university-139658.md) | 7 | 22 |
+| [Emory University](GA/emory-university-139658.md) | 6 | 22 |
 | [Georgia Institute of Technology-Main Campus](GA/georgia-institute-of-technology-main-campus-139755.md) | 5 | 24 |
 | [Covenant College](GA/covenant-college-139393.md) | 3 | 3 |
 | [Georgia Southwestern State University](GA/georgia-southwestern-state-university-139764.md) | 3 | 64 |
@@ -564,12 +564,12 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Iowa State University](IA/iowa-state-university-153603.md) | 53 | 731 |
-| [University of Iowa](IA/university-of-iowa-153658.md) | 37 | 86 |
+| [Iowa State University](IA/iowa-state-university-153603.md) | 52 | 731 |
+| [University of Iowa](IA/university-of-iowa-153658.md) | 36 | 86 |
 | [Waldorf University](IA/waldorf-university-154518.md) | 13 | 18 |
 | [Grand View University](IA/grand-view-university-153375.md) | 12 | 29 |
-| [Drake University](IA/drake-university-153269.md) | 10 | 41 |
 | [Luther College](IA/luther-college-153834.md) | 10 | 16 |
+| [Drake University](IA/drake-university-153269.md) | 8 | 41 |
 | [Northwestern College](IA/northwestern-college-154101.md) | 7 | 3 |
 | [Saint Ambrose University](IA/saint-ambrose-university-154235.md) | 6 | 44 |
 | [Wartburg College](IA/wartburg-college-154527.md) | 6 | 7 |
@@ -613,7 +613,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Idaho State University](ID/idaho-state-university-142276.md) | 17 | 27 |
+| [Idaho State University](ID/idaho-state-university-142276.md) | 16 | 27 |
 | [University of Idaho](ID/university-of-idaho-142285.md) | 5 | 3 |
 | [Boise State University](ID/boise-state-university-142115.md) | 3 | 3 |
 | [Brigham Young University-Idaho](ID/brigham-young-university-idaho-142522.md) | 2 | 7 |
@@ -631,37 +631,34 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | School | Open | No date |
 | --- | ---: | ---: |
 | [Southern Illinois University-Carbondale](IL/southern-illinois-university-carbondale-149222.md) | 997 | 2 |
-| [Eastern Illinois University](IL/eastern-illinois-university-144892.md) | 592 | 4 |
-| [Northern Illinois University](IL/northern-illinois-university-147703.md) | 310 | 7 |
+| [Eastern Illinois University](IL/eastern-illinois-university-144892.md) | 588 | 4 |
+| [Northern Illinois University](IL/northern-illinois-university-147703.md) | 309 | 7 |
 | [Waubonsee Community College](IL/waubonsee-community-college-149727.md) | 179 | 8 |
 | [Southern Illinois University Edwardsville](IL/southern-illinois-university-edwardsville-149231.md) | 113 | 41 |
 | [Lutheran School of Theology at Chicago](IL/lutheran-school-of-theology-at-chicago-146728.md) | 89 | 0 |
 | [Columbia College Chicago](IL/columbia-college-chicago-144281.md) | 71 | 42 |
 | [Shawnee Community College](IL/shawnee-community-college-148821.md) | 37 | 0 |
-| [DePaul University](IL/depaul-university-144740.md) | 33 | 65 |
-| [College of DuPage](IL/college-of-dupage-144865.md) | 16 | 4 |
-| [McKendree University](IL/mckendree-university-147013.md) | 14 | 26 |
-| [Northeastern Illinois University](IL/northeastern-illinois-university-147776.md) | 12 | 57 |
+| [DePaul University](IL/depaul-university-144740.md) | 31 | 65 |
+| [College of DuPage](IL/college-of-dupage-144865.md) | 14 | 4 |
+| [McKendree University](IL/mckendree-university-147013.md) | 12 | 26 |
 | [Western Illinois University](IL/western-illinois-university-149772.md) | 12 | 3 |
 | [Loyola University Chicago](IL/loyola-university-chicago-146719.md) | 10 | 40 |
 | [Lake Forest College](IL/lake-forest-college-146481.md) | 9 | 17 |
-| [University of Illinois Urbana-Champaign](IL/university-of-illinois-urbana-champaign-145637.md) | 8 | 79 |
+| [Northeastern Illinois University](IL/northeastern-illinois-university-147776.md) | 9 | 57 |
 | [Dominican University](IL/dominican-university-148496.md) | 7 | 10 |
 | [Illinois State University](IL/illinois-state-university-145813.md) | 7 | 85 |
 | [Northwestern University](IL/northwestern-university-147767.md) | 7 | 9 |
+| [University of Illinois Urbana-Champaign](IL/university-of-illinois-urbana-champaign-145637.md) | 7 | 79 |
 | [Aurora University](IL/aurora-university-143118.md) | 6 | 10 |
 | [Illinois Institute of Technology](IL/illinois-institute-of-technology-145725.md) | 6 | 12 |
 | [College of Lake County](IL/college-of-lake-county-146472.md) | 5 | 1 |
 | [Illinois Valley Community College](IL/illinois-valley-community-college-145831.md) | 5 | 4 |
 | [Lewis and Clark Community College](IL/lewis-and-clark-community-college-146603.md) | 4 | 0 |
 | [Augustana College](IL/augustana-college-143084.md) | 3 | 24 |
-| [Greenville University](IL/greenville-university-145372.md) | 3 | 13 |
 | [Lakeview College of Nursing](IL/lakeview-college-of-nursing-146533.md) | 3 | 0 |
 | [Millikin University](IL/millikin-university-147244.md) | 3 | 8 |
 | [Quincy University](IL/quincy-university-148131.md) | 3 | 7 |
 | [University of Illinois Chicago](IL/university-of-illinois-chicago-145600.md) | 3 | 10 |
-| [VanderCook College of Music](IL/vandercook-college-of-music-149639.md) | 3 | 22 |
-| [William Rainey Harper College](IL/william-rainey-harper-college-149842.md) | 3 | 21 |
 | [Benedictine University](IL/benedictine-university-145619.md) | 2 | 28 |
 | [Bradley University](IL/bradley-university-143358.md) | 2 | 532 |
 | [Carl Sandburg College](IL/carl-sandburg-college-143613.md) | 2 | 10 |
@@ -676,9 +673,12 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Southeastern Illinois College](IL/southeastern-illinois-college-148937.md) | 2 | 6 |
 | [Southwestern Illinois College](IL/southwestern-illinois-college-143215.md) | 2 | 6 |
 | [University of Illinois Springfield](IL/university-of-illinois-springfield-148654.md) | 2 | 7 |
+| [VanderCook College of Music](IL/vandercook-college-of-music-149639.md) | 2 | 22 |
+| [William Rainey Harper College](IL/william-rainey-harper-college-149842.md) | 2 | 21 |
 | [Bexley Hall Seabury Western Theological Seminary Federation, Inc.](IL/bexley-hall-seabury-western-theological-seminary-federation-inc-443702.md) | 1 | 0 |
 | [City Colleges of Chicago-Harold Washington College](IL/city-colleges-of-chicago-harold-washington-college-144209.md) | 1 | 0 |
 | [Erikson Institute](IL/erikson-institute-409254.md) | 1 | 8 |
+| [Greenville University](IL/greenville-university-145372.md) | 1 | 13 |
 | [Judson University](IL/judson-university-146339.md) | 1 | 8 |
 | [Kankakee Community College](IL/kankakee-community-college-146348.md) | 1 | 1 |
 | [Kaskaskia College](IL/kaskaskia-college-146366.md) | 1 | 2 |
@@ -746,29 +746,28 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Hanover College](IN/hanover-college-150756.md) | 5 | 9 |
 | [University of Evansville](IN/university-of-evansville-150534.md) | 5 | 25 |
 | [University of Indianapolis](IN/university-of-indianapolis-151263.md) | 5 | 2 |
-| [Valparaiso University](IN/valparaiso-university-152600.md) | 5 | 34 |
 | [Ball State University](IN/ball-state-university-150136.md) | 4 | 3 |
 | [Indiana University-Kokomo](IN/indiana-university-kokomo-151333.md) | 4 | 104 |
-| [University of Southern Indiana](IN/university-of-southern-indiana-151306.md) | 4 | 15 |
+| [Valparaiso University](IN/valparaiso-university-152600.md) | 4 | 34 |
 | [Indiana University-Bloomington](IN/indiana-university-bloomington-151351.md) | 3 | 12 |
 | [Indiana University-Northwest](IN/indiana-university-northwest-151360.md) | 3 | 2 |
 | [Indiana University-Southeast](IN/indiana-university-southeast-151379.md) | 3 | 2 |
 | [Anabaptist Mennonite Biblical Seminary](IN/anabaptist-mennonite-biblical-seminary-151865.md) | 2 | 8 |
-| [Indiana State University](IN/indiana-state-university-151324.md) | 2 | 9 |
 | [Manchester University](IN/manchester-university-151777.md) | 2 | 5 |
 | [Saint Mary's College](IN/saint-mary-s-college-152390.md) | 2 | 3 |
 | [Taylor University](IN/taylor-university-152530.md) | 2 | 2 |
-| [University of Notre Dame](IN/university-of-notre-dame-152080.md) | 2 | 5 |
 | [Butler University](IN/butler-university-150163.md) | 1 | 9 |
 | [Earlham College](IN/earlham-college-150455.md) | 1 | 10 |
 | [Grace College and Theological Seminary](IN/grace-college-and-theological-seminary-150677.md) | 1 | 0 |
 | [Holy Cross College](IN/holy-cross-college-150774.md) | 1 | 5 |
+| [Indiana State University](IN/indiana-state-university-151324.md) | 1 | 9 |
 | [Indiana University-East](IN/indiana-university-east-151388.md) | 1 | 0 |
 | [Indiana University-Indianapolis](IN/indiana-university-indianapolis-151111.md) | 1 | 2 |
 | [Indiana Wesleyan University-Marion](IN/indiana-wesleyan-university-marion-151801.md) | 1 | 0 |
 | [Ivy Tech Community College](IN/ivy-tech-community-college-150987.md) | 1 | 167 |
 | [Trine University](IN/trine-university-152567.md) | 1 | 2 |
 | [University of Saint Francis-Fort Wayne](IN/university-of-saint-francis-fort-wayne-152336.md) | 1 | 10 |
+| [University of Southern Indiana](IN/university-of-southern-indiana-151306.md) | 1 | 15 |
 | [Wabash College](IN/wabash-college-152673.md) | 1 | 1 |
 | [Bethany Theological Seminary](IN/bethany-theological-seminary-143233.md) | 0 | 2 |
 | [Calumet College of Saint Joseph](IN/calumet-college-of-saint-joseph-150172.md) | 0 | 2 |
@@ -787,15 +786,16 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Saint Mary-of-the-Woods College](IN/saint-mary-of-the-woods-college-152381.md) | 0 | 27 |
 | [Saint Meinrad School of Theology](IN/saint-meinrad-school-of-theology-152451.md) | 0 | 3 |
 | [Union Bible College](IN/union-bible-college-491525.md) | 0 | 7 |
+| [University of Notre Dame](IN/university-of-notre-dame-152080.md) | 0 | 5 |
 
 ## KS
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [University of Kansas](KS/university-of-kansas-155317.md) | 29 | 73 |
+| [University of Kansas](KS/university-of-kansas-155317.md) | 28 | 73 |
 | [Johnson County Community College](KS/johnson-county-community-college-155210.md) | 16 | 246 |
 | [Wichita State University](KS/wichita-state-university-156125.md) | 16 | 19 |
-| [Kansas State University](KS/kansas-state-university-155399.md) | 9 | 36 |
+| [Kansas State University](KS/kansas-state-university-155399.md) | 8 | 36 |
 | [Sterling College](KS/sterling-college-155937.md) | 7 | 3 |
 | [Friends University](KS/friends-university-155089.md) | 6 | 14 |
 | [Fort Hays State University](KS/fort-hays-state-university-155061.md) | 3 | 3 |
@@ -805,7 +805,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Butler Community College](KS/butler-community-college-154800.md) | 2 | 28 |
 | [Fort Hays Tech North Central](KS/fort-hays-tech-north-central-155593.md) | 2 | 3 |
 | [Hesston College](KS/hesston-college-155177.md) | 2 | 6 |
-| [Baker University](KS/baker-university-154688.md) | 1 | 11 |
 | [Central Christian College of Kansas](KS/central-christian-college-of-kansas-154855.md) | 1 | 1 |
 | [Coffeyville Community College](KS/coffeyville-community-college-154925.md) | 1 | 6 |
 | [Emporia State University](KS/emporia-state-university-155025.md) | 1 | 6 |
@@ -819,6 +818,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Southwestern College](KS/southwestern-college-155900.md) | 1 | 4 |
 | [University of Saint Mary](KS/university-of-saint-mary-155812.md) | 1 | 7 |
 | [Allen County Community College](KS/allen-county-community-college-154642.md) | 0 | 1 |
+| [Baker University](KS/baker-university-154688.md) | 0 | 11 |
 | [Benedictine College](KS/benedictine-college-154712.md) | 0 | 6 |
 | [Cloud County Community College](KS/cloud-county-community-college-154907.md) | 0 | 2 |
 | [Cowley County Community College](KS/cowley-county-community-college-154952.md) | 0 | 7 |
@@ -840,32 +840,32 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Western Kentucky University](KY/western-kentucky-university-157951.md) | 1,259 | 24 |
-| [The Southern Baptist Theological Seminary](KY/southern-baptist-theological-seminary-157748.md) | 30 | 26 |
-| [Thomas More University](KY/thomas-more-university-157809.md) | 21 | 13 |
-| [University of Kentucky](KY/university-of-kentucky-157085.md) | 10 | 47 |
+| [Western Kentucky University](KY/western-kentucky-university-157951.md) | 1,258 | 24 |
+| [The Southern Baptist Theological Seminary](KY/southern-baptist-theological-seminary-157748.md) | 29 | 26 |
+| [Thomas More University](KY/thomas-more-university-157809.md) | 20 | 13 |
 | [University of Pikeville](KY/university-of-pikeville-157535.md) | 10 | 7 |
-| [Asbury University](KY/asbury-university-156213.md) | 8 | 1 |
-| [Bellarmine University](KY/bellarmine-university-156286.md) | 8 | 10 |
+| [Asbury University](KY/asbury-university-156213.md) | 7 | 1 |
+| [Bellarmine University](KY/bellarmine-university-156286.md) | 7 | 10 |
 | [Campbellsville University](KY/campbellsville-university-156365.md) | 7 | 17 |
-| [University of Louisville](KY/university-of-louisville-157289.md) | 5 | 32 |
+| [University of Kentucky](KY/university-of-kentucky-157085.md) | 5 | 47 |
 | [Louisville Presbyterian Theological Seminary](KY/louisville-presbyterian-theological-seminary-157298.md) | 4 | 7 |
 | [Morehead State University](KY/morehead-state-university-157386.md) | 4 | 21 |
 | [Spalding University](KY/spalding-university-157757.md) | 4 | 4 |
-| [Murray State University](KY/murray-state-university-157401.md) | 3 | 31 |
-| [Transylvania University](KY/transylvania-university-157818.md) | 3 | 8 |
-| [Centre College](KY/centre-college-156408.md) | 2 | 9 |
+| [University of Louisville](KY/university-of-louisville-157289.md) | 4 | 32 |
 | [Georgetown College](KY/georgetown-college-156745.md) | 2 | 5 |
 | [Kentucky Christian University](KY/kentucky-christian-university-157100.md) | 2 | 10 |
+| [Murray State University](KY/murray-state-university-157401.md) | 2 | 31 |
 | [Alice Lloyd College](KY/alice-lloyd-college-156189.md) | 1 | 22 |
 | [Frontier Nursing University](KY/frontier-nursing-university-156727.md) | 1 | 0 |
-| [Kentucky Wesleyan College](KY/kentucky-wesleyan-college-157076.md) | 1 | 20 |
 | [Somerset Community College](KY/somerset-community-college-157711.md) | 1 | 0 |
+| [Transylvania University](KY/transylvania-university-157818.md) | 1 | 8 |
 | [Asbury Theological Seminary](KY/asbury-theological-seminary-156222.md) | 0 | 1 |
 | [Berea College](KY/berea-college-156295.md) | 0 | 4 |
+| [Centre College](KY/centre-college-156408.md) | 0 | 9 |
 | [Clear Creek Baptist Bible College](KY/clear-creek-baptist-bible-college-156417.md) | 0 | 15 |
 | [Eastern Kentucky University](KY/eastern-kentucky-university-156620.md) | 0 | 2 |
 | [Elizabethtown Community and Technical College](KY/elizabethtown-community-and-technical-college-156648.md) | 0 | 4 |
+| [Kentucky Wesleyan College](KY/kentucky-wesleyan-college-157076.md) | 0 | 20 |
 | [Lindsey Wilson College](KY/lindsey-wilson-college-157216.md) | 0 | 8 |
 | [Maysville Community and Technical College](KY/maysville-community-and-technical-college-157331.md) | 0 | 1 |
 | [Midway University](KY/midway-university-157377.md) | 0 | 1 |
@@ -878,27 +878,27 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Louisiana State University-Alexandria](LA/louisiana-state-university-alexandria-159382.md) | 26 | 1 |
+| [Louisiana State University-Alexandria](LA/louisiana-state-university-alexandria-159382.md) | 24 | 1 |
 | [Louisiana Tech University](LA/louisiana-tech-university-159647.md) | 16 | 22 |
-| [Louisiana State University and Agricultural & Mechanical College](LA/louisiana-state-university-and-agricultural-and-mechanical-college-159391.md) | 6 | 142 |
 | [Central Louisiana Technical Community College](LA/central-louisiana-technical-community-college-158088.md) | 5 | 6 |
+| [Louisiana State University and Agricultural & Mechanical College](LA/louisiana-state-university-and-agricultural-and-mechanical-college-159391.md) | 5 | 142 |
 | [New Orleans Baptist Theological Seminary](LA/new-orleans-baptist-theological-seminary-159948.md) | 5 | 10 |
-| [Loyola University New Orleans](LA/loyola-university-new-orleans-159656.md) | 4 | 5 |
 | [Louisiana Culinary Institute](LA/louisiana-culinary-institute-449612.md) | 3 | 4 |
 | [Louisiana State University-Shreveport](LA/louisiana-state-university-shreveport-159416.md) | 3 | 1 |
+| [Loyola University New Orleans](LA/loyola-university-new-orleans-159656.md) | 3 | 5 |
 | [Centenary College of Louisiana](LA/centenary-college-of-louisiana-158477.md) | 2 | 3 |
 | [Louisiana State University Health Sciences Center-Shreveport](LA/louisiana-state-university-health-sciences-center-shreveport-435000.md) | 2 | 0 |
 | [Northwest Louisiana Technical Community College](LA/northwest-louisiana-technical-community-college-160010.md) | 2 | 9 |
 | [Southeastern Louisiana University](LA/southeastern-louisiana-university-160612.md) | 2 | 4 |
 | [Academy of Interactive Entertainment](LA/academy-of-interactive-entertainment-487658.md) | 1 | 2 |
 | [Fletcher Technical Community College](LA/fletcher-technical-community-college-160481.md) | 1 | 46 |
-| [Northwestern State University of Louisiana](LA/northwestern-state-university-of-louisiana-160038.md) | 1 | 427 |
 | [Nunez Community College](LA/nunez-community-college-158884.md) | 1 | 0 |
 | [University of Holy Cross](LA/university-of-holy-cross-160065.md) | 1 | 0 |
 | [University of Louisiana at Lafayette](LA/university-of-louisiana-at-lafayette-160658.md) | 1 | 3 |
 | [Dillard University](LA/dillard-university-158802.md) | 0 | 1 |
 | [Louisiana Christian University](LA/louisiana-christian-university-159568.md) | 0 | 2 |
 | [Nicholls State University](LA/nicholls-state-university-159966.md) | 0 | 11 |
+| [Northwestern State University of Louisiana](LA/northwestern-state-university-of-louisiana-160038.md) | 0 | 427 |
 | [River Parishes Community College](LA/river-parishes-community-college-436304.md) | 0 | 1 |
 | [Tulane University of Louisiana](LA/tulane-university-of-louisiana-160755.md) | 0 | 1 |
 | [University of Louisiana at Monroe](LA/university-of-louisiana-at-monroe-159993.md) | 0 | 11 |
@@ -908,23 +908,23 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [University of Massachusetts-Amherst](MA/university-of-massachusetts-amherst-166629.md) | 192 | 96 |
+| [University of Massachusetts-Amherst](MA/university-of-massachusetts-amherst-166629.md) | 180 | 96 |
 | [Salem State University](MA/salem-state-university-167729.md) | 131 | 62 |
-| [University of Massachusetts-Dartmouth](MA/university-of-massachusetts-dartmouth-167987.md) | 68 | 257 |
+| [University of Massachusetts-Dartmouth](MA/university-of-massachusetts-dartmouth-167987.md) | 67 | 257 |
 | [Boston College](MA/boston-college-164924.md) | 12 | 6 |
 | [Gordon College](MA/gordon-college-165936.md) | 8 | 9 |
 | [Anna Maria College](MA/anna-maria-college-164492.md) | 6 | 3 |
-| [Babson College](MA/babson-college-164580.md) | 5 | 10 |
 | [Berkshire Community College](MA/berkshire-community-college-164775.md) | 5 | 1 |
-| [Boston University](MA/boston-university-164988.md) | 5 | 35 |
 | [Bristol Community College](MA/bristol-community-college-165033.md) | 5 | 68 |
+| [Babson College](MA/babson-college-164580.md) | 4 | 10 |
+| [Boston University](MA/boston-university-164988.md) | 4 | 35 |
 | [Harvard University](MA/harvard-university-166027.md) | 4 | 0 |
-| [Westfield State University](MA/westfield-state-university-168263.md) | 4 | 1 |
 | [Lesley University](MA/lesley-university-166452.md) | 3 | 18 |
 | [Regis College](MA/regis-college-167598.md) | 3 | 27 |
 | [Wellesley College](MA/wellesley-college-168218.md) | 3 | 4 |
 | [Wentworth Institute of Technology](MA/wentworth-institute-of-technology-168227.md) | 3 | 0 |
 | [Western New England University](MA/western-new-england-university-168254.md) | 3 | 1 |
+| [Westfield State University](MA/westfield-state-university-168263.md) | 3 | 1 |
 | [Worcester State University](MA/worcester-state-university-168430.md) | 3 | 2 |
 | [College of the Holy Cross](MA/college-of-the-holy-cross-166124.md) | 2 | 16 |
 | [Lasell University](MA/lasell-university-166391.md) | 2 | 31 |
@@ -934,7 +934,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Assumption University](MA/assumption-university-164562.md) | 1 | 16 |
 | [Berklee College of Music](MA/berklee-college-of-music-164748.md) | 1 | 6 |
 | [Boston Architectural College](MA/boston-architectural-college-164872.md) | 1 | 7 |
-| [Curry College](MA/curry-college-165529.md) | 1 | 34 |
 | [Franklin W Olin College of Engineering](MA/franklin-w-olin-college-of-engineering-441982.md) | 1 | 7 |
 | [Hampshire College](MA/hampshire-college-166018.md) | 1 | 0 |
 | [Nichols College](MA/nichols-college-167260.md) | 1 | 0 |
@@ -942,7 +941,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Northern Essex Community College](MA/northern-essex-community-college-167376.md) | 1 | 1 |
 | [Quincy College](MA/quincy-college-167525.md) | 1 | 5 |
 | [Tufts University](MA/tufts-university-168148.md) | 1 | 41 |
-| [University of Massachusetts-Boston](MA/university-of-massachusetts-boston-166638.md) | 1 | 2 |
 | [Wheaton College (Massachusetts)](MA/wheaton-college-massachusetts-168281.md) | 1 | 11 |
 | [William James College](MA/william-james-college-166717.md) | 1 | 8 |
 | [Worcester Polytechnic Institute](MA/worcester-polytechnic-institute-168421.md) | 1 | 20 |
@@ -952,6 +950,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Cambridge College](MA/cambridge-college-165167.md) | 0 | 3 |
 | [Cape Cod Community College](MA/cape-cod-community-college-165194.md) | 0 | 1 |
 | [College of Our Lady of the Elms](MA/college-of-our-lady-of-the-elms-167394.md) | 0 | 9 |
+| [Curry College](MA/curry-college-165529.md) | 0 | 34 |
 | [Dean College](MA/dean-college-165574.md) | 0 | 10 |
 | [Emmanuel College](MA/emmanuel-college-165671.md) | 0 | 1 |
 | [Endicott College](MA/endicott-college-165699.md) | 0 | 48 |
@@ -977,6 +976,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Springfield Technical Community College](MA/springfield-technical-community-college-167905.md) | 0 | 2 |
 | [Suffolk University](MA/suffolk-university-168005.md) | 0 | 41 |
 | [The New England Conservatory of Music](MA/new-england-conservatory-of-music-167057.md) | 0 | 1 |
+| [University of Massachusetts-Boston](MA/university-of-massachusetts-boston-166638.md) | 0 | 2 |
 | [University of Massachusetts-Central Office](MA/university-of-massachusetts-central-office-166665.md) | 0 | 2 |
 
 ## MD
@@ -985,19 +985,18 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | --- | ---: | ---: |
 | [Montgomery College](MD/montgomery-college-163426.md) | 453 | 5 |
 | [Frostburg State University](MD/frostburg-state-university-162584.md) | 419 | 1 |
-| [Allegany College of Maryland](MD/allegany-college-of-maryland-161688.md) | 342 | 56 |
-| [Salisbury University](MD/salisbury-university-163851.md) | 242 | 8 |
-| [Hagerstown Community College](MD/hagerstown-community-college-162690.md) | 232 | 11 |
+| [Allegany College of Maryland](MD/allegany-college-of-maryland-161688.md) | 341 | 56 |
+| [Salisbury University](MD/salisbury-university-163851.md) | 238 | 8 |
 | [Cecil College](MD/cecil-college-162104.md) | 158 | 0 |
 | [College of Southern Maryland](MD/college-of-southern-maryland-162122.md) | 87 | 2 |
 | [University of Baltimore](MD/university-of-baltimore-161873.md) | 67 | 10 |
 | [Frederick Community College](MD/frederick-community-college-162557.md) | 43 | 0 |
-| [Towson University](MD/towson-university-164076.md) | 30 | 83 |
-| [University of Maryland-Baltimore County](MD/university-of-maryland-baltimore-county-163268.md) | 23 | 6 |
+| [Towson University](MD/towson-university-164076.md) | 28 | 83 |
+| [University of Maryland-Baltimore County](MD/university-of-maryland-baltimore-county-163268.md) | 21 | 6 |
 | [University of Maryland-College Park](MD/university-of-maryland-college-park-163286.md) | 15 | 120 |
+| [Hagerstown Community College](MD/hagerstown-community-college-162690.md) | 7 | 11 |
 | [Stevenson University](MD/stevenson-university-164173.md) | 7 | 7 |
 | [Coppin State University](MD/coppin-state-university-162283.md) | 5 | 4 |
-| [Morgan State University](MD/morgan-state-university-163453.md) | 5 | 278 |
 | [Capitol Technology University](MD/capitol-technology-university-162061.md) | 4 | 29 |
 | [Garrett College](MD/garrett-college-162609.md) | 3 | 11 |
 | [Hood College](MD/hood-college-162760.md) | 3 | 5 |
@@ -1009,6 +1008,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Goucher College](MD/goucher-college-162654.md) | 1 | 4 |
 | [Harford Community College](MD/harford-community-college-162706.md) | 1 | 4 |
 | [Maryland University of Integrative Health](MD/maryland-university-of-integrative-health-164085.md) | 1 | 1 |
+| [Morgan State University](MD/morgan-state-university-163453.md) | 1 | 278 |
 | [Notre Dame of Maryland University](MD/notre-dame-of-maryland-university-163578.md) | 1 | 1 |
 | [St. John's College](MD/st-john-s-college-163976.md) | 1 | 2 |
 | [Baltimore City Community College](MD/baltimore-city-community-college-161864.md) | 0 | 3 |
@@ -1027,13 +1027,13 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [University of Southern Maine](ME/university-of-southern-maine-161554.md) | 15 | 20 |
-| [University of Maine](ME/university-of-maine-161253.md) | 5 | 24 |
+| [University of Southern Maine](ME/university-of-southern-maine-161554.md) | 14 | 20 |
+| [University of Maine](ME/university-of-maine-161253.md) | 4 | 24 |
 | [University of New England](ME/university-of-new-england-161457.md) | 4 | 16 |
-| [University of Maine-System Central Office](ME/university-of-maine-system-central-office-161280.md) | 3 | 3 |
-| [Central Maine Community College](ME/central-maine-community-college-161077.md) | 2 | 1 |
 | [Colby College](ME/colby-college-161086.md) | 2 | 7 |
 | [University of Maine at Augusta](ME/university-of-maine-at-augusta-161217.md) | 2 | 4 |
+| [University of Maine-System Central Office](ME/university-of-maine-system-central-office-161280.md) | 2 | 3 |
+| [Central Maine Community College](ME/central-maine-community-college-161077.md) | 1 | 1 |
 | [Husson University](ME/husson-university-487524.md) | 1 | 10 |
 | [Saint Joseph's College of Maine](ME/saint-joseph-s-college-of-maine-161518.md) | 1 | 2 |
 | [Thomas College](ME/thomas-college-161563.md) | 1 | 41 |
@@ -1062,33 +1062,32 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | School | Open | No date |
 | --- | ---: | ---: |
 | [Calvin University](MI/calvin-university-169080.md) | 885 | 0 |
-| [Saginaw Valley State University](MI/saginaw-valley-state-university-172051.md) | 342 | 11 |
+| [Saginaw Valley State University](MI/saginaw-valley-state-university-172051.md) | 341 | 11 |
 | [Macomb Community College](MI/macomb-community-college-170790.md) | 110 | 1 |
 | [North Central Michigan College](MI/north-central-michigan-college-171395.md) | 100 | 2 |
 | [Monroe County Community College](MI/monroe-county-community-college-171225.md) | 92 | 3 |
-| [Concordia University Ann Arbor](MI/concordia-university-ann-arbor-169363.md) | 42 | 41 |
-| [Bay Mills Community College](MI/bay-mills-community-college-380359.md) | 24 | 36 |
+| [Concordia University Ann Arbor](MI/concordia-university-ann-arbor-169363.md) | 41 | 41 |
+| [Bay Mills Community College](MI/bay-mills-community-college-380359.md) | 23 | 36 |
 | [Michigan Technological University](MI/michigan-technological-university-171128.md) | 14 | 26 |
-| [Wayne State University](MI/wayne-state-university-172644.md) | 11 | 126 |
-| [Western Michigan University](MI/western-michigan-university-172699.md) | 11 | 18 |
-| [Central Michigan University](MI/central-michigan-university-169248.md) | 6 | 123 |
+| [Wayne State University](MI/wayne-state-university-172644.md) | 10 | 126 |
+| [Western Michigan University](MI/western-michigan-university-172699.md) | 9 | 18 |
 | [Andrews University](MI/andrews-university-168740.md) | 5 | 9 |
-| [Oakland University](MI/oakland-university-171571.md) | 5 | 13 |
-| [Washtenaw Community College](MI/washtenaw-community-college-172617.md) | 5 | 2 |
-| [Davenport University](MI/davenport-university-169479.md) | 4 | 4 |
+| [Central Michigan University](MI/central-michigan-university-169248.md) | 5 | 123 |
 | [Hillsdale College](MI/hillsdale-college-170286.md) | 4 | 2 |
 | [Michigan State University](MI/michigan-state-university-171100.md) | 4 | 101 |
+| [Oakland University](MI/oakland-university-171571.md) | 4 | 13 |
+| [Washtenaw Community College](MI/washtenaw-community-college-172617.md) | 4 | 2 |
 | [Bay de Noc Community College](MI/bay-de-noc-community-college-168883.md) | 3 | 0 |
+| [Davenport University](MI/davenport-university-169479.md) | 3 | 4 |
 | [Glen Oaks Community College](MI/glen-oaks-community-college-169974.md) | 3 | 4 |
-| [Grand Valley State University](MI/grand-valley-state-university-170082.md) | 3 | 7 |
 | [Hope College](MI/hope-college-170301.md) | 3 | 1 |
 | [Kellogg Community College](MI/kellogg-community-college-170550.md) | 3 | 3 |
 | [Alma College](MI/alma-college-168591.md) | 2 | 6 |
 | [Aquinas College](MI/aquinas-college-168786.md) | 2 | 5 |
+| [Grand Valley State University](MI/grand-valley-state-university-170082.md) | 2 | 7 |
 | [Northwood University](MI/northwood-university-171492.md) | 2 | 15 |
 | [Baker College](MI/baker-college-168847.md) | 1 | 3 |
 | [College for Creative Studies](MI/college-for-creative-studies-169442.md) | 1 | 6 |
-| [Delta College](MI/delta-college-169521.md) | 1 | 12 |
 | [Ferris State University](MI/ferris-state-university-169910.md) | 1 | 29 |
 | [Grand Rapids Community College](MI/grand-rapids-community-college-170055.md) | 1 | 273 |
 | [Kalamazoo College](MI/kalamazoo-college-170532.md) | 1 | 7 |
@@ -1106,6 +1105,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Adrian College](MI/adrian-college-168528.md) | 0 | 0 |
 | [Albion College](MI/albion-college-168546.md) | 0 | 7 |
 | [Cleary University](MI/cleary-university-169327.md) | 0 | 1 |
+| [Delta College](MI/delta-college-169521.md) | 0 | 12 |
 | [Eastern Michigan University](MI/eastern-michigan-university-169798.md) | 0 | 2 |
 | [Gogebic Community College](MI/gogebic-community-college-169992.md) | 0 | 0 |
 | [Great Lakes Christian College](MI/great-lakes-christian-college-170091.md) | 0 | 4 |
@@ -1132,19 +1132,18 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | --- | ---: | ---: |
 | [Minnesota State University-Mankato](MN/minnesota-state-university-mankato-173920.md) | 377 | 9 |
 | [Bemidji State University](MN/bemidji-state-university-173124.md) | 317 | 3 |
-| [Bethel University](MN/bethel-university-173160.md) | 10 | 11 |
 | [Hamline University](MN/hamline-university-173665.md) | 10 | 35 |
+| [Bethel University](MN/bethel-university-173160.md) | 9 | 11 |
 | [Gustavus Adolphus College](MN/gustavus-adolphus-college-173647.md) | 4 | 1 |
 | [University of St Thomas](MN/university-of-st-thomas-174914.md) | 4 | 6 |
 | [Metropolitan State University](MN/metropolitan-state-university-174020.md) | 3 | 6 |
-| [Minneapolis College of Art and Design](MN/minneapolis-college-of-art-and-design-174127.md) | 3 | 8 |
 | [Minnesota State University Moorhead](MN/minnesota-state-university-moorhead-174358.md) | 3 | 3 |
 | [Red Lake Nation College](MN/red-lake-nation-college-491844.md) | 3 | 2 |
 | [Anoka-Ramsey Community College](MN/anoka-ramsey-community-college-172963.md) | 2 | 1 |
-| [Augsburg University](MN/augsburg-university-173045.md) | 2 | 13 |
 | [College of Saint Benedict](MN/college-of-saint-benedict-174747.md) | 2 | 6 |
 | [Concordia College at Moorhead](MN/concordia-college-at-moorhead-173300.md) | 2 | 1 |
 | [Luther Seminary](MN/luther-seminary-173896.md) | 2 | 2 |
+| [Minneapolis College of Art and Design](MN/minneapolis-college-of-art-and-design-174127.md) | 2 | 8 |
 | [Minnesota North College](MN/minnesota-north-college-173735.md) | 2 | 1 |
 | [Southwest Minnesota State University](MN/southwest-minnesota-state-university-175078.md) | 2 | 7 |
 | [The College of Saint Scholastica](MN/college-of-saint-scholastica-174899.md) | 2 | 17 |
@@ -1153,6 +1152,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Winona State University](MN/winona-state-university-175272.md) | 2 | 493 |
 | [Adler Graduate School](MN/adler-graduate-school-374024.md) | 1 | 2 |
 | [Alexandria Technical & Community College](MN/alexandria-technical-and-community-college-172918.md) | 1 | 0 |
+| [Augsburg University](MN/augsburg-university-173045.md) | 1 | 13 |
 | [Concordia University-Saint Paul](MN/concordia-university-saint-paul-173328.md) | 1 | 3 |
 | [Fond du Lac Tribal and Community College](MN/fond-du-lac-tribal-and-community-college-380368.md) | 1 | 21 |
 | [Mayo Clinic College of Medicine and Science](MN/mayo-clinic-college-of-medicine-and-science-173957.md) | 1 | 1 |
@@ -1166,7 +1166,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [University of Minnesota-Crookston](MN/university-of-minnesota-crookston-174075.md) | 1 | 3 |
 | [University of Minnesota-Duluth](MN/university-of-minnesota-duluth-174233.md) | 1 | 2 |
 | [University of Minnesota-Morris](MN/university-of-minnesota-morris-174251.md) | 1 | 7 |
-| [University of Minnesota-Rochester](MN/university-of-minnesota-rochester-456959.md) | 1 | 5 |
 | [Anoka Technical College](MN/anoka-technical-college-172954.md) | 0 | 1 |
 | [Bethlehem College & Seminary](MN/bethlehem-college-and-seminary-486053.md) | 0 | 1 |
 | [Capella University](MN/capella-university-413413.md) | 0 | 4 |
@@ -1191,34 +1190,33 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Saint Mary's University of Minnesota](MN/saint-mary-s-university-of-minnesota-174817.md) | 0 | 12 |
 | [Saint Paul College](MN/saint-paul-college-175041.md) | 0 | 7 |
 | [South Central College](MN/south-central-college-173911.md) | 0 | 2 |
+| [University of Minnesota-Rochester](MN/university-of-minnesota-rochester-456959.md) | 0 | 5 |
 
 ## MO
 
 | School | Open | No date |
 | --- | ---: | ---: |
 | [University of Missouri-Kansas City](MO/university-of-missouri-kansas-city-178402.md) | 910 | 36 |
-| [University of Central Missouri](MO/university-of-central-missouri-176965.md) | 661 | 19 |
+| [University of Central Missouri](MO/university-of-central-missouri-176965.md) | 660 | 19 |
 | [Missouri Southern State University](MO/missouri-southern-state-university-178341.md) | 353 | 21 |
 | [Saint Louis Community College](MO/saint-louis-community-college-179308.md) | 126 | 2 |
 | [State Fair Community College](MO/state-fair-community-college-179539.md) | 97 | 0 |
-| [Saint Louis University](MO/saint-louis-university-179159.md) | 21 | 29 |
+| [Saint Louis University](MO/saint-louis-university-179159.md) | 15 | 29 |
 | [Concordia Seminary](MO/concordia-seminary-177092.md) | 13 | 8 |
 | [Bolivar Technical College](MO/bolivar-technical-college-490203.md) | 12 | 12 |
 | [Midwestern Baptist Theological Seminary](MO/midwestern-baptist-theological-seminary-178208.md) | 11 | 17 |
-| [University of Missouri-Columbia](MO/university-of-missouri-columbia-178396.md) | 7 | 12 |
 | [Washington University in St Louis](MO/washington-university-in-st-louis-179867.md) | 7 | 4 |
 | [Rockhurst University](MO/rockhurst-university-179043.md) | 6 | 9 |
 | [Northwest Missouri State University](MO/northwest-missouri-state-university-178624.md) | 5 | 7 |
+| [University of Missouri-Columbia](MO/university-of-missouri-columbia-178396.md) | 5 | 12 |
 | [East Central College](MO/east-central-college-177250.md) | 4 | 12 |
 | [Southeast Missouri State University](MO/southeast-missouri-state-university-179557.md) | 4 | 3 |
-| [Truman State University](MO/truman-state-university-178615.md) | 4 | 8 |
 | [Cottey College](MO/cottey-college-177117.md) | 3 | 5 |
-| [Missouri University of Science and Technology](MO/missouri-university-of-science-and-technology-178411.md) | 3 | 10 |
 | [Missouri Valley College](MO/missouri-valley-college-178369.md) | 3 | 8 |
 | [Stephens College](MO/stephens-college-179548.md) | 3 | 6 |
 | [Central Methodist University-College of Liberal Arts and Sciences](MO/central-methodist-university-college-of-liberal-arts-and-sciences-176947.md) | 2 | 13 |
 | [Evangel University](MO/evangel-university-177339.md) | 2 | 9 |
-| [Missouri State University-Springfield](MO/missouri-state-university-springfield-179566.md) | 2 | 6 |
+| [Missouri University of Science and Technology](MO/missouri-university-of-science-and-technology-178411.md) | 2 | 10 |
 | [Ozark Christian College](MO/ozark-christian-college-178679.md) | 2 | 3 |
 | [Park University](MO/park-university-178721.md) | 2 | 5 |
 | [St Charles Community College](MO/st-charles-community-college-262031.md) | 2 | 2 |
@@ -1231,13 +1229,13 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Drury University](MO/drury-university-177214.md) | 1 | 6 |
 | [Kansas City Art Institute](MO/kansas-city-art-institute-177746.md) | 1 | 0 |
 | [Lincoln University](MO/lincoln-university-177940.md) | 1 | 22 |
-| [Maryville University of Saint Louis](MO/maryville-university-of-saint-louis-178059.md) | 1 | 2 |
 | [Metropolitan Community College-Kansas City](MO/metropolitan-community-college-kansas-city-177995.md) | 1 | 0 |
 | [Missouri Baptist University](MO/missouri-baptist-university-178244.md) | 1 | 0 |
+| [Missouri State University-Springfield](MO/missouri-state-university-springfield-179566.md) | 1 | 6 |
 | [Nazarene Theological Seminary](MO/nazarene-theological-seminary-178518.md) | 1 | 0 |
 | [Ozarks Technical Community College](MO/ozarks-technical-community-college-177472.md) | 1 | 7 |
 | [Ranken Technical College](MO/ranken-technical-college-178891.md) | 1 | 0 |
-| [Webster University](MO/webster-university-179894.md) | 1 | 7 |
+| [Truman State University](MO/truman-state-university-178615.md) | 1 | 8 |
 | [Westminster College](MO/westminster-college-179946.md) | 1 | 6 |
 | [William Jewell College](MO/william-jewell-college-179955.md) | 1 | 3 |
 | [A T Still University of Health Sciences](MO/a-t-still-university-of-health-sciences-177834.md) | 0 | 1 |
@@ -1252,6 +1250,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Jefferson College](MO/jefferson-college-177676.md) | 0 | 4 |
 | [Kansas City University](MO/kansas-city-university-179812.md) | 0 | 32 |
 | [Lindenwood University](MO/lindenwood-university-177968.md) | 0 | 1 |
+| [Maryville University of Saint Louis](MO/maryville-university-of-saint-louis-178059.md) | 0 | 2 |
 | [Missouri State University-West Plains](MO/missouri-state-university-west-plains-179344.md) | 0 | 4 |
 | [Missouri Western State University](MO/missouri-western-state-university-178387.md) | 0 | 1 |
 | [Research College of Nursing](MO/research-college-of-nursing-178989.md) | 0 | 1 |
@@ -1260,6 +1259,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Three Rivers College](MO/three-rivers-college-179645.md) | 0 | 1 |
 | [University of Health Sciences and Pharmacy in St. Louis](MO/university-of-health-sciences-and-pharmacy-in-st-louis-179265.md) | 0 | 2 |
 | [Urshan Graduate School of Theology](MO/urshan-graduate-school-of-theology-455099.md) | 0 | 1 |
+| [Webster University](MO/webster-university-179894.md) | 0 | 7 |
 
 ## MP
 
@@ -1271,11 +1271,11 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Mississippi State University](MS/mississippi-state-university-176080.md) | 216 | 90 |
+| [Mississippi State University](MS/mississippi-state-university-176080.md) | 190 | 90 |
 | [Mississippi College](MS/mississippi-college-176053.md) | 18 | 24 |
 | [Mississippi University for Women](MS/mississippi-university-for-women-176035.md) | 8 | 34 |
 | [University of Mississippi](MS/university-of-mississippi-176017.md) | 7 | 34 |
-| [Holmes Community College](MS/holmes-community-college-175810.md) | 6 | 16 |
+| [Holmes Community College](MS/holmes-community-college-175810.md) | 5 | 16 |
 | [University of Southern Mississippi](MS/university-of-southern-mississippi-176372.md) | 5 | 11 |
 | [Delta State University](MS/delta-state-university-175616.md) | 3 | 307 |
 | [Hinds Community College](MS/hinds-community-college-175786.md) | 3 | 9 |
@@ -1300,10 +1300,10 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Montana State University](MT/montana-state-university-180461.md) | 1,236 | 33 |
+| [Montana State University](MT/montana-state-university-180461.md) | 1,227 | 33 |
 | [Montana State University Billings](MT/montana-state-university-billings-180179.md) | 266 | 9 |
 | [Carroll College](MT/carroll-college-180106.md) | 17 | 3 |
-| [Great Falls College Montana State University](MT/great-falls-college-montana-state-university-180249.md) | 4 | 2 |
+| [Great Falls College Montana State University](MT/great-falls-college-montana-state-university-180249.md) | 3 | 2 |
 | [The University of Montana](MT/university-of-montana-180489.md) | 2 | 15 |
 | [Miles Community College](MT/miles-community-college-180373.md) | 1 | 0 |
 | [Rocky Mountain College](MT/rocky-mountain-college-180595.md) | 1 | 0 |
@@ -1320,28 +1320,27 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [East Carolina University](NC/east-carolina-university-198464.md) | 1,166 | 20 |
-| [North Carolina State University at Raleigh](NC/north-carolina-state-university-at-raleigh-199193.md) | 483 | 46 |
+| [East Carolina University](NC/east-carolina-university-198464.md) | 1,165 | 20 |
+| [North Carolina State University at Raleigh](NC/north-carolina-state-university-at-raleigh-199193.md) | 482 | 46 |
 | [Cape Fear Community College](NC/cape-fear-community-college-198154.md) | 382 | 4 |
 | [Vance-Granville Community College](NC/vance-granville-community-college-199838.md) | 338 | 7 |
 | [North Carolina Central University](NC/north-carolina-central-university-199157.md) | 274 | 6 |
 | [Gaston College](NC/gaston-college-198570.md) | 123 | 2 |
-| [Central Piedmont Community College](NC/central-piedmont-community-college-198260.md) | 32 | 6 |
+| [Central Piedmont Community College](NC/central-piedmont-community-college-198260.md) | 31 | 6 |
 | [Wake Forest University](NC/wake-forest-university-199847.md) | 6 | 5 |
-| [University of North Carolina at Greensboro](NC/university-of-north-carolina-at-greensboro-199148.md) | 5 | 37 |
 | [Gardner-Webb University](NC/gardner-webb-university-198561.md) | 4 | 18 |
+| [University of North Carolina at Greensboro](NC/university-of-north-carolina-at-greensboro-199148.md) | 4 | 37 |
 | [High Point University](NC/high-point-university-198695.md) | 3 | 42 |
 | [Lenoir Community College](NC/lenoir-community-college-198817.md) | 3 | 2 |
 | [North Carolina A & T State University](NC/north-carolina-a-and-t-state-university-199102.md) | 3 | 23 |
 | [Randolph Community College](NC/randolph-community-college-199421.md) | 3 | 8 |
-| [Western Carolina University](NC/western-carolina-university-200004.md) | 3 | 648 |
 | [Davidson College](NC/davidson-college-198385.md) | 2 | 9 |
 | [Duke University](NC/duke-university-198419.md) | 2 | 12 |
 | [Edgecombe Community College](NC/edgecombe-community-college-198491.md) | 2 | 8 |
 | [Elon University](NC/elon-university-198516.md) | 2 | 13 |
 | [Sampson Community College](NC/sampson-community-college-199625.md) | 2 | 3 |
 | [University of North Carolina at Chapel Hill](NC/university-of-north-carolina-at-chapel-hill-199120.md) | 2 | 7 |
-| [University of North Carolina at Charlotte](NC/university-of-north-carolina-at-charlotte-199139.md) | 2 | 4 |
+| [Western Carolina University](NC/western-carolina-university-200004.md) | 2 | 648 |
 | [Winston-Salem State University](NC/winston-salem-state-university-199999.md) | 2 | 1 |
 | [Appalachian State University](NC/appalachian-state-university-197869.md) | 1 | 2 |
 | [Barton College](NC/barton-college-197911.md) | 1 | 1 |
@@ -1409,6 +1408,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Southeastern Community College](NC/southeastern-community-college-199722.md) | 0 | 75 |
 | [Southeastern Free Will Baptist Bible College](NC/southeastern-free-will-baptist-bible-college-233602.md) | 0 | 11 |
 | [University of North Carolina Asheville](NC/university-of-north-carolina-asheville-199111.md) | 0 | 1 |
+| [University of North Carolina at Charlotte](NC/university-of-north-carolina-at-charlotte-199139.md) | 0 | 4 |
 | [University of North Carolina at Pembroke](NC/university-of-north-carolina-at-pembroke-199281.md) | 0 | 4 |
 | [University of North Carolina School of the Arts](NC/university-of-north-carolina-school-of-the-arts-199184.md) | 0 | 1 |
 | [University of North Carolina Wilmington](NC/university-of-north-carolina-wilmington-199218.md) | 0 | 18 |
@@ -1420,8 +1420,8 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [North Dakota State University-Main Campus](ND/north-dakota-state-university-main-campus-200332.md) | 1,505 | 4 |
-| [University of North Dakota](ND/university-of-north-dakota-200280.md) | 1,388 | 68 |
+| [North Dakota State University-Main Campus](ND/north-dakota-state-university-main-campus-200332.md) | 1,500 | 4 |
+| [University of North Dakota](ND/university-of-north-dakota-200280.md) | 1,385 | 68 |
 | [Minot State University](ND/minot-state-university-200253.md) | 402 | 112 |
 | [Valley City State University](ND/valley-city-state-university-200572.md) | 201 | 2 |
 | [Dakota College at Bottineau](ND/dakota-college-at-bottineau-200314.md) | 1 | 11 |
@@ -1440,14 +1440,14 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | School | Open | No date |
 | --- | ---: | ---: |
 | [University of Nebraska at Omaha](NE/university-of-nebraska-at-omaha-181394.md) | 710 | 13 |
-| [Wayne State College](NE/wayne-state-college-181783.md) | 459 | 16 |
-| [University of Nebraska at Kearney](NE/university-of-nebraska-at-kearney-181215.md) | 10 | 36 |
+| [Wayne State College](NE/wayne-state-college-181783.md) | 453 | 16 |
 | [Nebraska Wesleyan University](NE/nebraska-wesleyan-university-181446.md) | 9 | 19 |
+| [University of Nebraska at Kearney](NE/university-of-nebraska-at-kearney-181215.md) | 8 | 36 |
 | [Nebraska Methodist College of Nursing & Allied Health](NE/nebraska-methodist-college-of-nursing-and-allied-health-181297.md) | 6 | 20 |
 | [University of Nebraska-Lincoln](NE/university-of-nebraska-lincoln-181464.md) | 6 | 11 |
-| [Chadron State College](NE/chadron-state-college-180948.md) | 4 | 51 |
-| [Creighton University](NE/creighton-university-181002.md) | 4 | 13 |
-| [Hastings College](NE/hastings-college-181127.md) | 4 | 5 |
+| [Chadron State College](NE/chadron-state-college-180948.md) | 3 | 51 |
+| [Creighton University](NE/creighton-university-181002.md) | 3 | 13 |
+| [Hastings College](NE/hastings-college-181127.md) | 3 | 5 |
 | [Central Community College](NE/central-community-college-180902.md) | 2 | 2 |
 | [Northeast Community College](NE/northeast-community-college-181491.md) | 2 | 129 |
 | [Southeast Community College Area](NE/southeast-community-college-area-181640.md) | 2 | 0 |
@@ -1470,7 +1470,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | --- | ---: | ---: |
 | [Thomas More College of Liberal Arts](NH/thomas-more-college-of-liberal-arts-183275.md) | 6 | 12 |
 | [University of New Hampshire at Manchester](NH/university-of-new-hampshire-at-manchester-183071.md) | 6 | 84 |
-| [Plymouth State University](NH/plymouth-state-university-183080.md) | 5 | 0 |
 | [University of New Hampshire-Main Campus](NH/university-of-new-hampshire-main-campus-183044.md) | 3 | 162 |
 | [Dartmouth College](NH/dartmouth-college-182670.md) | 2 | 0 |
 | [Keene State College](NH/keene-state-college-183062.md) | 1 | 131 |
@@ -1481,6 +1480,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Great Bay Community College](NH/great-bay-community-college-183150.md) | 0 | 1 |
 | [Lakes Region Community College](NH/lakes-region-community-college-183123.md) | 0 | 22 |
 | [NHTI-Concord's Community College](NH/nhti-concord-s-community-college-183099.md) | 0 | 18 |
+| [Plymouth State University](NH/plymouth-state-university-183080.md) | 0 | 0 |
 | [River Valley Community College](NH/river-valley-community-college-183114.md) | 0 | 3 |
 | [Southern New Hampshire University](NH/southern-new-hampshire-university-183026.md) | 0 | 46 |
 | [University of New Hampshire-Franklin Pierce School of Law](NH/university-of-new-hampshire-franklin-pierce-school-of-law-182829.md) | 0 | 18 |
@@ -1491,7 +1491,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | --- | ---: | ---: |
 | [Stockton University](NJ/stockton-university-186876.md) | 237 | 13 |
 | [Ocean County College](NJ/ocean-county-college-185873.md) | 63 | 1 |
-| [Seton Hall University](NJ/seton-hall-university-186584.md) | 15 | 31 |
+| [Seton Hall University](NJ/seton-hall-university-186584.md) | 12 | 31 |
 | [Rowan University](NJ/rowan-university-184782.md) | 5 | 2 |
 | [Brookdale Community College](NJ/brookdale-community-college-183859.md) | 3 | 8 |
 | [William Paterson University of New Jersey](NJ/william-paterson-university-of-new-jersey-187444.md) | 3 | 1 |
@@ -1530,22 +1530,22 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | School | Open | No date |
 | --- | ---: | ---: |
 | [Western New Mexico University](NM/western-new-mexico-university-188304.md) | 168 | 2 |
-| [University of New Mexico-Main Campus](NM/university-of-new-mexico-main-campus-187985.md) | 10 | 42 |
-| [New Mexico State University-Main Campus](NM/new-mexico-state-university-main-campus-188030.md) | 5 | 19 |
+| [University of New Mexico-Main Campus](NM/university-of-new-mexico-main-campus-187985.md) | 8 | 42 |
 | [New Mexico Institute of Mining and Technology](NM/new-mexico-institute-of-mining-and-technology-187967.md) | 3 | 5 |
 | [Southeast New Mexico College](NM/southeast-new-mexico-college-188003.md) | 3 | 0 |
 | [Eastern New Mexico University-Main Campus](NM/eastern-new-mexico-university-main-campus-187648.md) | 2 | 3 |
-| [New Mexico State University-Dona Ana](NM/new-mexico-state-university-dona-ana-187620.md) | 2 | 20 |
+| [New Mexico State University-Main Campus](NM/new-mexico-state-university-main-campus-188030.md) | 2 | 19 |
 | [Central New Mexico Community College](NM/central-new-mexico-community-college-187532.md) | 1 | 24 |
-| [Eastern New Mexico University-Roswell Campus](NM/eastern-new-mexico-university-roswell-campus-187666.md) | 1 | 18 |
 | [Northern New Mexico College](NM/northern-new-mexico-college-188058.md) | 1 | 3 |
 | [San Juan College](NM/san-juan-college-188100.md) | 1 | 9 |
 | [Clovis Community College](NM/clovis-community-college-187639.md) | 0 | 3 |
+| [Eastern New Mexico University-Roswell Campus](NM/eastern-new-mexico-university-roswell-campus-187666.md) | 0 | 18 |
 | [Navajo Technical University](NM/navajo-technical-university-187596.md) | 0 | 1 |
 | [New Mexico Highlands University](NM/new-mexico-highlands-university-187897.md) | 0 | 4 |
 | [New Mexico Junior College](NM/new-mexico-junior-college-187903.md) | 0 | 3 |
 | [New Mexico Military Institute](NM/new-mexico-military-institute-187912.md) | 0 | 2 |
 | [New Mexico State University-Alamogordo](NM/new-mexico-state-university-alamogordo-187994.md) | 0 | 1 |
+| [New Mexico State University-Dona Ana](NM/new-mexico-state-university-dona-ana-187620.md) | 0 | 20 |
 | [University of New Mexico-Gallup Campus](NM/university-of-new-mexico-gallup-campus-187958.md) | 0 | 2 |
 | [University of New Mexico-Los Alamos Campus](NM/university-of-new-mexico-los-alamos-campus-187976.md) | 0 | 1 |
 | [University of New Mexico-Valencia County Campus](NM/university-of-new-mexico-valencia-county-campus-188049.md) | 0 | 4 |
@@ -1571,31 +1571,28 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [SUNY Brockport](NY/suny-brockport-196121.md) | 360 | 23 |
 | [SUNY College of Technology at Canton](NY/suny-college-of-technology-at-canton-196015.md) | 259 | 0 |
 | [Suffolk County Community College](NY/suffolk-county-community-college-366395.md) | 228 | 4 |
-| [University at Buffalo](NY/university-at-buffalo-196088.md) | 220 | 11 |
-| [St. John's University-New York](NY/st-john-s-university-new-york-195809.md) | 211 | 39 |
+| [University at Buffalo](NY/university-at-buffalo-196088.md) | 153 | 11 |
 | [Ulster County Community College](NY/ulster-county-community-college-196699.md) | 132 | 0 |
 | [SUNY Maritime College](NY/suny-maritime-college-196291.md) | 62 | 16 |
 | [SUNY Buffalo State University](NY/suny-buffalo-state-university-196130.md) | 44 | 6 |
 | [SUNY College at Potsdam](NY/suny-college-at-potsdam-196200.md) | 23 | 1 |
 | [Syracuse University](NY/syracuse-university-196413.md) | 19 | 7 |
 | [CUNY System Office](NY/cuny-system-office-190035.md) | 10 | 58 |
+| [St. John's University-New York](NY/st-john-s-university-new-york-195809.md) | 8 | 39 |
 | [CUNY Hostos Community College](NY/cuny-hostos-community-college-190585.md) | 7 | 0 |
 | [Canisius University](NY/canisius-university-189705.md) | 6 | 20 |
-| [Hobart William Smith Colleges](NY/hobart-william-smith-colleges-191630.md) | 6 | 14 |
 | [Hofstra University](NY/hofstra-university-191649.md) | 5 | 5 |
 | [St. John Fisher University](NY/st-john-fisher-university-195720.md) | 4 | 11 |
 | [State University of New York at Plattsburgh](NY/state-university-of-new-york-at-plattsburgh-196246.md) | 4 | 9 |
 | [SUNY College of Environmental Science and Forestry](NY/suny-college-of-environmental-science-and-forestry-196103.md) | 4 | 12 |
 | [SUNY College of Technology at Alfred](NY/suny-college-of-technology-at-alfred-196006.md) | 4 | 21 |
 | [Tompkins Cortland Community College](NY/tompkins-cortland-community-college-196565.md) | 4 | 0 |
-| [Clarkson University](NY/clarkson-university-190044.md) | 3 | 5 |
 | [CUNY City College](NY/cuny-city-college-190567.md) | 3 | 130 |
 | [New York Institute of Technology](NY/new-york-institute-of-technology-194091.md) | 3 | 3 |
-| [Niagara University](NY/niagara-university-193973.md) | 3 | 6 |
-| [School of Visual Arts](NY/school-of-visual-arts-197151.md) | 3 | 0 |
 | [St Lawrence University](NY/st-lawrence-university-195216.md) | 3 | 2 |
 | [State University of New York at Oswego](NY/state-university-of-new-york-at-oswego-196194.md) | 3 | 16 |
 | [Albany Law School](NY/albany-law-school-188535.md) | 2 | 2 |
+| [Clarkson University](NY/clarkson-university-190044.md) | 2 | 5 |
 | [Farmingdale State College](NY/farmingdale-state-college-196042.md) | 2 | 8 |
 | [Fashion Institute of Technology](NY/fashion-institute-of-technology-191126.md) | 2 | 4 |
 | [Fordham University](NY/fordham-university-191241.md) | 2 | 16 |
@@ -1604,13 +1601,11 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Ithaca College](NY/ithaca-college-191968.md) | 2 | 4 |
 | [Molloy University](NY/molloy-university-193292.md) | 2 | 44 |
 | [New York School of Interior Design](NY/new-york-school-of-interior-design-194116.md) | 2 | 34 |
-| [New York University](NY/new-york-university-193900.md) | 2 | 37 |
+| [Niagara University](NY/niagara-university-193973.md) | 2 | 6 |
 | [Pace University](NY/pace-university-194310.md) | 2 | 7 |
 | [Rockland Community College](NY/rockland-community-college-195058.md) | 2 | 0 |
-| [State University of New York at New Paltz](NY/state-university-of-new-york-at-new-paltz-196176.md) | 2 | 1 |
 | [SUNY Westchester Community College](NY/suny-westchester-community-college-197294.md) | 2 | 16 |
 | [Albany College of Pharmacy and Health Sciences](NY/albany-college-of-pharmacy-and-health-sciences-188526.md) | 1 | 82 |
-| [Atlantic Acting School](NY/atlantic-acting-school-499866.md) | 1 | 2 |
 | [Colgate University](NY/colgate-university-190099.md) | 1 | 3 |
 | [Cornell University](NY/cornell-university-190415.md) | 1 | 7 |
 | [Culinary Institute of America](NY/culinary-institute-of-america-190503.md) | 1 | 2 |
@@ -1620,22 +1615,23 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Empire State University](NY/empire-state-university-196264.md) | 1 | 1 |
 | [Herkimer County Community College](NY/herkimer-county-community-college-191612.md) | 1 | 1 |
 | [HJ International Graduate School for Peace and Public Leadership](NY/hj-international-graduate-school-for-peace-and-public-leadership-246789.md) | 1 | 2 |
-| [Le Moyne College](NY/le-moyne-college-192323.md) | 1 | 28 |
 | [Mohawk Valley Community College](NY/mohawk-valley-community-college-193283.md) | 1 | 1 |
 | [Monroe Community College](NY/monroe-community-college-193326.md) | 1 | 0 |
 | [Nazareth University](NY/nazareth-university-193584.md) | 1 | 7 |
+| [New York University](NY/new-york-university-193900.md) | 1 | 37 |
 | [North Country Community College](NY/north-country-community-college-194028.md) | 1 | 27 |
 | [Rensselaer Polytechnic Institute](NY/rensselaer-polytechnic-institute-194824.md) | 1 | 11 |
+| [School of Visual Arts](NY/school-of-visual-arts-197151.md) | 1 | 0 |
+| [State University of New York at New Paltz](NY/state-university-of-new-york-at-new-paltz-196176.md) | 1 | 1 |
 | [SUNY at Purchase College](NY/suny-at-purchase-college-196219.md) | 1 | 5 |
 | [SUNY Downstate Health Sciences University](NY/suny-downstate-health-sciences-university-196255.md) | 1 | 5 |
 | [The Cooper Union for the Advancement of Science and Art](NY/cooper-union-for-the-advancement-of-science-and-art-190372.md) | 1 | 17 |
-| [The Juilliard School](NY/juilliard-school-192110.md) | 1 | 1 |
-| [Union Theological Seminary in the City of New York](NY/union-theological-seminary-in-the-city-of-new-york-196884.md) | 1 | 1 |
 | [University of Mount Saint Vincent](NY/university-of-mount-saint-vincent-193399.md) | 1 | 12 |
 | [Yeshiva University](NY/yeshiva-university-197708.md) | 1 | 13 |
 | [Adelphi University](NY/adelphi-university-188429.md) | 0 | 6 |
 | [Alfred University](NY/alfred-university-188641.md) | 0 | 3 |
 | [American Academy of Dramatic Arts-New York](NY/american-academy-of-dramatic-arts-new-york-188678.md) | 0 | 1 |
+| [Atlantic Acting School](NY/atlantic-acting-school-499866.md) | 0 | 2 |
 | [Bank Street College of Education](NY/bank-street-college-of-education-189015.md) | 0 | 1 |
 | [Binghamton University](NY/binghamton-university-196079.md) | 0 | 1 |
 | [Boricua College](NY/boricua-college-189413.md) | 0 | 0 |
@@ -1660,10 +1656,12 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Fulton-Montgomery Community College](NY/fulton-montgomery-community-college-191302.md) | 0 | 1 |
 | [Genesee Community College](NY/genesee-community-college-191339.md) | 0 | 62 |
 | [Hebrew Union College-Jewish Institute of Religion](NY/hebrew-union-college-jewish-institute-of-religion-203067.md) | 0 | 3 |
+| [Hobart William Smith Colleges](NY/hobart-william-smith-colleges-191630.md) | 0 | 14 |
 | [Hudson Valley Community College](NY/hudson-valley-community-college-191719.md) | 0 | 0 |
 | [Iona University](NY/iona-university-191931.md) | 0 | 12 |
 | [Jamestown Community College](NY/jamestown-community-college-191986.md) | 0 | 15 |
 | [Keuka College](NY/keuka-college-192192.md) | 0 | 1 |
+| [Le Moyne College](NY/le-moyne-college-192323.md) | 0 | 28 |
 | [Long Island University](NY/long-island-university-192448.md) | 0 | 2 |
 | [Manhattan School of Computer Technology](NY/manhattan-school-of-computer-technology-420981.md) | 0 | 1 |
 | [Manhattan School of Music](NY/manhattan-school-of-music-192712.md) | 0 | 2 |
@@ -1698,8 +1696,10 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [SUNY Oneonta](NY/suny-oneonta-196185.md) | 0 | 1 |
 | [SUNY Polytechnic Institute](NY/suny-polytechnic-institute-196112.md) | 0 | 1 |
 | [The Ailey School](NY/ailey-school-188669.md) | 0 | 2 |
+| [The Juilliard School](NY/juilliard-school-192110.md) | 0 | 1 |
 | [Touro University](NY/touro-university-196592.md) | 0 | 6 |
 | [Trocaire College](NY/trocaire-college-196653.md) | 0 | 4 |
+| [Union Theological Seminary in the City of New York](NY/union-theological-seminary-in-the-city-of-new-york-196884.md) | 0 | 1 |
 | [United States Military Academy](NY/united-states-military-academy-197036.md) | 0 | 1 |
 | [University at Albany](NY/university-at-albany-196060.md) | 0 | 3 |
 | [University of Rochester](NY/university-of-rochester-195030.md) | 0 | 10 |
@@ -1715,39 +1715,36 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Xavier University](OH/xavier-university-206622.md) | 512 | 27 |
 | [Stark State College](OH/stark-state-college-205841.md) | 147 | 9 |
 | [Cuyahoga Community College District](OH/cuyahoga-community-college-district-202356.md) | 79 | 10 |
-| [University of Cincinnati-Main Campus](OH/university-of-cincinnati-main-campus-201885.md) | 19 | 32 |
+| [University of Cincinnati-Main Campus](OH/university-of-cincinnati-main-campus-201885.md) | 17 | 32 |
 | [North Central State College](OH/north-central-state-college-204422.md) | 12 | 21 |
 | [Ohio State University-Main Campus](OH/ohio-state-university-main-campus-204796.md) | 11 | 26 |
 | [Cleveland State University](OH/cleveland-state-university-202134.md) | 10 | 45 |
 | [Youngstown State University](OH/youngstown-state-university-206695.md) | 10 | 52 |
-| [Bluffton University](OH/bluffton-university-201371.md) | 8 | 4 |
-| [Ohio Wesleyan University](OH/ohio-wesleyan-university-204909.md) | 8 | 8 |
 | [University of Akron Main Campus](OH/university-of-akron-main-campus-200800.md) | 7 | 20 |
 | [Otterbein University](OH/otterbein-university-204936.md) | 6 | 10 |
 | [Wright State University-Lake Campus](OH/wright-state-university-lake-campus-206613.md) | 6 | 9 |
-| [Mount St. Joseph University](OH/mount-st-joseph-university-204200.md) | 5 | 6 |
+| [Bluffton University](OH/bluffton-university-201371.md) | 5 | 4 |
+| [Ohio Wesleyan University](OH/ohio-wesleyan-university-204909.md) | 5 | 8 |
 | [Terra State Community College](OH/terra-state-community-college-206011.md) | 5 | 1 |
 | [Malone University](OH/malone-university-203775.md) | 4 | 4 |
+| [Mount St. Joseph University](OH/mount-st-joseph-university-204200.md) | 4 | 6 |
 | [Rosedale Bible College](OH/rosedale-bible-college-439899.md) | 4 | 11 |
 | [Cedarville University](OH/cedarville-university-201654.md) | 3 | 45 |
-| [Cincinnati State Technical and Community College](OH/cincinnati-state-technical-and-community-college-201928.md) | 3 | 4 |
 | [John Carroll University](OH/john-carroll-university-203368.md) | 3 | 11 |
 | [Ohio Northern University](OH/ohio-northern-university-204635.md) | 3 | 2 |
-| [The College of Wooster](OH/college-of-wooster-206589.md) | 3 | 4 |
 | [University of Dayton](OH/university-of-dayton-202480.md) | 3 | 8 |
 | [Bowling Green State University-Firelands](OH/bowling-green-state-university-firelands-201432.md) | 2 | 5 |
 | [Central Ohio Technical College](OH/central-ohio-technical-college-201672.md) | 2 | 48 |
 | [Central State University](OH/central-state-university-201690.md) | 2 | 23 |
 | [Cleveland Clinic Health System-School of Diagnostic Imaging](OH/cleveland-clinic-health-system-school-of-diagnostic-imaging-411754.md) | 2 | 0 |
-| [Columbus College of Art & Design](OH/columbus-college-of-art-and-design-202170.md) | 2 | 1 |
 | [Columbus State Community College](OH/columbus-state-community-college-202222.md) | 2 | 75 |
 | [Franklin University](OH/franklin-university-202806.md) | 2 | 3 |
 | [Heidelberg University](OH/heidelberg-university-203085.md) | 2 | 5 |
 | [James A. Rhodes State College](OH/james-a-rhodes-state-college-203678.md) | 2 | 7 |
 | [Marietta College](OH/marietta-college-203845.md) | 2 | 6 |
-| [Miami University-Oxford](OH/miami-university-oxford-204024.md) | 2 | 0 |
 | [Shawnee State University](OH/shawnee-state-university-205443.md) | 2 | 47 |
 | [Sinclair Community College](OH/sinclair-community-college-205470.md) | 2 | 4 |
+| [The College of Wooster](OH/college-of-wooster-206589.md) | 2 | 4 |
 | [Trinity Health System School of Nursing](OH/trinity-health-system-school-of-nursing-204893.md) | 2 | 7 |
 | [University of Mount Union](OH/university-of-mount-union-204185.md) | 2 | 14 |
 | [University of Toledo](OH/university-of-toledo-206084.md) | 2 | 670 |
@@ -1755,6 +1752,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Ashland University](OH/ashland-university-201104.md) | 1 | 4 |
 | [Capital University](OH/capital-university-201548.md) | 1 | 7 |
 | [Cincinnati College of Mortuary Science](OH/cincinnati-college-of-mortuary-science-201867.md) | 1 | 4 |
+| [Cincinnati State Technical and Community College](OH/cincinnati-state-technical-and-community-college-201928.md) | 1 | 4 |
 | [Cleveland Institute of Art](OH/cleveland-institute-of-art-202046.md) | 1 | 2 |
 | [Defiance College](OH/defiance-college-202514.md) | 1 | 4 |
 | [Kent State University at Ashtabula](OH/kent-state-university-at-ashtabula-203447.md) | 1 | 0 |
@@ -1767,7 +1765,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Northwest State Community College](OH/northwest-state-community-college-204440.md) | 1 | 6 |
 | [Ohio University-Eastern Campus](OH/ohio-university-eastern-campus-204802.md) | 1 | 2 |
 | [Owens Community College](OH/owens-community-college-204945.md) | 1 | 85 |
-| [Tiffin University](OH/tiffin-university-206048.md) | 1 | 6 |
 | [University of Akron Wayne College](OH/university-of-akron-wayne-college-200846.md) | 1 | 1 |
 | [Ursuline College](OH/ursuline-college-206349.md) | 1 | 10 |
 | [Walsh University](OH/walsh-university-206437.md) | 1 | 42 |
@@ -1779,6 +1776,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Bowling Green State University-Main Campus](OH/bowling-green-state-university-main-campus-201441.md) | 0 | 3 |
 | [Case Western Reserve University](OH/case-western-reserve-university-201645.md) | 0 | 20 |
 | [Clark State College](OH/clark-state-college-201973.md) | 0 | 1 |
+| [Columbus College of Art & Design](OH/columbus-college-of-art-and-design-202170.md) | 0 | 1 |
 | [Denison University](OH/denison-university-202523.md) | 0 | 1 |
 | [Edison State Community College](OH/edison-state-community-college-202648.md) | 0 | 22 |
 | [Franciscan University of Steubenville](OH/franciscan-university-of-steubenville-205957.md) | 0 | 1 |
@@ -1790,6 +1788,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Kent State University at Trumbull](OH/kent-state-university-at-trumbull-203474.md) | 0 | 2 |
 | [Lake Erie College](OH/lake-erie-college-203580.md) | 0 | 8 |
 | [Methodist Theological School in Ohio](OH/methodist-theological-school-in-ohio-203997.md) | 0 | 2 |
+| [Miami University-Oxford](OH/miami-university-oxford-204024.md) | 0 | 0 |
 | [Mount Carmel College of Nursing](OH/mount-carmel-college-of-nursing-204176.md) | 0 | 3 |
 | [Muskingum University](OH/muskingum-university-204264.md) | 0 | 12 |
 | [Oberlin College](OH/oberlin-college-204501.md) | 0 | 7 |
@@ -1799,6 +1798,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Pioneer Career and Technology Center](OH/pioneer-career-and-technology-center-407522.md) | 0 | 1 |
 | [Southern State Community College](OH/southern-state-community-college-205966.md) | 0 | 6 |
 | [The University of Findlay](OH/university-of-findlay-202763.md) | 0 | 425 |
+| [Tiffin University](OH/tiffin-university-206048.md) | 0 | 6 |
 | [University of Cincinnati-Blue Ash College](OH/university-of-cincinnati-blue-ash-college-201955.md) | 0 | 2 |
 | [University of Northwestern Ohio](OH/university-of-northwestern-ohio-204486.md) | 0 | 14 |
 | [University of Rio Grande](OH/university-of-rio-grande-205203.md) | 0 | 1 |
@@ -1809,7 +1809,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [East Central University](OK/east-central-university-207041.md) | 417 | 7 |
 | [Southeastern Oklahoma State University](OK/southeastern-oklahoma-state-university-207847.md) | 262 | 1 |
 | [Rogers State University](OK/rogers-state-university-207661.md) | 189 | 6 |
 | [University of Oklahoma-Norman Campus](OK/university-of-oklahoma-norman-campus-207500.md) | 13 | 66 |
@@ -1819,7 +1818,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Redlands Community College](OK/redlands-community-college-207069.md) | 4 | 43 |
 | [University of Tulsa](OK/university-of-tulsa-207971.md) | 4 | 4 |
 | [Connors State College](OK/connors-state-college-206996.md) | 3 | 13 |
-| [Mid-America Christian University](OK/mid-america-christian-university-245953.md) | 3 | 0 |
+| [Mid-America Christian University](OK/mid-america-christian-university-245953.md) | 2 | 0 |
 | [Moore Norman Technology Center](OK/moore-norman-technology-center-248606.md) | 2 | 2 |
 | [Northeastern State University](OK/northeastern-state-university-207263.md) | 2 | 21 |
 | [Northwestern Oklahoma State University](OK/northwestern-oklahoma-state-university-207306.md) | 2 | 78 |
@@ -1830,9 +1829,9 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Southwestern Oklahoma State University](OK/southwestern-oklahoma-state-university-207865.md) | 2 | 21 |
 | [University of Science and Arts of Oklahoma](OK/university-of-science-and-arts-of-oklahoma-207722.md) | 2 | 10 |
 | [Chisholm Trail Technology Center](OK/chisholm-trail-technology-center-375656.md) | 1 | 0 |
+| [East Central University](OK/east-central-university-207041.md) | 1 | 7 |
 | [Langston University](OK/langston-university-207209.md) | 1 | 7 |
 | [Oklahoma Wesleyan University](OK/oklahoma-wesleyan-university-206835.md) | 1 | 23 |
-| [Southwestern Christian University](OK/southwestern-christian-university-207856.md) | 1 | 4 |
 | [Tulsa Community College](OK/tulsa-community-college-207935.md) | 1 | 12 |
 | [Cameron University](OK/cameron-university-206914.md) | 0 | 1 |
 | [Eastern Oklahoma State College](OK/eastern-oklahoma-state-college-207050.md) | 0 | 11 |
@@ -1844,6 +1843,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Oklahoma State University-Main Campus](OK/oklahoma-state-university-main-campus-207388.md) | 0 | 10 |
 | [Oral Roberts University](OK/oral-roberts-university-207582.md) | 0 | 3 |
 | [Phillips Theological Seminary](OK/phillips-theological-seminary-414966.md) | 0 | 4 |
+| [Southwestern Christian University](OK/southwestern-christian-university-207856.md) | 0 | 4 |
 | [Tulsa Technology Center](OK/tulsa-technology-center-488934.md) | 0 | 11 |
 | [University of Central Oklahoma](OK/university-of-central-oklahoma-206941.md) | 0 | 610 |
 | [Western Oklahoma State College](OK/western-oklahoma-state-college-208035.md) | 0 | 2 |
@@ -1862,7 +1862,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Eastern Oregon University](OR/eastern-oregon-university-208646.md) | 3 | 6 |
 | [Lane Community College](OR/lane-community-college-209038.md) | 3 | 2 |
 | [Lewis & Clark College](OR/lewis-and-clark-college-209056.md) | 3 | 19 |
-| [Linfield University](OR/linfield-university-209065.md) | 3 | 12 |
+| [Linfield University](OR/linfield-university-209065.md) | 2 | 12 |
 | [Oregon Health & Science University](OR/oregon-health-and-science-university-209490.md) | 2 | 17 |
 | [Pacific Northwest College of Art](OR/pacific-northwest-college-of-art-209603.md) | 2 | 4 |
 | [Central Oregon Community College](OR/central-oregon-community-college-208318.md) | 1 | 4 |
@@ -1892,9 +1892,9 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | School | Open | No date |
 | --- | ---: | ---: |
 | [Westmoreland County Community College](PA/westmoreland-county-community-college-216825.md) | 77 | 0 |
-| [Temple University](PA/temple-university-216339.md) | 48 | 198 |
+| [Temple University](PA/temple-university-216339.md) | 47 | 198 |
 | [Pennsylvania State University-Main Campus](PA/pennsylvania-state-university-main-campus-214777.md) | 24 | 306 |
-| [Allegheny College](PA/allegheny-college-210669.md) | 17 | 18 |
+| [Allegheny College](PA/allegheny-college-210669.md) | 16 | 18 |
 | [Duquesne University](PA/duquesne-university-212106.md) | 15 | 51 |
 | [Cairn University-Langhorne](PA/cairn-university-langhorne-215114.md) | 9 | 4 |
 | [Johnson College](PA/johnson-college-213233.md) | 7 | 40 |
@@ -1926,7 +1926,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Alvernia University](PA/alvernia-university-210775.md) | 2 | 9 |
 | [Carlow University](PA/carlow-university-211431.md) | 2 | 4 |
 | [Chatham University](PA/chatham-university-211556.md) | 2 | 13 |
-| [DeSales University](PA/desales-university-210739.md) | 2 | 3 |
 | [Geneva College](PA/geneva-college-212656.md) | 2 | 13 |
 | [Gettysburg College](PA/gettysburg-college-212674.md) | 2 | 2 |
 | [Immaculata University](PA/immaculata-university-213011.md) | 2 | 5 |
@@ -1942,8 +1941,8 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Cheyney University of Pennsylvania](PA/cheyney-university-of-pennsylvania-211608.md) | 1 | 2 |
 | [Community College of Beaver County](PA/community-college-of-beaver-county-211079.md) | 1 | 1 |
 | [Curtis Institute of Music](PA/curtis-institute-of-music-211893.md) | 1 | 1 |
+| [DeSales University](PA/desales-university-210739.md) | 1 | 3 |
 | [Harrisburg Area Community College](PA/harrisburg-area-community-college-212878.md) | 1 | 9 |
-| [King's College](PA/king-s-college-213321.md) | 1 | 2 |
 | [Lackawanna College](PA/lackawanna-college-213376.md) | 1 | 12 |
 | [Manor College](PA/manor-college-213774.md) | 1 | 36 |
 | [Mercyhurst University](PA/mercyhurst-university-213987.md) | 1 | 1 |
@@ -1960,7 +1959,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [University of Pennsylvania](PA/university-of-pennsylvania-215062.md) | 1 | 5 |
 | [University of Pittsburgh-Johnstown](PA/university-of-pittsburgh-johnstown-215284.md) | 1 | 0 |
 | [Westminster College](PA/westminster-college-216807.md) | 1 | 3 |
-| [Wilkes University](PA/wilkes-university-216931.md) | 1 | 9 |
 | [Arcadia University](PA/arcadia-university-211088.md) | 0 | 1 |
 | [Bryn Mawr College](PA/bryn-mawr-college-211273.md) | 0 | 1 |
 | [Bucks County Community College](PA/bucks-county-community-college-211307.md) | 0 | 11 |
@@ -1977,6 +1975,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Harrisburg University of Science and Technology](PA/harrisburg-university-of-science-and-technology-446640.md) | 0 | 1 |
 | [Holy Family University](PA/holy-family-university-212984.md) | 0 | 1 |
 | [Joseph F McCloskey School of Nursing](PA/joseph-f-mccloskey-school-of-nursing-215479.md) | 0 | 1 |
+| [King's College](PA/king-s-college-213321.md) | 0 | 2 |
 | [La Roche University](PA/la-roche-university-213358.md) | 0 | 41 |
 | [Lafayette College](PA/lafayette-college-213385.md) | 0 | 3 |
 | [Lake Erie College of Osteopathic Medicine](PA/lake-erie-college-of-osteopathic-medicine-407629.md) | 0 | 1 |
@@ -2017,6 +2016,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Waynesburg University](PA/waynesburg-university-216694.md) | 0 | 8 |
 | [Western Pennsylvania Hospital School of Nursing](PA/western-pennsylvania-hospital-school-of-nursing-216773.md) | 0 | 3 |
 | [Widener University](PA/widener-university-216852.md) | 0 | 10 |
+| [Wilkes University](PA/wilkes-university-216931.md) | 0 | 9 |
 | [Williamson College of the Trades](PA/williamson-college-of-the-trades-216940.md) | 0 | 1 |
 | [Wilson College](PA/wilson-college-217013.md) | 0 | 1 |
 | [Won Institute of Graduate Studies](PA/won-institute-of-graduate-studies-442064.md) | 0 | 2 |
@@ -2038,12 +2038,12 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [University of Rhode Island](RI/university-of-rhode-island-217484.md) | 2 | 22 |
 | [Brown University](RI/brown-university-217156.md) | 1 | 2 |
 | [Johnson & Wales University-Providence](RI/johnson-and-wales-university-providence-217235.md) | 1 | 21 |
 | [Providence College](RI/providence-college-217402.md) | 1 | 8 |
 | [Roger Williams University](RI/roger-williams-university-217518.md) | 1 | 66 |
 | [Salve Regina University](RI/salve-regina-university-217536.md) | 1 | 9 |
+| [University of Rhode Island](RI/university-of-rhode-island-217484.md) | 1 | 22 |
 | [Bryant University](RI/bryant-university-217165.md) | 0 | 4 |
 | [Community College of Rhode Island](RI/community-college-of-rhode-island-217475.md) | 0 | 4 |
 | [New England Institute of Technology](RI/new-england-institute-of-technology-217305.md) | 0 | 0 |
@@ -2058,7 +2058,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Lander University](SC/lander-university-218229.md) | 397 | 73 |
 | [North Greenville University](SC/north-greenville-university-218441.md) | 9 | 19 |
 | [South Carolina State University](SC/south-carolina-state-university-218733.md) | 8 | 0 |
-| [Columbia International University](SC/columbia-international-university-217925.md) | 7 | 26 |
+| [Columbia International University](SC/columbia-international-university-217925.md) | 6 | 26 |
 | [Spartanburg Methodist College](SC/spartanburg-methodist-college-218821.md) | 6 | 5 |
 | [Clemson University](SC/clemson-university-217882.md) | 5 | 51 |
 | [College of Charleston](SC/college-of-charleston-217819.md) | 4 | 11 |
@@ -2101,25 +2101,25 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [University of South Dakota](SD/university-of-south-dakota-219471.md) | 11 | 30 |
 | [Northern State University](SD/northern-state-university-219259.md) | 9 | 39 |
-| [South Dakota State University](SD/south-dakota-state-university-219356.md) | 9 | 47 |
-| [Augustana University](SD/augustana-university-219000.md) | 8 | 20 |
+| [South Dakota State University](SD/south-dakota-state-university-219356.md) | 8 | 47 |
+| [Augustana University](SD/augustana-university-219000.md) | 7 | 20 |
+| [University of South Dakota](SD/university-of-south-dakota-219471.md) | 6 | 30 |
 | [Southeast Technical College](SD/southeast-technical-college-219426.md) | 2 | 6 |
 | [Lake Area Technical College](SD/lake-area-technical-college-219143.md) | 1 | 3 |
 | [Mount Marty University](SD/mount-marty-university-219198.md) | 1 | 4 |
 | [Oglala Lakota College](SD/oglala-lakota-college-219277.md) | 1 | 1 |
-| [South Dakota School of Mines and Technology](SD/south-dakota-school-of-mines-and-technology-219347.md) | 1 | 6 |
 | [Western Dakota Technical College](SD/western-dakota-technical-college-219480.md) | 1 | 1 |
 | [Black Hills State University](SD/black-hills-state-university-219046.md) | 0 | 1 |
 | [Dakota State University](SD/dakota-state-university-219082.md) | 0 | 11 |
 | [Institute of Lutheran Theology](SD/institute-of-lutheran-theology-493363.md) | 0 | 1 |
+| [South Dakota School of Mines and Technology](SD/south-dakota-school-of-mines-and-technology-219347.md) | 0 | 6 |
 
 ## TN
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [University of Memphis](TN/university-of-memphis-220862.md) | 529 | 55 |
+| [University of Memphis](TN/university-of-memphis-220862.md) | 527 | 55 |
 | [Tennessee Technological University](TN/tennessee-technological-university-221847.md) | 17 | 725 |
 | [The University of Tennessee-Knoxville](TN/university-of-tennessee-knoxville-221759.md) | 17 | 54 |
 | [The University of Tennessee-Chattanooga](TN/university-of-tennessee-chattanooga-221740.md) | 16 | 28 |
@@ -2128,7 +2128,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Southwest Tennessee Community College](TN/southwest-tennessee-community-college-221485.md) | 6 | 45 |
 | [Belmont University](TN/belmont-university-219709.md) | 5 | 18 |
 | [Bryan College-Dayton](TN/bryan-college-dayton-219790.md) | 4 | 12 |
-| [Rhodes College](TN/rhodes-college-221351.md) | 4 | 14 |
 | [Austin Peay State University](TN/austin-peay-state-university-219602.md) | 3 | 25 |
 | [Freed-Hardeman University](TN/freed-hardeman-university-220215.md) | 3 | 84 |
 | [King University](TN/king-university-220516.md) | 3 | 14 |
@@ -2137,13 +2136,12 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Tennessee Wesleyan University](TN/tennessee-wesleyan-university-221731.md) | 3 | 5 |
 | [The University of Tennessee-Martin](TN/university-of-tennessee-martin-221768.md) | 3 | 389 |
 | [Tusculum University](TN/tusculum-university-221953.md) | 3 | 9 |
-| [Vanderbilt University](TN/vanderbilt-university-221999.md) | 3 | 9 |
 | [Lipscomb University](TN/lipscomb-university-219976.md) | 2 | 13 |
 | [Northeast State Community College](TN/northeast-state-community-college-221908.md) | 2 | 1 |
+| [Rhodes College](TN/rhodes-college-221351.md) | 2 | 14 |
 | [Carson-Newman University](TN/carson-newman-university-219806.md) | 1 | 21 |
 | [Dyersburg State Community College](TN/dyersburg-state-community-college-220057.md) | 1 | 1 |
 | [Fisk University](TN/fisk-university-220181.md) | 1 | 3 |
-| [Jackson State Community College](TN/jackson-state-community-college-220400.md) | 1 | 2 |
 | [Johnson University](TN/johnson-university-220473.md) | 1 | 5 |
 | [Lee University](TN/lee-university-220613.md) | 1 | 9 |
 | [Lincoln Memorial University](TN/lincoln-memorial-university-220631.md) | 1 | 3 |
@@ -2151,11 +2149,12 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Nashville State Community College](TN/nashville-state-community-college-221184.md) | 1 | 0 |
 | [The University of Tennessee Health Science Center](TN/university-of-tennessee-health-science-center-487010.md) | 1 | 11 |
 | [Trevecca Nazarene University](TN/trevecca-nazarene-university-221892.md) | 1 | 0 |
-| [Union University](TN/union-university-221971.md) | 1 | 4 |
+| [Vanderbilt University](TN/vanderbilt-university-221999.md) | 1 | 9 |
 | [Welch College](TN/welch-college-220206.md) | 1 | 6 |
 | [Baptist Health Sciences University](TN/baptist-health-sciences-university-219639.md) | 0 | 25 |
 | [Bethel University](TN/bethel-university-219718.md) | 0 | 3 |
 | [Christian Brothers University](TN/christian-brothers-university-219833.md) | 0 | 0 |
+| [Jackson State Community College](TN/jackson-state-community-college-220400.md) | 0 | 2 |
 | [Le Moyne-Owen College](TN/le-moyne-owen-college-220604.md) | 0 | 2 |
 | [Nossi College of Art and Design](TN/nossi-college-of-art-and-design-368452.md) | 0 | 2 |
 | [Pentecostal Theological Seminary](TN/pentecostal-theological-seminary-219842.md) | 0 | 9 |
@@ -2176,6 +2175,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Tennessee College of Applied Technology-Shelbyville](TN/tennessee-college-of-applied-technology-shelbyville-221494.md) | 0 | 4 |
 | [Tennessee College of Applied Technology-Upper Cumberland](TN/tennessee-college-of-applied-technology-upper-cumberland-221591.md) | 0 | 2 |
 | [The University of Tennessee System Office](TN/university-of-tennessee-system-office-492263.md) | 0 | 2 |
+| [Union University](TN/union-university-221971.md) | 0 | 4 |
 | [Visible Music College](TN/visible-music-college-449764.md) | 0 | 1 |
 | [Volunteer State Community College](TN/volunteer-state-community-college-222053.md) | 0 | 1 |
 | [Walters State Community College](TN/walters-state-community-college-222062.md) | 0 | 1 |
@@ -2185,48 +2185,45 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Sam Houston State University](TX/sam-houston-state-university-227881.md) | 742 | 2 |
+| [Sam Houston State University](TX/sam-houston-state-university-227881.md) | 739 | 2 |
 | [Texas Woman's University](TX/texas-woman-s-university-229179.md) | 615 | 9 |
 | [South Plains College](TX/south-plains-college-228158.md) | 347 | 6 |
 | [Tyler Junior College](TX/tyler-junior-college-229355.md) | 318 | 4 |
-| [The University of Texas at San Antonio](TX/university-of-texas-at-san-antonio-229027.md) | 219 | 3 |
-| [Paris Junior College](TX/paris-junior-college-227401.md) | 180 | 2 |
+| [The University of Texas at San Antonio](TX/university-of-texas-at-san-antonio-229027.md) | 214 | 3 |
 | [Vernon College](TX/vernon-college-229504.md) | 145 | 0 |
 | [The University of Texas Medical Branch at Galveston](TX/university-of-texas-medical-branch-at-galveston-228653.md) | 53 | 32 |
-| [The University of Texas at Austin](TX/university-of-texas-at-austin-228778.md) | 51 | 1,272 |
-| [University of Houston-Victoria](TX/university-of-houston-victoria-225502.md) | 49 | 5 |
+| [The University of Texas at Austin](TX/university-of-texas-at-austin-228778.md) | 40 | 1,272 |
 | [Wayland Baptist University](TX/wayland-baptist-university-229780.md) | 31 | 8 |
-| [Alvin Community College](TX/alvin-community-college-222567.md) | 30 | 4 |
+| [Alvin Community College](TX/alvin-community-college-222567.md) | 29 | 4 |
 | [Baylor University](TX/baylor-university-223232.md) | 13 | 31 |
 | [University of St Thomas](TX/university-of-st-thomas-227863.md) | 11 | 0 |
 | [Southwestern University](TX/southwestern-university-228343.md) | 10 | 33 |
-| [University of Dallas](TX/university-of-dallas-224323.md) | 10 | 7 |
-| [University of North Texas](TX/university-of-north-texas-227216.md) | 10 | 28 |
-| [University of Houston-Downtown](TX/university-of-houston-downtown-225432.md) | 9 | 39 |
+| [University of North Texas](TX/university-of-north-texas-227216.md) | 9 | 28 |
 | [Midland College](TX/midland-college-226806.md) | 8 | 32 |
+| [University of Dallas](TX/university-of-dallas-224323.md) | 8 | 7 |
+| [University of Houston-Downtown](TX/university-of-houston-downtown-225432.md) | 8 | 39 |
 | [Lamar University](TX/lamar-university-226091.md) | 7 | 1 |
 | [Texas Christian University](TX/texas-christian-university-228875.md) | 6 | 11 |
-| [Texas Tech University](TX/texas-tech-university-229115.md) | 6 | 21 |
 | [LeTourneau University](TX/letourneau-university-226231.md) | 5 | 19 |
 | [South Texas College](TX/south-texas-college-409315.md) | 5 | 39 |
 | [Texas State University](TX/texas-state-university-228459.md) | 5 | 147 |
 | [The Southwestern Baptist Theological Seminary](TX/southwestern-baptist-theological-seminary-494603.md) | 5 | 7 |
-| [The University of Texas Rio Grande Valley](TX/university-of-texas-rio-grande-valley-227368.md) | 5 | 3 |
-| [Abilene Christian University](TX/abilene-christian-university-222178.md) | 4 | 25 |
 | [Dallas Baptist University](TX/dallas-baptist-university-224226.md) | 4 | 34 |
-| [Texas A&M University-College Station](TX/texas-a-and-m-university-college-station-228723.md) | 4 | 38 |
 | [Texas A&M University-Kingsville](TX/texas-a-and-m-university-kingsville-228705.md) | 4 | 2 |
+| [Texas Tech University](TX/texas-tech-university-229115.md) | 4 | 21 |
 | [The University of Texas at Arlington](TX/university-of-texas-at-arlington-228769.md) | 4 | 649 |
 | [The University of Texas at Tyler](TX/university-of-texas-at-tyler-228802.md) | 4 | 2 |
-| [The University of Texas Permian Basin](TX/university-of-texas-permian-basin-229018.md) | 4 | 13 |
 | [Austin College](TX/austin-college-222983.md) | 3 | 5 |
 | [Dallas Theological Seminary](TX/dallas-theological-seminary-224305.md) | 3 | 33 |
 | [East Texas A&M University](TX/east-texas-a-and-m-university-224554.md) | 3 | 1 |
 | [McLennan Community College](TX/mclennan-community-college-226578.md) | 3 | 6 |
 | [Southern Methodist University](TX/southern-methodist-university-228246.md) | 3 | 7 |
 | [Texas A & M University-Corpus Christi](TX/texas-a-and-m-university-corpus-christi-224147.md) | 3 | 0 |
+| [Texas A&M University-College Station](TX/texas-a-and-m-university-college-station-228723.md) | 3 | 38 |
 | [The University of Texas at El Paso](TX/university-of-texas-at-el-paso-228796.md) | 3 | 6 |
+| [The University of Texas Permian Basin](TX/university-of-texas-permian-basin-229018.md) | 3 | 13 |
 | [University of Houston](TX/university-of-houston-225511.md) | 3 | 23 |
+| [Abilene Christian University](TX/abilene-christian-university-222178.md) | 2 | 25 |
 | [Huston-Tillotson University](TX/huston-tillotson-university-225575.md) | 2 | 2 |
 | [Lee College](TX/lee-college-226204.md) | 2 | 419 |
 | [Midwestern State University](TX/midwestern-state-university-226833.md) | 2 | 2 |
@@ -2235,6 +2232,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [St. Mary's University](TX/st-mary-s-university-228149.md) | 2 | 32 |
 | [Tarleton State University](TX/tarleton-state-university-228529.md) | 2 | 509 |
 | [Texas Lutheran University](TX/texas-lutheran-university-228981.md) | 2 | 6 |
+| [The University of Texas Rio Grande Valley](TX/university-of-texas-rio-grande-valley-227368.md) | 2 | 3 |
 | [University of Houston-System Administration](TX/university-of-houston-system-administration-229407.md) | 2 | 1 |
 | [Angelo State University](TX/angelo-state-university-222831.md) | 1 | 385 |
 | [Coastal Bend College](TX/coastal-bend-college-223320.md) | 1 | 2 |
@@ -2253,10 +2251,10 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Panola College](TX/panola-college-227386.md) | 1 | 1 |
 | [Ranger College](TX/ranger-college-227687.md) | 1 | 0 |
 | [San Jacinto Community College](TX/san-jacinto-community-college-227979.md) | 1 | 2 |
-| [Southwestern Adventist University](TX/southwestern-adventist-university-228468.md) | 1 | 18 |
 | [Texarkana College](TX/texarkana-college-228699.md) | 1 | 2 |
 | [Texas State Technical College](TX/texas-state-technical-college-487320.md) | 1 | 1 |
 | [University of Houston-Clear Lake](TX/university-of-houston-clear-lake-225414.md) | 1 | 7 |
+| [University of Houston-Victoria](TX/university-of-houston-victoria-225502.md) | 1 | 5 |
 | [University of the Incarnate Word](TX/university-of-the-incarnate-word-225627.md) | 1 | 19 |
 | [Amarillo College](TX/amarillo-college-222576.md) | 0 | 3 |
 | [Angelina College](TX/angelina-college-222822.md) | 0 | 8 |
@@ -2282,9 +2280,11 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Navarro College](TX/navarro-college-227146.md) | 0 | 6 |
 | [North Central Texas College](TX/north-central-texas-college-224110.md) | 0 | 269 |
 | [Northeast Texas Community College](TX/northeast-texas-community-college-227225.md) | 0 | 2 |
+| [Paris Junior College](TX/paris-junior-college-227401.md) | 0 | 2 |
 | [Parker University](TX/parker-university-243823.md) | 0 | 7 |
 | [Prairie View A & M University](TX/prairie-view-a-and-m-university-227526.md) | 0 | 6 |
 | [Schreiner University](TX/schreiner-university-228042.md) | 0 | 12 |
+| [Southwestern Adventist University](TX/southwestern-adventist-university-228468.md) | 0 | 18 |
 | [Southwestern Christian College](TX/southwestern-christian-college-228486.md) | 0 | 1 |
 | [Stephen F Austin State University](TX/stephen-f-austin-state-university-228431.md) | 0 | 9 |
 | [Sul Ross State University](TX/sul-ross-state-university-228501.md) | 0 | 41 |
@@ -2310,11 +2310,11 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Southern Utah University](UT/southern-utah-university-230603.md) | 210 | 222 |
-| [University of Utah](UT/university-of-utah-230764.md) | 20 | 40 |
+| [Southern Utah University](UT/southern-utah-university-230603.md) | 209 | 222 |
 | [Rocky Mountain University of Health Professions](UT/rocky-mountain-university-of-health-professions-475495.md) | 15 | 12 |
+| [University of Utah](UT/university-of-utah-230764.md) | 14 | 40 |
 | [Brigham Young University](UT/brigham-young-university-230038.md) | 12 | 37 |
-| [Midwives College of Utah](UT/midwives-college-of-utah-480985.md) | 11 | 4 |
+| [Midwives College of Utah](UT/midwives-college-of-utah-480985.md) | 10 | 4 |
 | [Utah State University](UT/utah-state-university-230728.md) | 8 | 156 |
 | [Bridgerland Technical College](UT/bridgerland-technical-college-230010.md) | 2 | 7 |
 | [Salt Lake Community College](UT/salt-lake-community-college-230746.md) | 2 | 3 |
@@ -2332,32 +2332,29 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | --- | ---: | ---: |
 | [Radford University](VA/radford-university-233277.md) | 453 | 11 |
 | [Eastern Virginia Medical School](VA/eastern-virginia-medical-school-231970.md) | 102 | 8 |
-| [Virginia Polytechnic Institute and State University](VA/virginia-polytechnic-institute-and-state-university-233921.md) | 101 | 200 |
-| [James Madison University](VA/james-madison-university-232423.md) | 28 | 659 |
+| [Virginia Polytechnic Institute and State University](VA/virginia-polytechnic-institute-and-state-university-233921.md) | 100 | 200 |
+| [James Madison University](VA/james-madison-university-232423.md) | 21 | 659 |
 | [George Mason University](VA/george-mason-university-232186.md) | 10 | 204 |
 | [Virginia Commonwealth University](VA/virginia-commonwealth-university-234030.md) | 10 | 161 |
 | [Old Dominion University](VA/old-dominion-university-232982.md) | 9 | 73 |
 | [Bluefield University](VA/bluefield-university-231554.md) | 7 | 31 |
 | [Liberty University](VA/liberty-university-232557.md) | 5 | 30 |
-| [Eastern Mennonite University](VA/eastern-mennonite-university-232043.md) | 4 | 6 |
 | [Edward Via College of Osteopathic Medicine](VA/edward-via-college-of-osteopathic-medicine-442806.md) | 4 | 6 |
 | [Bridgewater College](VA/bridgewater-college-231581.md) | 3 | 3 |
+| [Eastern Mennonite University](VA/eastern-mennonite-university-232043.md) | 3 | 6 |
 | [Emory & Henry University](VA/emory-and-henry-university-232025.md) | 3 | 6 |
 | [Hampton University](VA/hampton-university-232265.md) | 3 | 1 |
-| [William & Mary](VA/william-and-mary-231624.md) | 3 | 24 |
 | [Marymount University](VA/marymount-university-232706.md) | 2 | 5 |
 | [Regent University](VA/regent-university-231651.md) | 2 | 37 |
 | [Shenandoah University](VA/shenandoah-university-233541.md) | 2 | 2 |
 | [Sweet Briar College](VA/sweet-briar-college-233718.md) | 2 | 7 |
 | [Union Presbyterian Seminary](VA/union-presbyterian-seminary-233842.md) | 2 | 0 |
-| [University of Virginia-Main Campus](VA/university-of-virginia-main-campus-234076.md) | 2 | 65 |
-| [Washington and Lee University](VA/washington-and-lee-university-234207.md) | 2 | 4 |
 | [Averett University](VA/averett-university-231420.md) | 1 | 42 |
 | [Brightpoint Community College](VA/brightpoint-community-college-232450.md) | 1 | 0 |
-| [Hollins University](VA/hollins-university-232308.md) | 1 | 3 |
 | [Norfolk State University](VA/norfolk-state-university-232937.md) | 1 | 3 |
-| [Patrick Henry College](VA/patrick-henry-college-451927.md) | 1 | 15 |
 | [Randolph-Macon College](VA/randolph-macon-college-233295.md) | 1 | 17 |
+| [University of Virginia-Main Campus](VA/university-of-virginia-main-campus-234076.md) | 1 | 65 |
+| [William & Mary](VA/william-and-mary-231624.md) | 1 | 24 |
 | [Agora University](VA/agora-university-498915.md) | 0 | 2 |
 | [Appalachian School of Law](VA/appalachian-school-of-law-432348.md) | 0 | 0 |
 | [Bon Secours Memorial College of Nursing](VA/bon-secours-memorial-college-of-nursing-233356.md) | 0 | 3 |
@@ -2369,11 +2366,13 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [ECPI University](VA/ecpi-university-248934.md) | 0 | 4 |
 | [Germanna Community College](VA/germanna-community-college-232195.md) | 0 | 1 |
 | [Hampden-Sydney College](VA/hampden-sydney-college-232256.md) | 0 | 7 |
+| [Hollins University](VA/hollins-university-232308.md) | 0 | 3 |
 | [Longwood University](VA/longwood-university-232566.md) | 0 | 22 |
 | [Mary Baldwin University](VA/mary-baldwin-university-232672.md) | 0 | 5 |
 | [Mountain Gateway Community College](VA/mountain-gateway-community-college-231873.md) | 0 | 8 |
 | [Northern Virginia Community College](VA/northern-virginia-community-college-232946.md) | 0 | 2 |
 | [Patrick & Henry Community College](VA/patrick-and-henry-community-college-233019.md) | 0 | 2 |
+| [Patrick Henry College](VA/patrick-henry-college-451927.md) | 0 | 15 |
 | [Paul D Camp Community College](VA/paul-d-camp-community-college-233037.md) | 0 | 3 |
 | [Randolph College](VA/randolph-college-233301.md) | 0 | 1 |
 | [Roanoke College](VA/roanoke-college-233426.md) | 0 | 5 |
@@ -2391,6 +2390,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Virginia University of Lynchburg](VA/virginia-university-of-lynchburg-234137.md) | 0 | 1 |
 | [Virginia Wesleyan University](VA/virginia-wesleyan-university-234173.md) | 0 | 10 |
 | [Virginia Western Community College](VA/virginia-western-community-college-233949.md) | 0 | 0 |
+| [Washington and Lee University](VA/washington-and-lee-university-234207.md) | 0 | 4 |
 | [Wytheville Community College](VA/wytheville-community-college-234377.md) | 0 | 4 |
 
 ## VI
@@ -2403,7 +2403,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Norwich University](VT/norwich-university-230995.md) | 7 | 39 |
+| [Norwich University](VT/norwich-university-230995.md) | 6 | 39 |
 | [University of Vermont](VT/university-of-vermont-231174.md) | 4 | 23 |
 | [Champlain College](VT/champlain-college-230852.md) | 2 | 35 |
 | [Saint Michael's College](VT/saint-michael-s-college-231059.md) | 2 | 5 |
@@ -2420,15 +2420,15 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | --- | ---: | ---: |
 | [Washington State University](WA/washington-state-university-236939.md) | 20 | 51 |
 | [Wenatchee Valley College](WA/wenatchee-valley-college-236975.md) | 18 | 0 |
-| [Pacific Lutheran University](WA/pacific-lutheran-university-236230.md) | 13 | 23 |
+| [Pacific Lutheran University](WA/pacific-lutheran-university-236230.md) | 8 | 23 |
 | [City University of Seattle](WA/city-university-of-seattle-234915.md) | 7 | 2 |
 | [Northwest School of Wooden Boat Building](WA/northwest-school-of-wooden-boat-building-458140.md) | 7 | 9 |
-| [University of Puget Sound](WA/university-of-puget-sound-236328.md) | 6 | 13 |
 | [Whitman College](WA/whitman-college-237057.md) | 4 | 4 |
 | [Central Washington University](WA/central-washington-university-234827.md) | 3 | 9 |
 | [South Seattle College](WA/south-seattle-college-236504.md) | 3 | 4 |
 | [Green River College](WA/green-river-college-235343.md) | 2 | 0 |
 | [Saint Martin's University](WA/saint-martin-s-university-236452.md) | 2 | 15 |
+| [University of Puget Sound](WA/university-of-puget-sound-236328.md) | 2 | 13 |
 | [University of Washington-Seattle Campus](WA/university-of-washington-seattle-campus-236948.md) | 2 | 6 |
 | [University of Washington-Tacoma Campus](WA/university-of-washington-tacoma-campus-377564.md) | 2 | 6 |
 | [Walla Walla University](WA/walla-walla-university-236896.md) | 2 | 7 |
@@ -2467,25 +2467,25 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [University of Wisconsin-Milwaukee](WI/university-of-wisconsin-milwaukee-240453.md) | 1,066 | 19 |
-| [University of Wisconsin-Platteville](WI/university-of-wisconsin-platteville-240462.md) | 562 | 6 |
-| [University of Wisconsin-Madison](WI/university-of-wisconsin-madison-240444.md) | 423 | 67 |
-| [University of Wisconsin-River Falls](WI/university-of-wisconsin-river-falls-240471.md) | 384 | 0 |
+| [University of Wisconsin-Milwaukee](WI/university-of-wisconsin-milwaukee-240453.md) | 1,056 | 19 |
+| [University of Wisconsin-Platteville](WI/university-of-wisconsin-platteville-240462.md) | 561 | 6 |
+| [University of Wisconsin-Madison](WI/university-of-wisconsin-madison-240444.md) | 418 | 67 |
+| [University of Wisconsin-River Falls](WI/university-of-wisconsin-river-falls-240471.md) | 383 | 0 |
 | [Waukesha County Technical College](WI/waukesha-county-technical-college-240125.md) | 77 | 0 |
 | [University of Wisconsin-Superior](WI/university-of-wisconsin-superior-240426.md) | 62 | 19 |
 | [Western Technical College](WI/western-technical-college-240170.md) | 45 | 25 |
-| [Concordia University-Wisconsin](WI/concordia-university-wisconsin-238616.md) | 26 | 39 |
-| [Carthage College](WI/carthage-college-238476.md) | 21 | 19 |
+| [Concordia University-Wisconsin](WI/concordia-university-wisconsin-238616.md) | 25 | 39 |
+| [Carthage College](WI/carthage-college-238476.md) | 20 | 19 |
 | [Marquette University](WI/marquette-university-239105.md) | 15 | 16 |
 | [University of Wisconsin-Green Bay](WI/university-of-wisconsin-green-bay-240277.md) | 6 | 18 |
-| [University of Wisconsin-Stevens Point](WI/university-of-wisconsin-stevens-point-240480.md) | 5 | 7 |
 | [Edgewood College](WI/edgewood-college-238661.md) | 4 | 4 |
-| [Lawrence University](WI/lawrence-university-239017.md) | 4 | 9 |
 | [Saint Norbert College](WI/saint-norbert-college-239716.md) | 4 | 7 |
-| [University of Wisconsin-La Crosse](WI/university-of-wisconsin-la-crosse-240329.md) | 4 | 33 |
 | [University of Wisconsin-Stout](WI/university-of-wisconsin-stout-240417.md) | 4 | 0 |
+| [Lawrence University](WI/lawrence-university-239017.md) | 3 | 9 |
 | [Mid-State Technical College](WI/mid-state-technical-college-239220.md) | 3 | 22 |
 | [Milwaukee School of Engineering](WI/milwaukee-school-of-engineering-239318.md) | 3 | 24 |
+| [University of Wisconsin-La Crosse](WI/university-of-wisconsin-la-crosse-240329.md) | 3 | 33 |
+| [University of Wisconsin-Stevens Point](WI/university-of-wisconsin-stevens-point-240480.md) | 3 | 7 |
 | [Milwaukee Area Technical College](WI/milwaukee-area-technical-college-239248.md) | 2 | 6 |
 | [Mount Mary University](WI/mount-mary-university-239390.md) | 2 | 5 |
 | [University of Wisconsin-Eau Claire](WI/university-of-wisconsin-eau-claire-240268.md) | 2 | 0 |
@@ -2529,12 +2529,12 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Pierpont Community and Technical College](WV/pierpont-community-and-technical-college-443492.md) | 1 | 2 |
 | [Shepherd University](WV/shepherd-university-237792.md) | 1 | 10 |
 | [University of Charleston](WV/university-of-charleston-237312.md) | 1 | 0 |
-| [West Liberty University](WV/west-liberty-university-237932.md) | 1 | 3 |
 | [West Virginia School of Osteopathic Medicine](WV/west-virginia-school-of-osteopathic-medicine-237880.md) | 1 | 3 |
 | [West Virginia University](WV/west-virginia-university-238032.md) | 1 | 6 |
 | [West Virginia Wesleyan College](WV/west-virginia-wesleyan-college-237969.md) | 1 | 3 |
 | [Bluefield State University](WV/bluefield-state-university-237215.md) | 0 | 3 |
 | [Davis & Elkins College](WV/davis-and-elkins-college-237358.md) | 0 | 6 |
+| [West Liberty University](WV/west-liberty-university-237932.md) | 0 | 3 |
 | [West Virginia State University](WV/west-virginia-state-university-237899.md) | 0 | 3 |
 
 ## WY

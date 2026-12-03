@@ -1,12 +1,11 @@
 # Central Piedmont Community College scholarships
 
-Charlotte, NC · 32 open · 6 with no date listed · 212 closed (not shown)
+Charlotte, NC · 31 open · 6 with no date listed · 213 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/central-piedmont-community-college-198260)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [ANSWER Scholarship](https://answerscholarship.org/) | $5,500 | Dec 1, 2026 |
 | [Bill & Jane Disher Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11143) |  | Jan 31, 2027 |
 | [Bob L. Moss Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11398) |  | Jan 31, 2027 |
 | [Charlotte Douglas International Airport Opportunity Scholarship](https://cpcc.academicworks.com/opportunities/11688) | $10,000 | Jan 31, 2027 |

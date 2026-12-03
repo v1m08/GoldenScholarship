@@ -1,12 +1,11 @@
 # Grand Valley State University scholarships
 
-Allendale, MI · 3 open · 7 with no date listed · 0 closed (not shown)
+Allendale, MI · 2 open · 7 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/grand-valley-state-university-170082)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [GV Meridian Scholarship](https://www.gvsu.edu/admissions/new-student-merit-scholarships-19) | $6,000 | Dec 1, 2026 |
 | [Laker Lane Scholarship](https://www.gvsu.edu/financialaid/incoming-freshman-merit-scholarships-2027-2028-269.htm) |  | Mar 1, 2027 |
 | [Phi Theta Kappa Transfer Scholarship](https://www.gvsu.edu/financialaid/incoming-transfer-merit-scholarships-2027-2028-270.htm) | $1,200 | Jul 1, 2027 |
 | [Early Awareness Scholarship](https://www.gvsu.edu/financialaid/incoming-freshman-merit-scholarships-2027-2028-269.htm) |  | not listed |

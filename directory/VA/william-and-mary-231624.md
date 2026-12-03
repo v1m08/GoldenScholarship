@@ -1,13 +1,11 @@
 # William & Mary scholarships
 
-Williamsburg, VA · 3 open · 24 with no date listed · 0 closed (not shown)
+Williamsburg, VA · 1 open · 24 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/william-and-mary-231624)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Lapidus-OI Predoctoral Fellowship](https://oieahc.wm.edu/fellowships/predoctoral/lapidus-oi-predoctoral-fellowships/) | $1,000 | Dec 1, 2026 |
-| [OI-Fort Ticonderoga Short-Term Visiting Fellowships](https://oieahc.wm.edu/fellowships/predoctoral/omohundro-institute-fort-ticonderoga-short-term-visiting-fellowships/) | $2,500 | Dec 1, 2026 |
 | [Lemon Legal Scholars Program](https://law.wm.edu/admissions/jdprograms/cost/scholarships/lemon-legal-scholars-program/) |  | Apr 1, 2027 |
 | [1693 Scholars Program](https://www.wm.edu/admission/financialaid/types/scholarships/merit/) | $5,000 | not listed |
 | [Anna Belle Koenig Nimmo Scholarship](https://www.wm.edu/as/music/students/scholarships/) |  | not listed |

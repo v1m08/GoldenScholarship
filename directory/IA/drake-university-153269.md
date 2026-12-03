@@ -1,13 +1,11 @@
 # Drake University scholarships
 
-Des Moines, IA · 10 open · 41 with no date listed · 0 closed (not shown)
+Des Moines, IA · 8 open · 41 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/drake-university-153269)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Drake University National Alumni Scholarships](https://www.drake.edu/admission/first-yearstudents/costsfinancialaid/scholarships/nationalalumni/) | $10,000 | Dec 1, 2026 |
-| [National Alumni Scholarship](https://www.drake.edu/admission-aid/financial-aid/scholarships/nas) | $10,000 | Dec 1, 2026 |
 | [School of Education Scholarships](https://www.drake.edu/admission-aid/financial-aid/scholarships/soe-scholarships) | $27,000 | Jan 21, 2027 |
 | [School of Journalism & Mass Communication Scholarships](https://www.drake.edu/admission-aid/financial-aid/scholarships/sjmc-scholarships) | $500 | Jan 21, 2027 |
 | [Zimpleman College of Business Scholarships](https://www.drake.edu/admission-aid/financial-aid/scholarships/zimpleman-scholarships) | $5,000 | Jan 21, 2027 |

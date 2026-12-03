@@ -1,12 +1,11 @@
 # Delta College scholarships
 
-University Center, MI · 1 open · 12 with no date listed · 0 closed (not shown)
+University Center, MI · 0 open · 12 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/delta-college-169521)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [President's Honors Scholarship](https://delta.academicworks.com/opportunities/12459) | $5,000 | Dec 1, 2026 |
 | [Cosby H. Watson Memorial Scholarship in Nursing](https://www.saginawfoundation.org/cosby-h-watson-memorial-scholarship-in-nursing/) |  | not listed |
 | [Delta College Business Division Scholarship Endowment](https://www.delta.edu/foundation/establish-scholarship.html) |  | not listed |
 | [Edward A. and Kathleen M. Lunt Scholarship Endowment](https://www.delta.edu/foundation/establish-scholarship.html) |  | not listed |

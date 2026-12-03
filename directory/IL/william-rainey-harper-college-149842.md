@@ -1,12 +1,11 @@
 # William Rainey Harper College scholarships
 
-Palatine, IL · 3 open · 21 with no date listed · 2 closed (not shown)
+Palatine, IL · 2 open · 21 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/william-rainey-harper-college-149842)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [S-STEM Scholarship](https://www.harpercollege.edu/registration/financialaid/scholarships/) |  | Dec 1, 2026 |
 | [James F. & Valerie D. Arnesen Biology Endowment Scholarship](https://harpercollege.academicworks.com/opportunities/27457) |  | Jan 10, 2027 |
 | [Environmental Biology Endowed Scholarship Fund](https://harpercollege.academicworks.com/opportunities/27634) | $800 | Nov 10, 2027 |
 | [Carol A. Zack Memorial Fine Arts Scholarship](https://harpercollege.academicworks.com/opportunities/27435) | $1,045 | not listed |

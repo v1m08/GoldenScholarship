@@ -1,12 +1,11 @@
 # North Carolina State University at Raleigh scholarships
 
-Raleigh, NC · 483 open · 46 with no date listed · 1 closed (not shown)
+Raleigh, NC · 482 open · 46 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/north-carolina-state-university-at-raleigh-199193)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Goodnight Scholarships](https://goodnight.ncsu.edu/first-year/) | $25,000 | Dec 1, 2026 |
 | [W. Duke Kimbrell Scholarship](https://textiles.ncsu.edu/scholarships/scholarship-types/) | $22,500 | Jan 31, 2027 |
 | [Internal scholarship opportunities for incoming, current and transfer students](https://ced.ncsu.edu/undergraduate/scholarships-and-financial-aid/internal-scholarship-opportunities/) | $10,000 | Feb 15, 2027 |
 | [Robert J. Fenton Memorial Scholarship](https://ced.ncsu.edu/undergraduate/scholarships-and-financial-aid/) |  | Feb 15, 2027 |

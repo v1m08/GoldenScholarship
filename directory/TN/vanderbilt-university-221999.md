@@ -1,13 +1,11 @@
 # Vanderbilt University scholarships
 
-Nashville, TN · 3 open · 9 with no date listed · 1 closed (not shown)
+Nashville, TN · 1 open · 9 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/vanderbilt-university-221999)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Cornelius Vanderbilt Scholarship Program](https://www.vanderbilt.edu/scholarships/signature/) |  | Dec 1, 2026 |
-| [Ingram Scholarship](https://www.vanderbilt.edu/scholarships/ingram/) |  | Dec 1, 2026 |
 | Austin L and Nell S Venable Educational Scholarship |  | Jan 1, 2027 |
 | [Blair Ovation Award](https://admissions.vanderbilt.edu/affordability/) | $6,000 | not listed |
 | [Cornelius Vanderbilt Scholars](https://www.vanderbilt.edu/scholarships/) |  | not listed |

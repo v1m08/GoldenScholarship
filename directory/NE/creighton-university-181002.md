@@ -1,12 +1,11 @@
 # Creighton University scholarships
 
-Omaha, NE · 4 open · 13 with no date listed · 2 closed (not shown)
+Omaha, NE · 3 open · 13 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/creighton-university-181002)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Next Generation Leaders Scholarship](https://www.creighton.edu/cost-aid/types-aid/scholarships) |  | Dec 1, 2026 |
 | [Grace Keenan Scholarship](https://www.creighton.edu/arts-sciences/fineandperformingarts/scholarships) | $4,000 | Jan 10, 2027 |
 | [G. Robert Muchemore Foundation Undergraduate Scholarship](https://www.creighton.edu/cost-aid/types-aid/scholarships) | $40,000 | Mar 1, 2027 |
 | [Native American Merit Scholarship](https://www.creighton.edu/cost-aid/types-aid/scholarships) | $32,000 | Mar 1, 2027 |

@@ -1,12 +1,11 @@
 # Northern Illinois University scholarships
 
-Dekalb, IL · 310 open · 7 with no date listed · 1 closed (not shown)
+Dekalb, IL · 309 open · 7 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/northern-illinois-university-147703)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [CHHS Student Ambassador](https://niu.academicworks.com/opportunities/28379) | $1,500 | Dec 1, 2026 |
 | [1964 Epsilon Phi Scholarship](https://niu.academicworks.com/opportunities/28566) |  | Jan 31, 2027 |
 | [Abe Chait Huskie Pride Scholarship](https://niu.academicworks.com/opportunities/28572) |  | Jan 31, 2027 |
 | [Al Kranz Student Athletic Trainer Scholarship](https://niu.academicworks.com/opportunities/28969) |  | Jan 31, 2027 |

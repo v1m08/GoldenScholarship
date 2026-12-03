@@ -1,12 +1,11 @@
 # Wayne State University scholarships
 
-Detroit, MI · 11 open · 126 with no date listed · 0 closed (not shown)
+Detroit, MI · 10 open · 126 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/wayne-state-university-172644)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Garrett T. Heberlein Endowed Award for Excellence in Teaching for Graduate Students](https://gradschool.wayne.edu/students/funding/scholarships) |  | Dec 1, 2026 |
 | [Damon J. Keith Scholarship](https://law.wayne.edu/admissions/finances/law-funding/keith-scholarship) |  | Mar 15, 2027 |
 | [Anthony Wayne Out-of-State First-year undergraduate Scholarship](https://wayne.edu/scholarships/anthony-wayne) | $9,000 | Apr 1, 2027 |
 | [Detroit Leadership Award](https://wayne.edu/scholarships/detroit-urban) | $5,000 | Apr 1, 2027 |

@@ -1,12 +1,11 @@
 # Baker University scholarships
 
-Baldwin City, KS · 1 open · 11 with no date listed · 0 closed (not shown)
+Baldwin City, KS · 0 open · 11 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/baker-university-154688)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Competitive Scholarships & Prestigious Awards](https://www.bakeru.edu/tuition-aid/scholarships/scholarship-competition-day) |  | Dec 1, 2026 |
 | [Ada Hopkins Lake Endowed Scholarship](https://www.bakeru.edu/tuition-aid/scholarships/scholarship-competition-day) |  | not listed |
 | [Alumni Referral Scholarship](https://www.bakeru.edu/tuition-aid/scholarships) | $1,000 | not listed |
 | [Creative Writing Scholarship](https://www.bakeru.edu/tuition-aid/scholarships) |  | not listed |

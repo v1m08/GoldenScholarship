@@ -1,13 +1,11 @@
 # College of DuPage scholarships
 
-Glen Ellyn, IL · 16 open · 4 with no date listed · 195 closed (not shown)
+Glen Ellyn, IL · 14 open · 4 with no date listed · 197 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/college-of-dupage-144865)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Belushi Endowed Scholarship for Performing Arts](https://cod.academicworks.com/opportunities/7330) |  | Dec 1, 2026 |
-| [BTE Stage Management Scholarship](https://cod.academicworks.com/opportunities/7327) | $500 | Dec 1, 2026 |
 | [Don Dame Memorial Scholarship](https://cod.academicworks.com/opportunities/7349) | $1,000 | Dec 4, 2026 |
 | [West Suburban Irish Horticulture Study Abroad Scholarship](https://cod.academicworks.com/opportunities/7336) | $2,500 | Dec 11, 2026 |
 | [Book Scholarship](https://cod.academicworks.com/opportunities/7347) | $1,000 | Dec 15, 2026 |

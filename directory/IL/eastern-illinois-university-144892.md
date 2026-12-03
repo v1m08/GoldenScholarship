@@ -1,15 +1,11 @@
 # Eastern Illinois University scholarships
 
-Charleston, IL · 592 open · 4 with no date listed · 4 closed (not shown)
+Charleston, IL · 588 open · 4 with no date listed · 8 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/eastern-illinois-university-144892)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [David Coon Memorial Scholarship](https://eiu.academicworks.com/opportunities/20870) |  | Dec 1, 2026 |
-| [Rural King Full-Ride Scholarship](https://eiu.academicworks.com/opportunities/21475) | $2,000 | Dec 1, 2026 |
-| [Rural King Local Scholarship](https://eiu.academicworks.com/opportunities/21473) | $2,000 | Dec 1, 2026 |
-| [Rural King Online Scholarship](https://eiu.academicworks.com/opportunities/21471) | $2,000 | Dec 1, 2026 |
 | [Presidential Scholarship](https://eiu.academicworks.com/opportunities/22344) | $15,000 | Jan 6, 2027 |
 | [Four-Year Cadet Command Scholarships (visit) www.goarmy.com/rotc](https://www.eiu.edu/armyrotc/scholarships.php) |  | Feb 4, 2027 |
 | [Carolyn Cooper Study Abroad Scholarship](https://eiu.academicworks.com/opportunities/21155) |  | Feb 11, 2027 |

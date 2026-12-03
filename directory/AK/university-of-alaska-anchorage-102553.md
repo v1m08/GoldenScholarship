@@ -1,12 +1,11 @@
 # University of Alaska Anchorage scholarships
 
-Anchorage, AK · 2 open · 6 with no date listed · 0 closed (not shown)
+Anchorage, AK · 1 open · 6 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-alaska-anchorage-102553)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Look Twice, Save A Life Scholarship](https://www.uaa.alaska.edu/students/financial-aid/types-of-aid/scholarships/) |  | Dec 1, 2026 |
 | [Credit Union 1 - Bill Countryman Scholarship](https://www.uaa.alaska.edu/students/financial-aid/types-of-aid/scholarships/) |  | Jan 1, 2027 |
 | [Alaska Performance Scholarship (APS)](https://www.uaa.alaska.edu/students/financial-aid/types-of-aid/scholarships/) | $28,000 | not listed |
 | [Alaska Space Grant Program Scholarship](https://www.uaa.alaska.edu/students/financial-aid/types-of-aid/scholarships/) |  | not listed |

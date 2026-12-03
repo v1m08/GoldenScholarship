@@ -1,22 +1,11 @@
 # The University of Texas at Austin scholarships
 
-Austin, TX · 51 open · 1,272 with no date listed · 23 closed (not shown)
+Austin, TX · 40 open · 1,272 with no date listed · 34 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-texas-at-austin-228778)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [COLA: Bologna Summer Program Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |
-| [COLA: Climate Change, Ecosystems, and Human Dynamics Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |
-| [COLA: Exploring the History of American and French Sign Languages Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |
-| [COLA: Language and Culture in Santander Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |
-| [COLA: Multiculturalism in Morocco Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |
-| [COLA: Ottoman State and Society Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |
-| [COLA: Oxford Summer Program Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |
-| [COLA: Politics, Security, and Society in Central and Eastern Europe Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |
-| [COLA: The Presented Past Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |
-| [This award is open to participants in the COLA](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |
-| [This award is open to students participating in the COLA](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 1, 2026 |
 | [Financial award](https://law.utexas.edu/financial-aid/scholarships/mark-t-banner-scholarship-3/) | $10,000 | Dec 6, 2026 |
 | [Mark T. Banner Scholarship](https://law.utexas.edu/financial-aid/scholarships/mark-t-banner-scholarship-3/) | $10,000 | Dec 6, 2026 |
 | [David M. Rosenberg Scholarship for Jewish Studies Majors](https://liberalarts.utexas.edu/scjs/undergraduate-studies/scholarships/majors-minors.html) | $2,000 | Dec 7, 2026 |
