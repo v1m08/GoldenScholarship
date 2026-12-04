@@ -1,12 +1,11 @@
 # Bolivar Technical College scholarships
 
-Bolivar, MO · 12 open · 12 with no date listed · 1 closed (not shown)
+Bolivar, MO · 11 open · 12 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/bolivar-technical-college-490203)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Banyan Scholarship for Clinical Education and Healthcare Professions](https://www.bolivarcollege.edu/scholarships/) | $1,000 | Dec 3, 2026 |
 | [AISES A.T. Anderson Scholarship](https://www.bolivarcollege.edu/scholarships/) | $1,000 | Dec 15, 2026 |
 | [Bolivar Technical College Institutional Scholarship](https://www.bolivarcollege.edu/scholarships/) |  | Jan 11, 2027 |
 | [Nurse Recruiter Nursing Scholarship](https://www.bolivarcollege.edu/scholarships/) |  | Jan 15, 2027 |

@@ -1,12 +1,11 @@
 # University of Massachusetts-Amherst scholarships
 
-Amherst, MA · 180 open · 96 with no date listed · 41 closed (not shown)
+Amherst, MA · 179 open · 96 with no date listed · 42 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-massachusetts-amherst-166629)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Commonwealth Honors College Bloom International Fellows Program](https://umass.academicworks.com/opportunities/28440) | $3,000 | Dec 3, 2026 |
 | [David A. Cole Scholarship](https://umass.academicworks.com/opportunities/28389) |  | Dec 7, 2026 |
 | [Miriam Williford Scholarship](https://umass.academicworks.com/opportunities/28387) |  | Dec 7, 2026 |
 | [University+ Scholarship Application](https://umass.academicworks.com/opportunities/28368) |  | Dec 7, 2026 |

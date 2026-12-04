@@ -1,23 +1,11 @@
 # Carthage College scholarships
 
-Kenosha, WI · 20 open · 19 with no date listed · 3 closed (not shown)
+Kenosha, WI · 8 open · 19 with no date listed · 15 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/carthage-college-238476)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Carthage Alumni Association Scholarships](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/) | $2,000 | Dec 3, 2026 |
-| [Carthage College Business Scholarships](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/business-scholarships/) | $33,000 | Dec 3, 2026 |
-| [Carthage College Fine Art History Scholarships](https://www.carthage.edu/admissions/scholarships/competitive-scholarships/) | $33,000 | Dec 3, 2026 |
-| [Carthage College Kenosha/Racine Scholarship](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/kenosha-racine-scholarships/) | $33,000 | Dec 3, 2026 |
-| [Carthage College Math/Science Scholarships](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/math-science-scholarships/) | $33,000 | Dec 3, 2026 |
-| [Engineering/Computer Science/Game Development Scholarships](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/) | $33,000 | Dec 3, 2026 |
-| [Kenosha Police/Fire Scholarship](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/) |  | Dec 3, 2026 |
-| [Kenosha/Racine Scholarships](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/) |  | Dec 3, 2026 |
-| [Math/Science Scholarships](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/) |  | Dec 3, 2026 |
-| [School of Business and Economics Scholarships](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/) |  | Dec 3, 2026 |
-| [Tarble Family California Scholarships](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/) | $33,000 | Dec 3, 2026 |
-| [Teacher Education Scholarship](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/) |  | Dec 3, 2026 |
 | [Clark Research Fellowship](https://spacegrant.carthage.edu/live/profiles/2010-clark-research-fellowship) | $6,000 | Feb 1, 2027 |
 | [Early FAFSA Filers Award - Carthage College](https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/) | $500 | Feb 1, 2027 |
 | [WSGC Research Fellowship](https://spacegrant.carthage.edu/live/profiles/1998-wsgc-graduate-professional-research-fellowship) | $6,000 | Feb 1, 2027 |

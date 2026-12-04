@@ -1,12 +1,11 @@
 # Edward Via College of Osteopathic Medicine scholarships
 
-Blacksburg, VA · 4 open · 6 with no date listed · 1 closed (not shown)
+Blacksburg, VA · 3 open · 6 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/edward-via-college-of-osteopathic-medicine-442806)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Banyan Next Generation Healers Scholarship](https://www.vcom.edu/admissions/tuition-and-fees/scholarships/banyan-next-generation-healers-scholarship) | $1,000 | Dec 3, 2026 |
 | [Alice W. Rooke Scholarship](https://www.vcom.edu/admissions/tuition-and-fees/scholarships/alice-w-rooke-scholarship) | $5,000 | Jan 31, 2027 |
 | [A. Pat Merryman Endowed Medical Scholarship](https://www.vcom.edu/admissions/tuition-and-fees/scholarships) |  | Mar 15, 2027 |
 | [Alfred A. Grilli, DO Scholarship](https://www.vcom.edu/admissions/tuition-and-fees/scholarships/alfred-grilli-do-scholarship) |  | Mar 15, 2027 |

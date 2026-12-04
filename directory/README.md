@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 47,262 scholarships open now · updated Dec 3, 2026
+2,258 schools · 47,246 scholarships open now · updated Dec 4, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
@@ -219,7 +219,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Southwestern College](CA/southwestern-college-123800.md) | 1 | 0 |
 | [Touro University California](CA/touro-university-california-459736.md) | 1 | 7 |
 | [Touro University Worldwide](CA/touro-university-worldwide-459727.md) | 1 | 4 |
-| [University of California-Berkeley](CA/university-of-california-berkeley-110635.md) | 1 | 34 |
 | [University of California-San Francisco](CA/university-of-california-san-francisco-110699.md) | 1 | 2 |
 | [Alder Graduate School of Education](CA/alder-graduate-school-of-education-495192.md) | 0 | 3 |
 | [Allan Hancock College](CA/allan-hancock-college-108807.md) | 0 | 1 |
@@ -303,6 +302,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Thomas Jefferson School of Law](CA/thomas-jefferson-school-of-law-126049.md) | 0 | 6 |
 | [Trinity Law School](CA/trinity-law-school-123448.md) | 0 | 4 |
 | [University of California College of the Law-San Francisco](CA/university-of-california-college-of-the-law-san-francisco-110398.md) | 0 | 0 |
+| [University of California-Berkeley](CA/university-of-california-berkeley-110635.md) | 0 | 34 |
 | [University of California-Davis](CA/university-of-california-davis-110644.md) | 0 | 275 |
 | [University of California-Irvine](CA/university-of-california-irvine-110653.md) | 0 | 32 |
 | [University of Massachusetts Global](CA/university-of-massachusetts-global-262086.md) | 0 | 9 |
@@ -908,7 +908,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [University of Massachusetts-Amherst](MA/university-of-massachusetts-amherst-166629.md) | 180 | 96 |
+| [University of Massachusetts-Amherst](MA/university-of-massachusetts-amherst-166629.md) | 179 | 96 |
 | [Salem State University](MA/salem-state-university-167729.md) | 131 | 62 |
 | [University of Massachusetts-Dartmouth](MA/university-of-massachusetts-dartmouth-167987.md) | 67 | 257 |
 | [Boston College](MA/boston-college-164924.md) | 12 | 6 |
@@ -1203,7 +1203,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [State Fair Community College](MO/state-fair-community-college-179539.md) | 97 | 0 |
 | [Saint Louis University](MO/saint-louis-university-179159.md) | 15 | 29 |
 | [Concordia Seminary](MO/concordia-seminary-177092.md) | 13 | 8 |
-| [Bolivar Technical College](MO/bolivar-technical-college-490203.md) | 12 | 12 |
+| [Bolivar Technical College](MO/bolivar-technical-college-490203.md) | 11 | 12 |
 | [Midwestern Baptist Theological Seminary](MO/midwestern-baptist-theological-seminary-178208.md) | 11 | 17 |
 | [Washington University in St Louis](MO/washington-university-in-st-louis-179867.md) | 7 | 4 |
 | [Rockhurst University](MO/rockhurst-university-179043.md) | 6 | 9 |
@@ -2339,9 +2339,9 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Old Dominion University](VA/old-dominion-university-232982.md) | 9 | 73 |
 | [Bluefield University](VA/bluefield-university-231554.md) | 7 | 31 |
 | [Liberty University](VA/liberty-university-232557.md) | 5 | 30 |
-| [Edward Via College of Osteopathic Medicine](VA/edward-via-college-of-osteopathic-medicine-442806.md) | 4 | 6 |
 | [Bridgewater College](VA/bridgewater-college-231581.md) | 3 | 3 |
 | [Eastern Mennonite University](VA/eastern-mennonite-university-232043.md) | 3 | 6 |
+| [Edward Via College of Osteopathic Medicine](VA/edward-via-college-of-osteopathic-medicine-442806.md) | 3 | 6 |
 | [Emory & Henry University](VA/emory-and-henry-university-232025.md) | 3 | 6 |
 | [Hampton University](VA/hampton-university-232265.md) | 3 | 1 |
 | [Marymount University](VA/marymount-university-232706.md) | 2 | 5 |
@@ -2475,8 +2475,8 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [University of Wisconsin-Superior](WI/university-of-wisconsin-superior-240426.md) | 62 | 19 |
 | [Western Technical College](WI/western-technical-college-240170.md) | 45 | 25 |
 | [Concordia University-Wisconsin](WI/concordia-university-wisconsin-238616.md) | 25 | 39 |
-| [Carthage College](WI/carthage-college-238476.md) | 20 | 19 |
 | [Marquette University](WI/marquette-university-239105.md) | 15 | 16 |
+| [Carthage College](WI/carthage-college-238476.md) | 8 | 19 |
 | [University of Wisconsin-Green Bay](WI/university-of-wisconsin-green-bay-240277.md) | 6 | 18 |
 | [Edgewood College](WI/edgewood-college-238661.md) | 4 | 4 |
 | [Saint Norbert College](WI/saint-norbert-college-239716.md) | 4 | 7 |

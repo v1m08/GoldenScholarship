@@ -1,6 +1,6 @@
 # Open to students at any school
 
-32,984 scholarships from 11,964 foundations and organizations · 6,576 open with a date · 24,211 with no date listed
+32,984 scholarships from 11,964 foundations and organizations · 6,572 open with a date · 24,211 with no date listed
 
 Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F) to search for yours.
 
@@ -10,10 +10,6 @@ Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [AFS-USA Student Scholarship](https://www.frenchteachers.org/awards-and-grants) | AFS-USA | $7,500 | Dec 3, 2026 |
-| [MDA College Scholarship](https://www.mda.org/scholarship) | Muscular Dystrophy Association | $5,000 | Dec 3, 2026 |
-| [Career and Technical Education Award](https://pointfoundation.org/scholarships/cte) | Point Foundation | $1,500 | Dec 3, 2026 |
-| [Buser Memorial Scholarship](https://www.the-ctf.org/scholarships) | California Department of Transportation | $1,500 | Dec 3, 2026 |
 | [Tim Fleming Memorial Scholarship](https://www.the-ctf.org/scholarships) | California Transportation Foundation | $5,000 | Dec 4, 2026 |
 | [Lilah Tov Overnight Camp Scholarship](https://www.jewishtampa.com/lilahtov) | Tampa Jccfederation Inc |  | Dec 4, 2026 |
 | [ISL Education Lending Scholarship](https://indianhills.edu/payingforcollege/exterior_scholarships.php) | Indian Hills Community College Foundation Inc | $2,500 | Dec 4, 2026 |
