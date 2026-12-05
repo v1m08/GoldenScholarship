@@ -1,48 +1,11 @@
 # Suffolk County Community College scholarships
 
-Selden, NY · 228 open · 4 with no date listed · 0 closed (not shown)
+Selden, NY · 191 open · 4 with no date listed · 37 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/suffolk-county-community-college-366395)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Astor Business Scholarship - Full-Time Students](https://sunysuffolk.academicworks.com/opportunities/7512) | $400 | Dec 4, 2026 |
-| [Astor Business Scholarship - Part-Time Students](https://sunysuffolk.academicworks.com/opportunities/7514) | $200 | Dec 4, 2026 |
-| [Astor Communications and the Arts Scholarship - Full-Time Students](https://sunysuffolk.academicworks.com/opportunities/7480) | $400 | Dec 4, 2026 |
-| [Astor Communications and the Arts Scholarship - Part-Time Students](https://sunysuffolk.academicworks.com/opportunities/7481) | $200 | Dec 4, 2026 |
-| [Astor Computing Scholarship - Full Time](https://sunysuffolk.academicworks.com/opportunities/7290) | $400 | Dec 4, 2026 |
-| [Astor Computing Scholarship - Part Time](https://sunysuffolk.academicworks.com/opportunities/7021) | $200 | Dec 4, 2026 |
-| [Astor Health, Community and Human Services Scholarship - Full-Time Students](https://sunysuffolk.academicworks.com/opportunities/7231) | $400 | Dec 4, 2026 |
-| [Astor Health, Community and Human Services Scholarship - Part-Time Students](https://sunysuffolk.academicworks.com/opportunities/7488) | $200 | Dec 4, 2026 |
-| [Astor Liberal Arts Scholarship - Part-Time Students](https://sunysuffolk.academicworks.com/opportunities/7516) | $200 | Dec 4, 2026 |
-| [Astor Liberal Arts Scholarship- Full-Time Students](https://sunysuffolk.academicworks.com/opportunities/7518) | $400 | Dec 4, 2026 |
-| [Astor Technical, Scientific and Engineering Scholarship - Full-Time Students](https://sunysuffolk.academicworks.com/opportunities/7280) | $400 | Dec 4, 2026 |
-| [Astor Technical, Scientific and Engineering Scholarship- Part-Time Students](https://sunysuffolk.academicworks.com/opportunities/7052) | $200 | Dec 4, 2026 |
-| [Barbara Burggraf Memorial Scholarship](https://sunysuffolk.academicworks.com/opportunities/7470) | $375 | Dec 4, 2026 |
-| [Betsy A. Nemeth Memorial Scholarship](https://sunysuffolk.academicworks.com/opportunities/7324) | $425 | Dec 4, 2026 |
-| [D.I.S.C. - Full-Time and Part-Time Students](https://sunysuffolk.academicworks.com/opportunities/7443) | $150 | Dec 4, 2026 |
-| [Foundation for Sight and Sound](https://sunysuffolk.academicworks.com/opportunities/7044) | $800 | Dec 4, 2026 |
-| [Frank Livernoche Scholarship](https://sunysuffolk.academicworks.com/opportunities/7431) | $325 | Dec 4, 2026 |
-| [Frey Family Foundation Scholarship - Spring Application](https://sunysuffolk.academicworks.com/opportunities/7302) | $5,000 | Dec 4, 2026 |
-| [Harold and Louise Perkal Memorial](https://sunysuffolk.academicworks.com/opportunities/7283) | $450 | Dec 4, 2026 |
-| [Helen Naviloff Memorial Scholarship](https://sunysuffolk.academicworks.com/opportunities/7158) | $475 | Dec 4, 2026 |
-| [June D. Hudis Memorial Scholarship](https://sunysuffolk.academicworks.com/opportunities/7024) | $1,000 | Dec 4, 2026 |
-| [Lou Grasso Memorial Scholarship](https://sunysuffolk.academicworks.com/opportunities/7146) | $350 | Dec 4, 2026 |
-| [Marjorie P. Doyle Scholarship](https://sunysuffolk.academicworks.com/opportunities/7020) | $375 | Dec 4, 2026 |
-| [Mark Steinbuck Memorial Scholarship for Non-traditional Students](https://sunysuffolk.academicworks.com/opportunities/7025) | $325 | Dec 4, 2026 |
-| [Mimi Krinsky Memorial Scholarship](https://sunysuffolk.academicworks.com/opportunities/7473) | $200 | Dec 4, 2026 |
-| [Morton D. Strassberg Memorial Scholarship](https://sunysuffolk.academicworks.com/opportunities/7274) | $800 | Dec 4, 2026 |
-| [Nephcure Murray Gordon Humanitarian Scholarship](https://sunysuffolk.academicworks.com/opportunities/7252) | $500 | Dec 4, 2026 |
-| [Nursing Club Scholarship](https://sunysuffolk.academicworks.com/opportunities/7334) | $125 | Dec 4, 2026 |
-| [Rosemarie V. Dilks Memorial Scholarship](https://sunysuffolk.academicworks.com/opportunities/7462) | $200 | Dec 4, 2026 |
-| [Sona Hoefman Art Foundation Scholarship](https://sunysuffolk.academicworks.com/opportunities/7202) | $1,150 | Dec 4, 2026 |
-| [Suffolk Community College Foundation Scholarship - Full-Time Students](https://sunysuffolk.academicworks.com/opportunities/7520) | $400 | Dec 4, 2026 |
-| [Suffolk Community College Foundation Scholarship - Part-Time Students](https://sunysuffolk.academicworks.com/opportunities/7522) | $200 | Dec 4, 2026 |
-| [Sunrise Firefighters Scholarship](https://sunysuffolk.academicworks.com/opportunities/7083) | $350 | Dec 4, 2026 |
-| [Tom Wendt Memorial Scholarship](https://sunysuffolk.academicworks.com/opportunities/7126) | $250 | Dec 4, 2026 |
-| [Tracey Stark Memorial Scholarship-Foreign Language](https://sunysuffolk.academicworks.com/opportunities/7492) | $350 | Dec 4, 2026 |
-| [Vanessa Todd Memorial Scholarship for Creative Writing](https://sunysuffolk.academicworks.com/opportunities/7173) | $600 | Dec 4, 2026 |
-| [York State Trooper Jose Rosado Memorial Scholarship - Continuing Student](https://sunysuffolk.academicworks.com/opportunities/7181) | $500 | Dec 4, 2026 |
 | [National Science Foundation I-Success Scholarship for NEW Students - Spring](https://sunysuffolk.academicworks.com/opportunities/7525) | $10,000 | Jan 4, 2027 |
 | [National Science Foundation I-Success Scholarship Program for CONTINUING Students - Spring](https://sunysuffolk.academicworks.com/opportunities/7528) | $10,000 | Jan 4, 2027 |
 | [African Peoples Association Scholarship](https://sunysuffolk.academicworks.com/opportunities/7434) | $150 | Mar 19, 2027 |

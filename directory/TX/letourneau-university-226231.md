@@ -1,12 +1,11 @@
 # LeTourneau University scholarships
 
-Longview, TX · 5 open · 19 with no date listed · 0 closed (not shown)
+Longview, TX · 4 open · 19 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/letourneau-university-226231)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Heritage Scholarship](https://www.letu.edu/admissions/heritage-scholarship-competition.html) | $7,000 | Dec 4, 2026 |
 | [Madalynn Michael Undergraduate Scholar Award](https://www.letu.edu/offices/administration-finance/financial-aid/scholarship-mmichael.html) | $10,000 | Feb 13, 2027 |
 | [Manson Stockwell Graduate Scholar Award](https://www.letu.edu/offices/administration-finance/financial-aid/scholarship-cmhc.html) |  | Feb 13, 2027 |
 | [Church Matching Grant](https://www.letu.edu/offices/administration-finance/financial-aid/church-matching-grant.html) | $1,000 | Aug 1, 2027 |

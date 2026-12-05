@@ -1,12 +1,11 @@
 # Central Washington University scholarships
 
-Ellensburg, WA · 3 open · 9 with no date listed · 1 closed (not shown)
+Ellensburg, WA · 2 open · 9 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/central-washington-university-234827)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Fine Arts and Research Scholarship](https://www.cwu.edu/admissions-aid/financial-aid-scholarships/scholarships/c-farrell-fine-arts-research-scholarship.php) |  | Dec 4, 2026 |
 | John P Munson Scholarship Fund |  | Mar 1, 2027 |
 | [Wildcat Promise Scholarship](https://www.cwu.edu/admissions-aid/financial-aid-scholarships/scholarships/merit-based-scholarships.php) | $5,000 | May 1, 2027 |
 | [A. James Hawkins Children's Theatre Award](https://www.cwu.edu/academics/theatre-film/theatre/scholarships/james-hawkins-childrens-theatre-endowment) | $500 | not listed |

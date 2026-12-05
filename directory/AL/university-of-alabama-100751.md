@@ -1,20 +1,11 @@
 # The University of Alabama scholarships
 
-Tuscaloosa, AL · 2,461 open · 56 with no date listed · 40 closed (not shown)
+Tuscaloosa, AL · 2,452 open · 56 with no date listed · 49 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-alabama-100751)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Bobby and Cathy Wooldridge Endowed Scholarship Fund](https://ua.academicworks.com/opportunities/25815) |  | Dec 4, 2026 |
-| [Dr. Roy S. White and Jayne Stapleton White Endowed Scholarship](https://ua.academicworks.com/opportunities/37218) |  | Dec 4, 2026 |
-| [James Searcy Snow Sr., M. D., Endowed Nursing Scholarship and Nursing Award](https://ua.academicworks.com/opportunities/26540) |  | Dec 4, 2026 |
-| [Judge Robert V. & Florene J. Wooldridge Endowed Scholarship](https://ua.academicworks.com/opportunities/25247) |  | Dec 4, 2026 |
-| [Lillian Maria Fleming Laggan Endowed Scholarship in Nursing](https://ua.academicworks.com/opportunities/27569) |  | Dec 4, 2026 |
-| [Linda and Terry Olivet Endowed Nursing Scholarship Fund](https://ua.academicworks.com/opportunities/27783) |  | Dec 4, 2026 |
-| [Marilyn Kay Mitchell Memorial Endowed Nursing Scholarship](https://ua.academicworks.com/opportunities/28299) |  | Dec 4, 2026 |
-| [Member-Based Scholarships](https://alumni.ua.edu/scholarships/member-based/) | $1,000 | Dec 4, 2026 |
-| [Steve and Carol Sprayberry Endowed Scholarship](https://ua.academicworks.com/opportunities/37248) |  | Dec 4, 2026 |
 | [Competitive Scholarships](https://alumni.ua.edu/scholarships/competitive-scholarships/) | $2,000 | Dec 5, 2026 |
 | [P. Allen Golson Scholarship](https://cfcga.org/scholarship/p-allen-golson-scholarship-fund/) |  | Feb 28, 2027 |
 | [Albert D. Byrd Endowed Clarinet Scholarship](https://ua.academicworks.com/opportunities/37199) |  | Mar 1, 2027 |
@@ -1506,7 +1497,16 @@ Tuscaloosa, AL · 2,461 open · 56 with no date listed · 40 closed (not shown)
 | [Leah Oldacre Taylor Delta Delta Delta Scholarship Fund](https://ua.academicworks.com/opportunities/30618) |  | May 31, 2027 |
 | [Lecil and Sue Smith Endowed Scholarship](https://ua.academicworks.com/opportunities/30199) |  | May 31, 2027 |
 | [Lecil Norman Smith and Susan Elise Smith Kraft Endowed Scholarship](https://ua.academicworks.com/opportunities/29651) |  | May 31, 2027 |
+| [Lee David Black and Florence Weinberg Black Memorial Scholarship Fund](https://ua.academicworks.com/opportunities/27065) |  | May 31, 2027 |
+| [Lee Roy Jordan Endowed Scholarship Fund](https://ua.academicworks.com/opportunities/28195) |  | May 31, 2027 |
+| [Leea McPhearson Endowed Scholarship](https://ua.academicworks.com/opportunities/27532) |  | May 31, 2027 |
+| [Lella D. Rodgers Endowed Scholarship](https://ua.academicworks.com/opportunities/30352) |  | May 31, 2027 |
+| [Leon and Eunice Martin Phillips Endowed Scholarship](https://ua.academicworks.com/opportunities/25200) |  | May 31, 2027 |
+| [Leonard C. Donahue Leadership Scholarship](https://ua.academicworks.com/opportunities/30380) |  | May 31, 2027 |
+| [Leonard F. Lee Memorial Advertising and Public Relations Scholarship](https://ua.academicworks.com/opportunities/26346) | $500 | May 31, 2027 |
+| [Leonard Lee and Rebecca Erline Black Evans Endowed Scholarship Fund](https://ua.academicworks.com/opportunities/28936) |  | May 31, 2027 |
+| [Leopold and Stella H. Loeb Endowed Scholarship Fund](https://ua.academicworks.com/opportunities/25392) |  | May 31, 2027 |
 
-Showing the first 1,500 of 2,517. The rest are in [data/scholarships.csv](../../data/scholarships.csv).
+Showing the first 1,500 of 2,508. The rest are in [data/scholarships.csv](../../data/scholarships.csv).
 
 Every link goes to the school's own page. Confirm details there before you apply. [Back to all schools](../README.md)

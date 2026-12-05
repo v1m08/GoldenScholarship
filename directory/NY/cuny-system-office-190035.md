@@ -1,12 +1,11 @@
 # CUNY System Office scholarships
 
-New York, NY · 10 open · 58 with no date listed · 4 closed (not shown)
+New York, NY · 9 open · 58 with no date listed · 5 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/cuny-system-office-190035)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Spring 2027 Continuing Student Academic Merit Scholarship](https://www.qcc.cuny.edu/scholarships/index.html) | $1,000 | Dec 4, 2026 |
 | [Chai Ho and F.Y. Chiu Scholarship](https://www.qcc.cuny.edu/scholarships/index.html) |  | Dec 11, 2026 |
 | [BMCC Completion Grant](https://www.bmcc.cuny.edu/students/scholarships-awards-other-opportunities/scholarship-award-programs-administered-by-bmcc/bmcc-completion-grant/) |  | Dec 20, 2026 |
 | [BMCC Foundation, Inc. College Xpress Scholarship](https://www.bmcc.cuny.edu/students/scholarships-awards-other-opportunities/bmcc-foundation-inc-college-xpress-scholarship/) | $10,000 | Dec 20, 2026 |

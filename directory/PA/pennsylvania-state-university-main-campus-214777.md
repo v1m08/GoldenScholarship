@@ -1,12 +1,11 @@
 # Pennsylvania State University-Main Campus scholarships
 
-University Park, PA · 24 open · 306 with no date listed · 3 closed (not shown)
+University Park, PA · 23 open · 306 with no date listed · 4 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/pennsylvania-state-university-main-campus-214777)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [DoW SMART Scholarship](https://equity.psu.edu/offices/veterans-programs/scholarships) | $30,000–$46,000 | Dec 4, 2026 |
 | [Council of College and Military Educators (CCME) Scholarship](https://equity.psu.edu/offices/veterans-programs/scholarships) |  | Dec 6, 2026 |
 | [North American Van Lines Military Scholarship](https://equity.psu.edu/offices/veterans-programs/scholarships) | $1,000 | Dec 15, 2026 |
 | [Veterans Programs Scholarships](https://equity.psu.edu/offices/veterans-programs/scholarships) | $5,000 | Jan 15, 2027 |

@@ -1,12 +1,11 @@
 # California State University-Sacramento scholarships
 
-Sacramento, CA · 698 open · 3 with no date listed · 53 closed (not shown)
+Sacramento, CA · 697 open · 3 with no date listed · 54 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/california-state-university-sacramento-110617)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Midtown Forum Foundation Scholarship](https://csus.academicworks.com/opportunities/22468) |  | Dec 4, 2026 |
 | [Susan Young McGinty Scholarship](https://csus.academicworks.com/opportunities/21713) | $5,000 | Jan 15, 2027 |
 | [Terrapin Physical Therapy Scholarship](https://csus.academicworks.com/opportunities/21280) | $1,000 | Jan 15, 2027 |
 | [Henry Steven Giron Memorial Scholarship](https://csus.academicworks.com/opportunities/22288) | $500 | Mar 1, 2027 |

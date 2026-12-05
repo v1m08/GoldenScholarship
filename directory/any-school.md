@@ -1,6 +1,6 @@
 # Open to students at any school
 
-32,984 scholarships from 11,964 foundations and organizations · 6,572 open with a date · 24,211 with no date listed
+32,984 scholarships from 11,964 foundations and organizations · 6,556 open with a date · 24,211 with no date listed
 
 Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F) to search for yours.
 
@@ -10,22 +10,6 @@ Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Tim Fleming Memorial Scholarship](https://www.the-ctf.org/scholarships) | California Transportation Foundation | $5,000 | Dec 4, 2026 |
-| [Lilah Tov Overnight Camp Scholarship](https://www.jewishtampa.com/lilahtov) | Tampa Jccfederation Inc |  | Dec 4, 2026 |
-| [ISL Education Lending Scholarship](https://indianhills.edu/payingforcollege/exterior_scholarships.php) | Indian Hills Community College Foundation Inc | $2,500 | Dec 4, 2026 |
-| [Idaho FFA Foundation Scholarship Program](https://www.growidahoffa.org/scholarships/) | Idaho FFA Foundation |  | Dec 4, 2026 |
-| [MHSAA Scholar-Athlete Award](https://www.mhsaa.com/schools/students/scholar-athlete-award) | Michigan High School Athletic Association | $2,000 | Dec 4, 2026 |
-| [ISL Education Lending Scholarship](https://www.iowastudentloan.org/scholarships/) | Iowa Student Loan | $250 | Dec 4, 2026 |
-| [Spring 2027 Continuing Student Academic Merit Scholarship](https://www.qcc.cuny.edu/scholarships/index.html) | Queensborough Community College Fund Inc | $1,000 | Dec 4, 2026 |
-| [for 2026 Autism Scholarship Offered by the](https://www.dbphoenixcriminallawyer.com/autism-scholarship/) | Law Offices of David A. Black | $1,000 | Dec 4, 2026 |
-| [Competitive Scholarships](https://alumni.ua.edu/scholarships/competitive/) | University of Alabama Alumni Association | $3,500 | Dec 4, 2026 |
-| [USPCE Swine Legacy Scholarship](https://nppc.org/get-involved/education-programs/) | National Pork Producers Council |  | Dec 4, 2026 |
-| [Wisconsin Corn Foundation Scholarship](https://wicorn.org/about/wisconsin-corn-foundation/) | Wisconsin Corn Foundation | $1,000–$2,500 | Dec 4, 2026 |
-| [Idaho FFA Foundation WLC Scholarships](https://www.growidahoffa.org/wlc-scholarships/) | Idaho FFA Foundation |  | Dec 4, 2026 |
-| [UNCF Social Justice Scholarship](https://opportunities.uncf.org/s/program-landing-page?id=a2iiM000000dGXxQAM) | UNCF | $50,000 | Dec 4, 2026 |
-| [Ray Stoesser Memorial Scholarship](https://usriceproducers.com/scholarship/) | US Rice Producers Association | $5,000 | Dec 4, 2026 |
-| [Iowa Financial Know-How Challenge: Senior Scholarship](https://www.iowastudentloan.org/scholarships/high-school-senior-scholarship.aspx) | Iowa Student Loan | $250 | Dec 4, 2026 |
-| [Charles L. Brewer Distinguished Teaching of Psychology Award](https://ampsychfdn.org/funding/brewer-award/) | American Psychological Foundation | $3,000 | Dec 4, 2026 |
 | [Mark T. Banner Scholarship](https://www.accesslex.org/databank) | Accesslex Institute |  | Dec 5, 2026 |
 | [TASL Library Information School Student Scholarship](https://txla.org/awards-scholarships-stipends/unit-awards-scholarships/tasl-library-information-school-scholarship/) | Texas Library Association Briscoe Library | $500 | Dec 5, 2026 |
 | Betty I and Karl B Search Scholarship | Betty I and Karl B Search |  | Dec 6, 2026 |

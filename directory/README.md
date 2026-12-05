@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 47,246 scholarships open now · updated Dec 4, 2026
+2,258 schools · 46,983 scholarships open now · updated Dec 5, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
@@ -21,7 +21,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [The University of Alabama](AL/university-of-alabama-100751.md) | 2,461 | 56 |
+| [The University of Alabama](AL/university-of-alabama-100751.md) | 2,452 | 56 |
 | [University of Alabama at Birmingham](AL/university-of-alabama-at-birmingham-100663.md) | 83 | 402 |
 | [Auburn University](AL/auburn-university-100858.md) | 11 | 68 |
 | [University of South Alabama](AL/university-of-south-alabama-102094.md) | 10 | 17 |
@@ -138,7 +138,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | School | Open | No date |
 | --- | ---: | ---: |
 | [California State University-Fresno](CA/california-state-university-fresno-110556.md) | 850 | 0 |
-| [California State University-Sacramento](CA/california-state-university-sacramento-110617.md) | 698 | 3 |
+| [California State University-Sacramento](CA/california-state-university-sacramento-110617.md) | 697 | 3 |
 | [San Mateo County Community College District Office](CA/san-mateo-county-community-college-district-office-122782.md) | 495 | 0 |
 | [Glendale Community College](CA/glendale-community-college-115001.md) | 351 | 3 |
 | [San Bernardino Community College District](CA/san-bernardino-community-college-district-428426.md) | 219 | 0 |
@@ -181,7 +181,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Palo Alto University](CA/palo-alto-university-120698.md) | 2 | 2 |
 | [San Diego State University](CA/san-diego-state-university-122409.md) | 2 | 4 |
 | [University of California-San Diego](CA/university-of-california-san-diego-110680.md) | 2 | 104 |
-| [University of the Pacific](CA/university-of-the-pacific-120883.md) | 2 | 3 |
 | [Academy of Chinese Culture and Health Sciences](CA/academy-of-chinese-culture-and-health-sciences-108269.md) | 1 | 2 |
 | [Antelope Valley Community College District](CA/antelope-valley-community-college-district-109350.md) | 1 | 4 |
 | [Berkeley City College](CA/berkeley-city-college-125170.md) | 1 | 0 |
@@ -195,7 +194,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Golden West College](CA/golden-west-college-115126.md) | 1 | 0 |
 | [Lemoore College](CA/lemoore-college-448594.md) | 1 | 3 |
 | [Life Pacific University](CA/life-pacific-university-117104.md) | 1 | 6 |
-| [Loyola Marymount University](CA/loyola-marymount-university-117946.md) | 1 | 2 |
 | [Menlo College](CA/menlo-college-118693.md) | 1 | 6 |
 | [Merritt College](CA/merritt-college-118772.md) | 1 | 2 |
 | [Middlebury Institute of International Studies at Monterey](CA/middlebury-institute-of-international-studies-at-monterey-119058.md) | 1 | 14 |
@@ -273,6 +271,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Las Positas College](CA/las-positas-college-366401.md) | 0 | 1 |
 | [Latin American Bible Institute](CA/latin-american-bible-institute-117283.md) | 0 | 11 |
 | [Los Rios Community College District Office](CA/los-rios-community-college-district-office-117900.md) | 0 | 0 |
+| [Loyola Marymount University](CA/loyola-marymount-university-117946.md) | 0 | 2 |
 | [Moorpark College](CA/moorpark-college-119137.md) | 0 | 4 |
 | [Northcentral University](CA/northcentral-university-444130.md) | 0 | 1 |
 | [Notre Dame de Namur University](CA/notre-dame-de-namur-university-120184.md) | 0 | 1 |
@@ -309,6 +308,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [University of Redlands](CA/university-of-redlands-121691.md) | 0 | 2 |
 | [University of San Diego](CA/university-of-san-diego-122436.md) | 0 | 8 |
 | [University of Silicon Valley](CA/university-of-silicon-valley-112394.md) | 0 | 7 |
+| [University of the Pacific](CA/university-of-the-pacific-120883.md) | 0 | 3 |
 | [University of the People](CA/university-of-the-people-488846.md) | 0 | 6 |
 | [Ventura College](CA/ventura-college-125028.md) | 0 | 0 |
 | [Westmont College](CA/westmont-college-125727.md) | 0 | 3 |
@@ -613,7 +613,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Idaho State University](ID/idaho-state-university-142276.md) | 16 | 27 |
+| [Idaho State University](ID/idaho-state-university-142276.md) | 15 | 27 |
 | [University of Idaho](ID/university-of-idaho-142285.md) | 5 | 3 |
 | [Boise State University](ID/boise-state-university-142115.md) | 3 | 3 |
 | [Brigham Young University-Idaho](ID/brigham-young-university-idaho-142522.md) | 2 | 7 |
@@ -639,18 +639,18 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Columbia College Chicago](IL/columbia-college-chicago-144281.md) | 71 | 42 |
 | [Shawnee Community College](IL/shawnee-community-college-148821.md) | 37 | 0 |
 | [DePaul University](IL/depaul-university-144740.md) | 31 | 65 |
-| [College of DuPage](IL/college-of-dupage-144865.md) | 14 | 4 |
+| [College of DuPage](IL/college-of-dupage-144865.md) | 13 | 4 |
 | [McKendree University](IL/mckendree-university-147013.md) | 12 | 26 |
 | [Western Illinois University](IL/western-illinois-university-149772.md) | 12 | 3 |
 | [Loyola University Chicago](IL/loyola-university-chicago-146719.md) | 10 | 40 |
 | [Lake Forest College](IL/lake-forest-college-146481.md) | 9 | 17 |
-| [Northeastern Illinois University](IL/northeastern-illinois-university-147776.md) | 9 | 57 |
 | [Dominican University](IL/dominican-university-148496.md) | 7 | 10 |
 | [Illinois State University](IL/illinois-state-university-145813.md) | 7 | 85 |
 | [Northwestern University](IL/northwestern-university-147767.md) | 7 | 9 |
 | [University of Illinois Urbana-Champaign](IL/university-of-illinois-urbana-champaign-145637.md) | 7 | 79 |
 | [Aurora University](IL/aurora-university-143118.md) | 6 | 10 |
 | [Illinois Institute of Technology](IL/illinois-institute-of-technology-145725.md) | 6 | 12 |
+| [Northeastern Illinois University](IL/northeastern-illinois-university-147776.md) | 6 | 57 |
 | [College of Lake County](IL/college-of-lake-county-146472.md) | 5 | 1 |
 | [Illinois Valley Community College](IL/illinois-valley-community-college-145831.md) | 5 | 4 |
 | [Lewis and Clark Community College](IL/lewis-and-clark-community-college-146603.md) | 4 | 0 |
@@ -688,7 +688,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [National Louis University](IL/national-louis-university-147536.md) | 1 | 5 |
 | [Rock Valley College](IL/rock-valley-college-148380.md) | 1 | 206 |
 | [Spertus College](IL/spertus-college-148982.md) | 1 | 3 |
-| [St. John's College-Department of Nursing](IL/st-john-s-college-department-of-nursing-148593.md) | 1 | 2 |
 | [Adler University](IL/adler-university-142832.md) | 0 | 12 |
 | [American Islamic College](IL/american-islamic-college-142957.md) | 0 | 1 |
 | [Black Hawk College](IL/black-hawk-college-143279.md) | 0 | 38 |
@@ -727,6 +726,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Saint Xavier University](IL/saint-xavier-university-148627.md) | 0 | 3 |
 | [South Suburban College](IL/south-suburban-college-149365.md) | 0 | 1 |
 | [Spoon River College](IL/spoon-river-college-148991.md) | 0 | 3 |
+| [St. John's College-Department of Nursing](IL/st-john-s-college-department-of-nursing-148593.md) | 0 | 2 |
 | [The Chicago School at Chicago](IL/chicago-school-at-chicago-143978.md) | 0 | 8 |
 | [Trinity Christian College](IL/trinity-christian-college-149505.md) | 0 | 1 |
 | [Trinity College of Nursing & Health Sciences](IL/trinity-college-of-nursing-and-health-sciences-146755.md) | 0 | 0 |
@@ -1033,7 +1033,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Colby College](ME/colby-college-161086.md) | 2 | 7 |
 | [University of Maine at Augusta](ME/university-of-maine-at-augusta-161217.md) | 2 | 4 |
 | [University of Maine-System Central Office](ME/university-of-maine-system-central-office-161280.md) | 2 | 3 |
-| [Central Maine Community College](ME/central-maine-community-college-161077.md) | 1 | 1 |
 | [Husson University](ME/husson-university-487524.md) | 1 | 10 |
 | [Saint Joseph's College of Maine](ME/saint-joseph-s-college-of-maine-161518.md) | 1 | 2 |
 | [Thomas College](ME/thomas-college-161563.md) | 1 | 41 |
@@ -1041,6 +1040,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [University of Maine at Fort Kent](ME/university-of-maine-at-fort-kent-161235.md) | 1 | 3 |
 | [Bates College](ME/bates-college-160977.md) | 0 | 1 |
 | [Bowdoin College](ME/bowdoin-college-161004.md) | 0 | 1 |
+| [Central Maine Community College](ME/central-maine-community-college-161077.md) | 0 | 1 |
 | [College of the Atlantic](ME/college-of-the-atlantic-160959.md) | 0 | 1 |
 | [Eastern Maine Community College](ME/eastern-maine-community-college-161138.md) | 0 | 2 |
 | [Institute for Doctoral Studies in the Visual Arts](ME/institute-for-doctoral-studies-in-the-visual-arts-462044.md) | 0 | 3 |
@@ -1130,7 +1130,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Minnesota State University-Mankato](MN/minnesota-state-university-mankato-173920.md) | 377 | 9 |
+| [Minnesota State University-Mankato](MN/minnesota-state-university-mankato-173920.md) | 376 | 9 |
 | [Bemidji State University](MN/bemidji-state-university-173124.md) | 317 | 3 |
 | [Hamline University](MN/hamline-university-173665.md) | 10 | 35 |
 | [Bethel University](MN/bethel-university-173160.md) | 9 | 11 |
@@ -1570,14 +1570,14 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [State University of New York at Cortland](NY/state-university-of-new-york-at-cortland-196149.md) | 411 | 0 |
 | [SUNY Brockport](NY/suny-brockport-196121.md) | 360 | 23 |
 | [SUNY College of Technology at Canton](NY/suny-college-of-technology-at-canton-196015.md) | 259 | 0 |
-| [Suffolk County Community College](NY/suffolk-county-community-college-366395.md) | 228 | 4 |
+| [Suffolk County Community College](NY/suffolk-county-community-college-366395.md) | 191 | 4 |
 | [University at Buffalo](NY/university-at-buffalo-196088.md) | 153 | 11 |
 | [Ulster County Community College](NY/ulster-county-community-college-196699.md) | 132 | 0 |
 | [SUNY Maritime College](NY/suny-maritime-college-196291.md) | 62 | 16 |
 | [SUNY Buffalo State University](NY/suny-buffalo-state-university-196130.md) | 44 | 6 |
 | [SUNY College at Potsdam](NY/suny-college-at-potsdam-196200.md) | 23 | 1 |
 | [Syracuse University](NY/syracuse-university-196413.md) | 19 | 7 |
-| [CUNY System Office](NY/cuny-system-office-190035.md) | 10 | 58 |
+| [CUNY System Office](NY/cuny-system-office-190035.md) | 9 | 58 |
 | [St. John's University-New York](NY/st-john-s-university-new-york-195809.md) | 8 | 39 |
 | [CUNY Hostos Community College](NY/cuny-hostos-community-college-190585.md) | 7 | 0 |
 | [Canisius University](NY/canisius-university-189705.md) | 6 | 20 |
@@ -1893,7 +1893,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | --- | ---: | ---: |
 | [Westmoreland County Community College](PA/westmoreland-county-community-college-216825.md) | 77 | 0 |
 | [Temple University](PA/temple-university-216339.md) | 47 | 198 |
-| [Pennsylvania State University-Main Campus](PA/pennsylvania-state-university-main-campus-214777.md) | 24 | 306 |
+| [Pennsylvania State University-Main Campus](PA/pennsylvania-state-university-main-campus-214777.md) | 23 | 306 |
 | [Allegheny College](PA/allegheny-college-210669.md) | 16 | 18 |
 | [Duquesne University](PA/duquesne-university-212106.md) | 15 | 51 |
 | [Cairn University-Langhorne](PA/cairn-university-langhorne-215114.md) | 9 | 4 |
@@ -2196,7 +2196,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Wayland Baptist University](TX/wayland-baptist-university-229780.md) | 31 | 8 |
 | [Alvin Community College](TX/alvin-community-college-222567.md) | 29 | 4 |
 | [Baylor University](TX/baylor-university-223232.md) | 13 | 31 |
-| [University of St Thomas](TX/university-of-st-thomas-227863.md) | 11 | 0 |
 | [Southwestern University](TX/southwestern-university-228343.md) | 10 | 33 |
 | [University of North Texas](TX/university-of-north-texas-227216.md) | 9 | 28 |
 | [Midland College](TX/midland-college-226806.md) | 8 | 32 |
@@ -2204,11 +2203,11 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [University of Houston-Downtown](TX/university-of-houston-downtown-225432.md) | 8 | 39 |
 | [Lamar University](TX/lamar-university-226091.md) | 7 | 1 |
 | [Texas Christian University](TX/texas-christian-university-228875.md) | 6 | 11 |
-| [LeTourneau University](TX/letourneau-university-226231.md) | 5 | 19 |
 | [South Texas College](TX/south-texas-college-409315.md) | 5 | 39 |
 | [Texas State University](TX/texas-state-university-228459.md) | 5 | 147 |
 | [The Southwestern Baptist Theological Seminary](TX/southwestern-baptist-theological-seminary-494603.md) | 5 | 7 |
 | [Dallas Baptist University](TX/dallas-baptist-university-224226.md) | 4 | 34 |
+| [LeTourneau University](TX/letourneau-university-226231.md) | 4 | 19 |
 | [Texas A&M University-Kingsville](TX/texas-a-and-m-university-kingsville-228705.md) | 4 | 2 |
 | [Texas Tech University](TX/texas-tech-university-229115.md) | 4 | 21 |
 | [The University of Texas at Arlington](TX/university-of-texas-at-arlington-228769.md) | 4 | 649 |
@@ -2234,6 +2233,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Texas Lutheran University](TX/texas-lutheran-university-228981.md) | 2 | 6 |
 | [The University of Texas Rio Grande Valley](TX/university-of-texas-rio-grande-valley-227368.md) | 2 | 3 |
 | [University of Houston-System Administration](TX/university-of-houston-system-administration-229407.md) | 2 | 1 |
+| [University of St Thomas](TX/university-of-st-thomas-227863.md) | 2 | 0 |
 | [Angelo State University](TX/angelo-state-university-222831.md) | 1 | 385 |
 | [Coastal Bend College](TX/coastal-bend-college-223320.md) | 1 | 2 |
 | [Collin County Community College District](TX/collin-county-community-college-district-247834.md) | 1 | 0 |
@@ -2424,8 +2424,8 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [City University of Seattle](WA/city-university-of-seattle-234915.md) | 7 | 2 |
 | [Northwest School of Wooden Boat Building](WA/northwest-school-of-wooden-boat-building-458140.md) | 7 | 9 |
 | [Whitman College](WA/whitman-college-237057.md) | 4 | 4 |
-| [Central Washington University](WA/central-washington-university-234827.md) | 3 | 9 |
 | [South Seattle College](WA/south-seattle-college-236504.md) | 3 | 4 |
+| [Central Washington University](WA/central-washington-university-234827.md) | 2 | 9 |
 | [Green River College](WA/green-river-college-235343.md) | 2 | 0 |
 | [Saint Martin's University](WA/saint-martin-s-university-236452.md) | 2 | 15 |
 | [University of Puget Sound](WA/university-of-puget-sound-236328.md) | 2 | 13 |
@@ -2467,7 +2467,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [University of Wisconsin-Milwaukee](WI/university-of-wisconsin-milwaukee-240453.md) | 1,056 | 19 |
+| [University of Wisconsin-Milwaukee](WI/university-of-wisconsin-milwaukee-240453.md) | 1,055 | 19 |
 | [University of Wisconsin-Platteville](WI/university-of-wisconsin-platteville-240462.md) | 561 | 6 |
 | [University of Wisconsin-Madison](WI/university-of-wisconsin-madison-240444.md) | 418 | 67 |
 | [University of Wisconsin-River Falls](WI/university-of-wisconsin-river-falls-240471.md) | 383 | 0 |
@@ -2495,7 +2495,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Lakeland University](WI/lakeland-university-238980.md) | 1 | 13 |
 | [Lakeshore Technical College](WI/lakeshore-technical-college-239008.md) | 1 | 0 |
 | [Moraine Park Technical College](WI/moraine-park-technical-college-239372.md) | 1 | 0 |
-| [University of Wisconsin-Oshkosh](WI/university-of-wisconsin-oshkosh-240365.md) | 1 | 1 |
 | [University of Wisconsin-Parkside](WI/university-of-wisconsin-parkside-240374.md) | 1 | 0 |
 | [Bellin College](WI/bellin-college-238324.md) | 0 | 7 |
 | [Blackhawk Technical College](WI/blackhawk-technical-college-238397.md) | 0 | 2 |
@@ -2509,6 +2508,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Northcentral Technical College](WI/northcentral-technical-college-239460.md) | 0 | 2 |
 | [Northeast Wisconsin Technical College](WI/northeast-wisconsin-technical-college-239488.md) | 0 | 1 |
 | [Ripon College](WI/ripon-college-239628.md) | 0 | 2 |
+| [University of Wisconsin-Oshkosh](WI/university-of-wisconsin-oshkosh-240365.md) | 0 | 1 |
 | [University of Wisconsin-Parkside Flex](WI/university-of-wisconsin-parkside-flex-491297.md) | 0 | 1 |
 | [University of Wisconsin-Whitewater](WI/university-of-wisconsin-whitewater-240189.md) | 0 | 4 |
 | [Wisconsin School of Professional Psychology](WI/wisconsin-school-of-professional-psychology-240213.md) | 0 | 5 |
@@ -2517,7 +2517,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Glenville State University](WV/glenville-state-university-237385.md) | 190 | 0 |
 | [Southern West Virginia Community and Technical College](WV/southern-west-virginia-community-and-technical-college-237817.md) | 15 | 8 |
 | [Blue Ridge Community and Technical College](WV/blue-ridge-community-and-technical-college-446774.md) | 7 | 26 |
 | [Eastern West Virginia Community and Technical College](WV/eastern-west-virginia-community-and-technical-college-438708.md) | 5 | 3 |
@@ -2534,6 +2533,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [West Virginia Wesleyan College](WV/west-virginia-wesleyan-college-237969.md) | 1 | 3 |
 | [Bluefield State University](WV/bluefield-state-university-237215.md) | 0 | 3 |
 | [Davis & Elkins College](WV/davis-and-elkins-college-237358.md) | 0 | 6 |
+| [Glenville State University](WV/glenville-state-university-237385.md) | 0 | 0 |
 | [West Liberty University](WV/west-liberty-university-237932.md) | 0 | 3 |
 | [West Virginia State University](WV/west-virginia-state-university-237899.md) | 0 | 3 |
 

@@ -1,14 +1,11 @@
 # Northeastern Illinois University scholarships
 
-Chicago, IL · 9 open · 57 with no date listed · 24 closed (not shown)
+Chicago, IL · 6 open · 57 with no date listed · 27 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/northeastern-illinois-university-147776)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Albert, Ruth, and Donna Terry Katz Scholarship (Must be a Counselor Education Major)](https://neiu.academicworks.com/opportunities/2672) | $1,500 | Dec 4, 2026 |
-| [Daniel K Kuzuhara Hope Center Scholarship (Must be a Psychology, Anthropology, or Counselor Education Major)](https://neiu.academicworks.com/opportunities/2709) | $1,800 | Dec 4, 2026 |
-| [The Mueller Family, USMC, Veterans Memorial Scholarship](https://neiu.academicworks.com/opportunities/2030) | $1,650 | Dec 4, 2026 |
 | [Robert Noyce Teacher Scholarship](https://www.neiu.edu/academics/our-centers-and-programs/nsf-noyce-fellows-program) | $10,000 | Jan 8, 2027 |
 | [Berlinger Humanities Award](https://neiu.academicworks.com/opportunities/1887) | $1,100 | Jan 29, 2027 |
 | [Presidential Scholarship (MUST be admitted as a new freshman for the FALL 2027 Semester. Currently enrolled students are NOT eligible.)](https://neiu.academicworks.com/opportunities/2717) |  | Mar 1, 2027 |
