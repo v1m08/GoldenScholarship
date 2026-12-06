@@ -1,12 +1,11 @@
 # CUNY Hostos Community College scholarships
 
-Bronx, NY · 7 open · 0 with no date listed · 17 closed (not shown)
+Bronx, NY · 6 open · 0 with no date listed · 18 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/cuny-hostos-community-college-190585)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [The Madruga Family Scholarship](https://hostos.academicworks.com/opportunities/5539) | $1,000 | Dec 5, 2026 |
 | [Gerald Meyer Community Service Transfer Scholarship](https://hostos.academicworks.com/opportunities/5527) | $1,000 | Dec 6, 2026 |
 | [Bridges to Success](https://hostos.academicworks.com/opportunities/5555) | $500 | Dec 10, 2026 |
 | [The Student Government Association -Hardship Scholarship Fund](https://hostos.academicworks.com/opportunities/5562) | $700 | Dec 15, 2026 |

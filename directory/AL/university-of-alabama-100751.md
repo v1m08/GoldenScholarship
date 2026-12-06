@@ -1,12 +1,11 @@
 # The University of Alabama scholarships
 
-Tuscaloosa, AL · 2,452 open · 56 with no date listed · 49 closed (not shown)
+Tuscaloosa, AL · 2,451 open · 56 with no date listed · 50 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-alabama-100751)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Competitive Scholarships](https://alumni.ua.edu/scholarships/competitive-scholarships/) | $2,000 | Dec 5, 2026 |
 | [P. Allen Golson Scholarship](https://cfcga.org/scholarship/p-allen-golson-scholarship-fund/) |  | Feb 28, 2027 |
 | [Albert D. Byrd Endowed Clarinet Scholarship](https://ua.academicworks.com/opportunities/37199) |  | Mar 1, 2027 |
 | [Angelyn Adams Giambalvo Endowed Scholarship](https://ua.academicworks.com/opportunities/26885) |  | Mar 1, 2027 |
@@ -1506,7 +1505,8 @@ Tuscaloosa, AL · 2,452 open · 56 with no date listed · 49 closed (not shown)
 | [Leonard F. Lee Memorial Advertising and Public Relations Scholarship](https://ua.academicworks.com/opportunities/26346) | $500 | May 31, 2027 |
 | [Leonard Lee and Rebecca Erline Black Evans Endowed Scholarship Fund](https://ua.academicworks.com/opportunities/28936) |  | May 31, 2027 |
 | [Leopold and Stella H. Loeb Endowed Scholarship Fund](https://ua.academicworks.com/opportunities/25392) |  | May 31, 2027 |
+| [Les Yates Emerging Leader Endowed Scholarship Fund](https://ua.academicworks.com/opportunities/24990) |  | May 31, 2027 |
 
-Showing the first 1,500 of 2,508. The rest are in [data/scholarships.csv](../../data/scholarships.csv).
+Showing the first 1,500 of 2,507. The rest are in [data/scholarships.csv](../../data/scholarships.csv).
 
 Every link goes to the school's own page. Confirm details there before you apply. [Back to all schools](../README.md)

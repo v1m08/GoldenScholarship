@@ -1,6 +1,6 @@
 # Open to students at any school
 
-32,984 scholarships from 11,964 foundations and organizations · 6,556 open with a date · 24,211 with no date listed
+32,984 scholarships from 11,964 foundations and organizations · 6,554 open with a date · 24,211 with no date listed
 
 Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F) to search for yours.
 
@@ -10,8 +10,6 @@ Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Mark T. Banner Scholarship](https://www.accesslex.org/databank) | Accesslex Institute |  | Dec 5, 2026 |
-| [TASL Library Information School Student Scholarship](https://txla.org/awards-scholarships-stipends/unit-awards-scholarships/tasl-library-information-school-scholarship/) | Texas Library Association Briscoe Library | $500 | Dec 5, 2026 |
 | Betty I and Karl B Search Scholarship | Betty I and Karl B Search |  | Dec 6, 2026 |
 | [Ccme Scholarships](https://www.ccmeonline.org/scholarships) | Council of College and Military Educators | $1,000 | Dec 6, 2026 |
 | [Ottaway Fellowships](https://www.ire.org/training/ottaway-fellowships/) | Investigative Reporters & Editors Inc | $1,250 | Dec 6, 2026 |

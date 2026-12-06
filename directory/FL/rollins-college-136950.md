@@ -1,12 +1,11 @@
 # Rollins College scholarships
 
-Winter Park, FL · 5 open · 19 with no date listed · 1 closed (not shown)
+Winter Park, FL · 4 open · 19 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/rollins-college-136950)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Stephen Brady Stop Hunger Scholarship](https://www.rollins.edu/scholarships-aid/scholarships/scholarship-search/) | $10,000 | Dec 5, 2026 |
 | [Hispanic Scholarship Fund](https://www.rollins.edu/scholarships-aid/scholarships/scholarship-search/) |  | Mar 15, 2027 |
 | [Gates Scholarship](https://www.rollins.edu/scholarships-aid/scholarships/scholarship-search/) |  | Sep 15, 2027 |
 | [Barbara Lawrence Alfond Central Florida Award](https://www.rollins.edu/scholarships-aid/scholarships/central-florida-award/) | $5,000 | Nov 15, 2027 |

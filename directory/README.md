@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 46,983 scholarships open now · updated Dec 5, 2026
+2,258 schools · 46,978 scholarships open now · updated Dec 6, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
@@ -21,7 +21,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [The University of Alabama](AL/university-of-alabama-100751.md) | 2,452 | 56 |
+| [The University of Alabama](AL/university-of-alabama-100751.md) | 2,451 | 56 |
 | [University of Alabama at Birmingham](AL/university-of-alabama-at-birmingham-100663.md) | 83 | 402 |
 | [Auburn University](AL/auburn-university-100858.md) | 11 | 68 |
 | [University of South Alabama](AL/university-of-south-alabama-102094.md) | 10 | 17 |
@@ -413,9 +413,9 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [University of South Florida](FL/university-of-south-florida-137351.md) | 6 | 124 |
 | [Eckerd College](FL/eckerd-college-133492.md) | 5 | 5 |
 | [Nova Southeastern University](FL/nova-southeastern-university-136215.md) | 5 | 14 |
-| [Rollins College](FL/rollins-college-136950.md) | 5 | 19 |
 | [University of West Florida](FL/university-of-west-florida-138354.md) | 5 | 39 |
 | [Florida Polytechnic University](FL/florida-polytechnic-university-482936.md) | 4 | 6 |
+| [Rollins College](FL/rollins-college-136950.md) | 4 | 19 |
 | [University of Central Florida](FL/university-of-central-florida-132903.md) | 4 | 26 |
 | [Florida Institute of Technology](FL/florida-institute-of-technology-133881.md) | 3 | 13 |
 | [Florida Southern College](FL/florida-southern-college-134079.md) | 3 | 27 |
@@ -992,7 +992,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [University of Baltimore](MD/university-of-baltimore-161873.md) | 67 | 10 |
 | [Frederick Community College](MD/frederick-community-college-162557.md) | 43 | 0 |
 | [Towson University](MD/towson-university-164076.md) | 28 | 83 |
-| [University of Maryland-Baltimore County](MD/university-of-maryland-baltimore-county-163268.md) | 21 | 6 |
+| [University of Maryland-Baltimore County](MD/university-of-maryland-baltimore-county-163268.md) | 20 | 6 |
 | [University of Maryland-College Park](MD/university-of-maryland-college-park-163286.md) | 15 | 120 |
 | [Hagerstown Community College](MD/hagerstown-community-college-162690.md) | 7 | 11 |
 | [Stevenson University](MD/stevenson-university-164173.md) | 7 | 7 |
@@ -1571,7 +1571,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [SUNY Brockport](NY/suny-brockport-196121.md) | 360 | 23 |
 | [SUNY College of Technology at Canton](NY/suny-college-of-technology-at-canton-196015.md) | 259 | 0 |
 | [Suffolk County Community College](NY/suffolk-county-community-college-366395.md) | 191 | 4 |
-| [University at Buffalo](NY/university-at-buffalo-196088.md) | 153 | 11 |
+| [University at Buffalo](NY/university-at-buffalo-196088.md) | 152 | 11 |
 | [Ulster County Community College](NY/ulster-county-community-college-196699.md) | 132 | 0 |
 | [SUNY Maritime College](NY/suny-maritime-college-196291.md) | 62 | 16 |
 | [SUNY Buffalo State University](NY/suny-buffalo-state-university-196130.md) | 44 | 6 |
@@ -1579,8 +1579,8 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Syracuse University](NY/syracuse-university-196413.md) | 19 | 7 |
 | [CUNY System Office](NY/cuny-system-office-190035.md) | 9 | 58 |
 | [St. John's University-New York](NY/st-john-s-university-new-york-195809.md) | 8 | 39 |
-| [CUNY Hostos Community College](NY/cuny-hostos-community-college-190585.md) | 7 | 0 |
 | [Canisius University](NY/canisius-university-189705.md) | 6 | 20 |
+| [CUNY Hostos Community College](NY/cuny-hostos-community-college-190585.md) | 6 | 0 |
 | [Hofstra University](NY/hofstra-university-191649.md) | 5 | 5 |
 | [St. John Fisher University](NY/st-john-fisher-university-195720.md) | 4 | 11 |
 | [State University of New York at Plattsburgh](NY/state-university-of-new-york-at-plattsburgh-196246.md) | 4 | 9 |

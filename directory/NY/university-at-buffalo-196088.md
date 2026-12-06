@@ -1,12 +1,11 @@
 # University at Buffalo scholarships
 
-Buffalo, NY · 153 open · 11 with no date listed · 870 closed (not shown)
+Buffalo, NY · 152 open · 11 with no date listed · 871 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-at-buffalo-196088)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Drs. Henry J. and Bonita R. Durand Scholarship Fund](https://buffalo.academicworks.com/opportunities/26332) | $250–$5,000 | Dec 5, 2026 |
 | [Daniel and Gail Alexander Scholarships](https://buffalo.academicworks.com/opportunities/24199) |  | Dec 7, 2026 |
 | [David Paul Hughes, MD Memorial Scholarship](https://buffalo.academicworks.com/opportunities/24690) |  | Dec 7, 2026 |
 | [Dr. Romesh K. and Mrs. Neelam Kohli Medical Student Scholarship Fund](https://buffalo.academicworks.com/opportunities/25771) |  | Dec 7, 2026 |
