@@ -1,14 +1,11 @@
 # University of Louisville scholarships
 
-Louisville, KY · 4 open · 32 with no date listed · 1 closed (not shown)
+Louisville, KY · 1 open · 32 with no date listed · 4 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-louisville-157289)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Admissions Scholarships](https://louisville.edu/cost-aid/undergraduate-scholarships-aid/out-state-scholarships-aid) |  | Dec 6, 2026 |
-| [Kentucky & Southern Indiana Scholarships & Aid](https://louisville.edu/cost-aid/undergraduate-scholarships-aid/kentucky-southern-indiana-scholarships-aid) | $10,000 | Dec 6, 2026 |
-| [Out-Of-State Scholarships & Aid](https://louisville.edu/cost-aid/undergraduate-scholarships-aid/out-state-scholarships-aid) | $6,500 | Dec 6, 2026 |
 | [FTF Cardinal Commitment Grant](https://louisville.edu/cost-aid/undergraduate-scholarships-aid/kentucky-southern-indiana-scholarships-aid/ftf-cardinal) | $5,000 | Feb 15, 2027 |
 | [BOOST Award for Online Undergraduate Students](https://louisville.edu/financialaid/online-degree-student-scholarships) |  | not listed |
 | [Border Benefit Award](https://louisville.edu/cost-aid/undergraduate-scholarships-aid/out-state-scholarships-aid/border-benefit-award) |  | not listed |

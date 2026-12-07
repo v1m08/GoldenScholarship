@@ -1,6 +1,6 @@
 # Open to students at any school
 
-32,984 scholarships from 11,964 foundations and organizations · 6,554 open with a date · 24,211 with no date listed
+32,984 scholarships from 11,964 foundations and organizations · 6,551 open with a date · 24,211 with no date listed
 
 Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F) to search for yours.
 
@@ -10,9 +10,6 @@ Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| Betty I and Karl B Search Scholarship | Betty I and Karl B Search |  | Dec 6, 2026 |
-| [Ccme Scholarships](https://www.ccmeonline.org/scholarships) | Council of College and Military Educators | $1,000 | Dec 6, 2026 |
-| [Ottaway Fellowships](https://www.ire.org/training/ottaway-fellowships/) | Investigative Reporters & Editors Inc | $1,250 | Dec 6, 2026 |
 | [Dedicated Volunteer Scholarship](https://www.accesslex.org/databank) | Accesslex Institute |  | Dec 7, 2026 |
 | [CCCAT Community Service Scholarship](https://www.cccat.org/cccat-community-service-scholarship.html) | Cross Country Coaches Association of Texas |  | Dec 7, 2026 |
 | The Sal Gargiulo Local 12 Scholarship Fund | The Sal Gargiulo Local 12 Scholarship Fund |  | Dec 7, 2026 |

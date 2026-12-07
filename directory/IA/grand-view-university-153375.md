@@ -1,13 +1,11 @@
 # Grand View University scholarships
 
-Des Moines, IA · 12 open · 29 with no date listed · 0 closed (not shown)
+Des Moines, IA · 10 open · 29 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/grand-view-university-153375)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Master in Social Work Catalyst Scholarship](https://www.grandview.edu/forms/msw-catalyst) |  | Dec 6, 2026 |
-| [Master of Social Work Catalyst Scholarship](https://www.grandview.edu/admissions/financial-aid/scholarships-grants) |  | Dec 6, 2026 |
 | [Jacob F. Opel Memorial Scholarship](https://www.grandview.edu/admissions/financial-aid/scholarships-grants) | $2,000 | Dec 13, 2026 |
 | [Dream to Teach Scholarship](https://www.grandview.edu/admissions/financial-aid/scholarships-grants) |  | Mar 1, 2027 |
 | [Study Abroad/Study Trip Scholarships](https://www.grandview.edu/admissions/financial-aid/scholarships-grants) |  | Apr 1, 2027 |

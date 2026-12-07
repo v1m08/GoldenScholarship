@@ -1,12 +1,11 @@
 # The University of Texas at San Antonio scholarships
 
-San Antonio, TX · 214 open · 3 with no date listed · 247 closed (not shown)
+San Antonio, TX · 213 open · 3 with no date listed · 248 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-texas-at-san-antonio-229027)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Firstmark's First-Gen Futures Scholarship](https://utsa.academicworks.com/opportunities/13709) | $5,000 | Dec 6, 2026 |
 | [Lone Star College STEM Scholarship](https://utsa.academicworks.com/opportunities/12208) | $15,000 | Jan 1, 2027 |
 | [Dr. Chen Chang Calculus III Endowed Scholarship](https://utsa.academicworks.com/opportunities/11814) |  | Jan 3, 2027 |
 | [Adam and Kimberly Saenz Endowed Scholarship](https://utsa.academicworks.com/opportunities/13191) |  | Jan 15, 2027 |

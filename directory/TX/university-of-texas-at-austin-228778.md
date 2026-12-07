@@ -1,13 +1,11 @@
 # The University of Texas at Austin scholarships
 
-Austin, TX · 40 open · 1,272 with no date listed · 34 closed (not shown)
+Austin, TX · 38 open · 1,272 with no date listed · 36 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-texas-at-austin-228778)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Financial award](https://law.utexas.edu/financial-aid/scholarships/mark-t-banner-scholarship-3/) | $10,000 | Dec 6, 2026 |
-| [Mark T. Banner Scholarship](https://law.utexas.edu/financial-aid/scholarships/mark-t-banner-scholarship-3/) | $10,000 | Dec 6, 2026 |
 | [David M. Rosenberg Scholarship for Jewish Studies Majors](https://liberalarts.utexas.edu/scjs/undergraduate-studies/scholarships/majors-minors.html) | $2,000 | Dec 7, 2026 |
 | [David M. Rosenberg Scholarship for Jewish Studies Majors](https://liberalarts.utexas.edu/scjs/undergraduate-studies/scholarships/majors-minors.html) | $2,000 | Dec 7, 2026 |
 | [Adele Lorusso Memorial Scholarship Fund - BSW](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Jan 5, 2027 |

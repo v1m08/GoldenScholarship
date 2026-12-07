@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 46,978 scholarships open now · updated Dec 6, 2026
+2,258 schools · 46,963 scholarships open now · updated Dec 7, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
@@ -118,7 +118,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [University of Arizona](AZ/university-of-arizona-104179.md) | 7 | 18 |
 | [Northern Arizona University](AZ/northern-arizona-university-105330.md) | 6 | 11 |
 | [Embry-Riddle Aeronautical University-Prescott](AZ/embry-riddle-aeronautical-university-prescott-104586.md) | 5 | 13 |
-| [Arizona State University Campus Immersion](AZ/arizona-state-university-campus-immersion-104151.md) | 4 | 10 |
+| [Arizona State University Campus Immersion](AZ/arizona-state-university-campus-immersion-104151.md) | 3 | 10 |
 | [Northland Pioneer College](AZ/northland-pioneer-college-105349.md) | 2 | 1 |
 | [Pima Community College](AZ/pima-community-college-105525.md) | 2 | 1 |
 | [Arizona Board of Regents](AZ/arizona-board-of-regents-420802.md) | 1 | 1 |
@@ -567,7 +567,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Iowa State University](IA/iowa-state-university-153603.md) | 52 | 731 |
 | [University of Iowa](IA/university-of-iowa-153658.md) | 36 | 86 |
 | [Waldorf University](IA/waldorf-university-154518.md) | 13 | 18 |
-| [Grand View University](IA/grand-view-university-153375.md) | 12 | 29 |
+| [Grand View University](IA/grand-view-university-153375.md) | 10 | 29 |
 | [Luther College](IA/luther-college-153834.md) | 10 | 16 |
 | [Drake University](IA/drake-university-153269.md) | 8 | 41 |
 | [Northwestern College](IA/northwestern-college-154101.md) | 7 | 3 |
@@ -851,7 +851,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Louisville Presbyterian Theological Seminary](KY/louisville-presbyterian-theological-seminary-157298.md) | 4 | 7 |
 | [Morehead State University](KY/morehead-state-university-157386.md) | 4 | 21 |
 | [Spalding University](KY/spalding-university-157757.md) | 4 | 4 |
-| [University of Louisville](KY/university-of-louisville-157289.md) | 4 | 32 |
 | [Georgetown College](KY/georgetown-college-156745.md) | 2 | 5 |
 | [Kentucky Christian University](KY/kentucky-christian-university-157100.md) | 2 | 10 |
 | [Murray State University](KY/murray-state-university-157401.md) | 2 | 31 |
@@ -859,6 +858,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Frontier Nursing University](KY/frontier-nursing-university-156727.md) | 1 | 0 |
 | [Somerset Community College](KY/somerset-community-college-157711.md) | 1 | 0 |
 | [Transylvania University](KY/transylvania-university-157818.md) | 1 | 8 |
+| [University of Louisville](KY/university-of-louisville-157289.md) | 1 | 32 |
 | [Asbury Theological Seminary](KY/asbury-theological-seminary-156222.md) | 0 | 1 |
 | [Berea College](KY/berea-college-156295.md) | 0 | 4 |
 | [Centre College](KY/centre-college-156408.md) | 0 | 9 |
@@ -1272,7 +1272,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | School | Open | No date |
 | --- | ---: | ---: |
 | [Mississippi State University](MS/mississippi-state-university-176080.md) | 190 | 90 |
-| [Mississippi College](MS/mississippi-college-176053.md) | 18 | 24 |
+| [Mississippi College](MS/mississippi-college-176053.md) | 17 | 24 |
 | [Mississippi University for Women](MS/mississippi-university-for-women-176035.md) | 8 | 34 |
 | [University of Mississippi](MS/university-of-mississippi-176017.md) | 7 | 34 |
 | [Holmes Community College](MS/holmes-community-college-175810.md) | 5 | 16 |
@@ -1580,7 +1580,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [CUNY System Office](NY/cuny-system-office-190035.md) | 9 | 58 |
 | [St. John's University-New York](NY/st-john-s-university-new-york-195809.md) | 8 | 39 |
 | [Canisius University](NY/canisius-university-189705.md) | 6 | 20 |
-| [CUNY Hostos Community College](NY/cuny-hostos-community-college-190585.md) | 6 | 0 |
+| [CUNY Hostos Community College](NY/cuny-hostos-community-college-190585.md) | 5 | 0 |
 | [Hofstra University](NY/hofstra-university-191649.md) | 5 | 5 |
 | [St. John Fisher University](NY/st-john-fisher-university-195720.md) | 4 | 11 |
 | [State University of New York at Plattsburgh](NY/state-university-of-new-york-at-plattsburgh-196246.md) | 4 | 9 |
@@ -1893,7 +1893,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | --- | ---: | ---: |
 | [Westmoreland County Community College](PA/westmoreland-county-community-college-216825.md) | 77 | 0 |
 | [Temple University](PA/temple-university-216339.md) | 47 | 198 |
-| [Pennsylvania State University-Main Campus](PA/pennsylvania-state-university-main-campus-214777.md) | 23 | 306 |
+| [Pennsylvania State University-Main Campus](PA/pennsylvania-state-university-main-campus-214777.md) | 22 | 306 |
 | [Allegheny College](PA/allegheny-college-210669.md) | 16 | 18 |
 | [Duquesne University](PA/duquesne-university-212106.md) | 15 | 51 |
 | [Cairn University-Langhorne](PA/cairn-university-langhorne-215114.md) | 9 | 4 |
@@ -2189,12 +2189,12 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Texas Woman's University](TX/texas-woman-s-university-229179.md) | 615 | 9 |
 | [South Plains College](TX/south-plains-college-228158.md) | 347 | 6 |
 | [Tyler Junior College](TX/tyler-junior-college-229355.md) | 318 | 4 |
-| [The University of Texas at San Antonio](TX/university-of-texas-at-san-antonio-229027.md) | 214 | 3 |
+| [The University of Texas at San Antonio](TX/university-of-texas-at-san-antonio-229027.md) | 213 | 3 |
 | [Vernon College](TX/vernon-college-229504.md) | 145 | 0 |
 | [The University of Texas Medical Branch at Galveston](TX/university-of-texas-medical-branch-at-galveston-228653.md) | 53 | 32 |
-| [The University of Texas at Austin](TX/university-of-texas-at-austin-228778.md) | 40 | 1,272 |
+| [The University of Texas at Austin](TX/university-of-texas-at-austin-228778.md) | 38 | 1,272 |
 | [Wayland Baptist University](TX/wayland-baptist-university-229780.md) | 31 | 8 |
-| [Alvin Community College](TX/alvin-community-college-222567.md) | 29 | 4 |
+| [Alvin Community College](TX/alvin-community-college-222567.md) | 28 | 4 |
 | [Baylor University](TX/baylor-university-223232.md) | 13 | 31 |
 | [Southwestern University](TX/southwestern-university-228343.md) | 10 | 33 |
 | [University of North Texas](TX/university-of-north-texas-227216.md) | 9 | 28 |
@@ -2332,7 +2332,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | --- | ---: | ---: |
 | [Radford University](VA/radford-university-233277.md) | 453 | 11 |
 | [Eastern Virginia Medical School](VA/eastern-virginia-medical-school-231970.md) | 102 | 8 |
-| [Virginia Polytechnic Institute and State University](VA/virginia-polytechnic-institute-and-state-university-233921.md) | 100 | 200 |
+| [Virginia Polytechnic Institute and State University](VA/virginia-polytechnic-institute-and-state-university-233921.md) | 99 | 200 |
 | [James Madison University](VA/james-madison-university-232423.md) | 21 | 659 |
 | [George Mason University](VA/george-mason-university-232186.md) | 10 | 204 |
 | [Virginia Commonwealth University](VA/virginia-commonwealth-university-234030.md) | 10 | 161 |
@@ -2430,7 +2430,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Saint Martin's University](WA/saint-martin-s-university-236452.md) | 2 | 15 |
 | [University of Puget Sound](WA/university-of-puget-sound-236328.md) | 2 | 13 |
 | [University of Washington-Seattle Campus](WA/university-of-washington-seattle-campus-236948.md) | 2 | 6 |
-| [University of Washington-Tacoma Campus](WA/university-of-washington-tacoma-campus-377564.md) | 2 | 6 |
 | [Walla Walla University](WA/walla-walla-university-236896.md) | 2 | 7 |
 | [Academy of Interactive Entertainment](WA/academy-of-interactive-entertainment-482185.md) | 1 | 2 |
 | [Big Bend Community College](WA/big-bend-community-college-234711.md) | 1 | 0 |
@@ -2443,6 +2442,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Renton Technical College](WA/renton-technical-college-236382.md) | 1 | 0 |
 | [Seattle University](WA/seattle-university-236595.md) | 1 | 40 |
 | [The Evergreen State College](WA/evergreen-state-college-235167.md) | 1 | 0 |
+| [University of Washington-Tacoma Campus](WA/university-of-washington-tacoma-campus-377564.md) | 1 | 6 |
 | [Walla Walla Community College](WA/walla-walla-community-college-236887.md) | 1 | 1 |
 | [Whitworth University](WA/whitworth-university-237066.md) | 1 | 27 |
 | [Bastyr University](WA/bastyr-university-235547.md) | 0 | 2 |

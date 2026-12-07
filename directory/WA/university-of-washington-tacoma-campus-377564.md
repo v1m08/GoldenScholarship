@@ -1,12 +1,11 @@
 # University of Washington-Tacoma Campus scholarships
 
-Tacoma, WA · 2 open · 6 with no date listed · 0 closed (not shown)
+Tacoma, WA · 1 open · 6 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-washington-tacoma-campus-377564)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Financial Literacy Scholarship](https://www.tacoma.uw.edu/business/cfw/fl-scholarship-application) | $1,000 | Dec 6, 2026 |
 | [Alumni Reunion, Class Gift & Spence Scholarships](https://scholarships.uw.edu/) |  | Apr 30, 2027 |
 | [Bonderman Fellowship](https://scholarships.uw.edu/) | $26,000 | not listed |
 | [Mary Gates Leadership Scholarship](https://scholarships.uw.edu/) |  | not listed |

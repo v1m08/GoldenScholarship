@@ -1,12 +1,11 @@
 # Arizona State University Campus Immersion scholarships
 
-Tempe, AZ · 4 open · 10 with no date listed · 1 closed (not shown)
+Tempe, AZ · 3 open · 10 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/arizona-state-university-campus-immersion-104151)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Boren Awards](https://veterans.asu.edu/scholarships) | $30,000 | Dec 6, 2026 |
 | [Pat Tillman Veterans Center Scholarship](https://veterans.asu.edu/scholarships) |  | Feb 24, 2027 |
 | [Goldwater Scholarship](https://veterans.asu.edu/scholarships) | $7,500 | Nov 25, 2027 |
 | [Truman Scholarship](https://veterans.asu.edu/scholarships) | $30,000 | Nov 25, 2027 |
