@@ -25,16 +25,24 @@ const README_SCHOOLS = 60; // schools in the README's own table
 const FILE_ROWS = 1500; // most rows in one school file
 
 async function get(pathAndQuery, attempt = 0) {
-  const res = await fetch(`${URL_BASE}/rest/v1/${pathAndQuery}`, {
-    headers: { apikey: KEY, Authorization: `Bearer ${KEY}` },
-  });
-  if (res.ok) return res.json();
-  // The database can time out on a cold start; try again before giving up.
+  let failure;
+  try {
+    const res = await fetch(`${URL_BASE}/rest/v1/${pathAndQuery}`, {
+      headers: { apikey: KEY, Authorization: `Bearer ${KEY}` },
+    });
+    // Read the body here: a connection can also drop halfway through it.
+    if (res.ok) return await res.json();
+    failure = new Error(`${res.status} ${await res.text()}`);
+  } catch (err) {
+    failure = err;
+  }
+  // The database can time out when cold, or close a connection mid-answer;
+  // back off and try again.
   if (attempt < 3) {
     await new Promise((r) => setTimeout(r, 800 * (attempt + 1)));
     return get(pathAndQuery, attempt + 1);
   }
-  throw new Error(`${res.status} ${await res.text()}`);
+  throw failure;
 }
 
 // Reads a whole table by walking forward from the last key seen, which stays

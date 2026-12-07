@@ -21,16 +21,24 @@ if (!URL_BASE || !KEY) {
 }
 
 async function get(pathAndQuery, attempt = 0) {
-  const res = await fetch(`${URL_BASE}/rest/v1/${pathAndQuery}`, {
-    headers: { apikey: KEY, Authorization: `Bearer ${KEY}` },
-  });
-  if (res.ok) return res.json();
-  // The database can time out when cold; back off and try again.
+  let failure;
+  try {
+    const res = await fetch(`${URL_BASE}/rest/v1/${pathAndQuery}`, {
+      headers: { apikey: KEY, Authorization: `Bearer ${KEY}` },
+    });
+    // Read the body here: a connection can also drop halfway through it.
+    if (res.ok) return await res.json();
+    failure = new Error(`${res.status} ${await res.text()}`);
+  } catch (err) {
+    failure = err;
+  }
+  // The database can time out when cold, or close a connection mid-answer;
+  // back off and try again.
   if (attempt < 6) {
     await new Promise((r) => setTimeout(r, 1000 * (attempt + 1)));
     return get(pathAndQuery, attempt + 1);
   }
-  throw new Error(`${res.status} ${await res.text()}`);
+  throw failure;
 }
 
 // Walks a table forward from the last key seen, which stays fast at any depth.

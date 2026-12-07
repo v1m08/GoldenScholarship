@@ -14,7 +14,7 @@ const known = new Set<number>(ids as number[]);
 //
 // It also answers addresses this site has never had (another site's old
 // WordPress paths, which crawlers keep asking for) with "gone", so they stop.
-const NEVER_HERE = /^\/(category|tag|author)(\/|$)|^\/sitemap-hot-[^/]*\.xml$/;
+const NEVER_HERE = /^\/(category|tag|author|layout-[^/]*)(\/|$)|\/page\/\d+\/?$|^\/sitemap-hot-[^/]*\.xml$/;
 
 const NOT_FOUND = `<!doctype html>
 <html lang="en">
@@ -47,5 +47,5 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/schools/:slug", "/category/:path*", "/tag/:path*", "/author/:path*", "/sitemap-hot-:rest"],
+  matcher: ["/schools/:slug", "/category/:path*", "/tag/:path*", "/author/:path*", "/layout-:rest/:path*", "/:first/page/:n", "/sitemap-hot-:rest"],
 };
