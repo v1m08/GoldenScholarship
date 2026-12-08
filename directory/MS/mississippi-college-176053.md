@@ -1,12 +1,11 @@
 # Mississippi College scholarships
 
-Clinton, MS · 17 open · 24 with no date listed · 3 closed (not shown)
+Clinton, MS · 16 open · 24 with no date listed · 4 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/mississippi-college-176053)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Dedicated Volunteer Scholarship](https://law.mc.edu/admissions/tuition-financial-aid/scholarships) |  | Dec 7, 2026 |
 | [Renewed Horizons Scholarship](https://law.mc.edu/admissions/tuition-financial-aid/scholarships) |  | Dec 21, 2026 |
 | [Single Parent Scholarship](https://law.mc.edu/admissions/tuition-financial-aid/scholarships) |  | Dec 28, 2026 |
 | [RMD Law 2026 Scholarship Opportunity](https://law.mc.edu/admissions/tuition-financial-aid/scholarships) |  | Dec 30, 2026 |

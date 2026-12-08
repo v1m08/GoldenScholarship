@@ -1,13 +1,11 @@
 # Towson University scholarships
 
-Towson, MD · 28 open · 83 with no date listed · 7 closed (not shown)
+Towson, MD · 26 open · 83 with no date listed · 9 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/towson-university-164076)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Steve Kasin Scholarship](https://towson.academicworks.com/opportunities/10047) | $1,000 | Dec 7, 2026 |
-| [Steven Kasin Operating Scholarship](https://www.towson.edu/chp/departments/kinesiology/scholarships.html) |  | Dec 7, 2026 |
 | [Department of English General Scholarship](https://towson.academicworks.com/opportunities/9708) | $500 | Dec 23, 2026 |
 | [Joan Durham King Travel Abroad Scholarship](https://towson.academicworks.com/opportunities/9717) |  | Dec 31, 2026 |
 | [Outstanding Maryland High School Student Scholarship](https://www.towson.edu/cofac/departments/art/scholarships.html) |  | Jan 1, 2027 |

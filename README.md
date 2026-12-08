@@ -28,11 +28,11 @@
       <td align="center"><b>151,331</b><br /><sub>scholarships</sub></td>
       <td align="center"><b>2,258</b><br /><sub>schools</sub></td>
       <td align="center"><b>11,964</b><br /><sub>foundations</sub></td>
-      <td align="center"><b>53,514</b><br /><sub>open right now</sub></td>
+      <td align="center"><b>53,481</b><br /><sub>open right now</sub></td>
     </tr>
   </table>
 
-  <sub>Listings updated Dec 7, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
+  <sub>Listings updated Dec 8, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
 </div>
 
 ## Contents
@@ -69,7 +69,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | School | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Cheatham-White Four-Year Scholarship](https://www.wssu.edu/admissions/scholarships-and-financial-aid/scholarships/cheatham-white-four-year-scholarship.html) | [Winston-Salem State University](directory/NC/winston-salem-state-university-199999.md) |  | Dec 8, 2026 |
 | [UMBC Winter Session Scholarship](https://umbc.academicworks.com/opportunities/8592) | [University of Maryland-Baltimore County](directory/MD/university-of-maryland-baltimore-county-163268.md) |  | Dec 9, 2026 |
 | [Montgomery College's STEM Scholars Program](https://www.montgomerycollege.edu/academics/honors/stem-scholars-program.html) | [Montgomery College](directory/MD/montgomery-college-163426.md) | $5,400 | Dec 9, 2026 |
 | [Graduating Student and Transfer Scholarships](https://www.sunywcc.edu/apply-enroll/financial-aid/scholarships/graduating-student-and-transfer-scholarships/) | [SUNY Westchester Community College](directory/NY/suny-westchester-community-college-197294.md) | $55,000 | Dec 9, 2026 |
@@ -169,6 +168,7 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [A+ Scholarship](https://www.mcckc.edu/financial-aid/aplus.aspx) | [Metropolitan Community College-Kansas City](directory/MO/metropolitan-community-college-kansas-city-177995.md) | $240 | Dec 15, 2026 |
 | [The Yarka Vendrinska Photojournalism Memorial Scholarship](https://cod.academicworks.com/opportunities/7310) | [College of DuPage](directory/IL/college-of-dupage-144865.md) | $3,000 | Dec 15, 2026 |
 | [Visit award](https://www.bluffton.edu/admissions/financialaid/scholarships/index.aspx) | [Bluffton University](directory/OH/bluffton-university-201371.md) | $1,000 | Dec 15, 2026 |
+| [Moreau Scholarship](https://www.stedwards.edu/cost-and-aid/scholarships) | [Saint Edward's University](directory/TX/saint-edward-s-university-227845.md) | $5,000 | Dec 15, 2026 |
 
 </details>
 
@@ -177,8 +177,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [North Carolina State Elks Association Nursing Scholarship](https://www.ncelks.org/nursing-scholarship) | North Carolina State Elks Association | $1,000 | Dec 8, 2026 |
-| [Thierry Rautureau Scholarship Fund](https://www.afseattle.org/learn-french/scholarships/) | Alliance Francaise De Seattle |  | Dec 8, 2026 |
 | [TAAC Hailey King Memorial Scholarship](https://www.lccc.edu/paying-for-college/scholarships/transfer-scholarships/) | Lehigh Carbon Community College Foundation | $1,000 | Dec 9, 2026 |
 | [Undergraduate Transfer Scholarship](https://www.jkcf.org/our-scholarships/undergraduate-transfer-scholarship/how-to-apply/) | Jack Kent Cooke Foundation | $55,000 | Dec 9, 2026 |
 | [Burress Injury Law Scholarships](https://www.mytexasfirm.com/scholarship) | Burress Injury Law | $5,000 | Dec 9, 2026 |
@@ -217,6 +215,8 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | Marvin Boyer Memorial Scholarship Fund | Marvin Boyer Memorial Scholarship Fund | $10,000 | Dec 15, 2026 |
 | [Sally Roberts Scholarship Award](https://oagc.com/resources/scholarships/) | Ohio Association for Gifted Children |  | Dec 15, 2026 |
 | [The D Kim Foundation for the History of Science and Technology in East Asia Inc](https://dkimfoundation.org/) | The D Kim Foundation for the History of Science and Technology in East Asia Inc | $2,500–$60,000 | Dec 15, 2026 |
+| [Ohio CattleWomen's Association Scholarship](https://www.ohiocattlewomen.com/our-impact) | Ohio CattleWomen's Assocation | $1,000 | Dec 15, 2026 |
+| [Volunteer Service Scholarship](https://www.farmermorris.com/about/scholarship/) | Farmer & Morris Law, PLLC |  | Dec 15, 2026 |
 
 [All 32,984 open to any school →](directory/any-school.md)
 

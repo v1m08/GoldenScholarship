@@ -1,6 +1,6 @@
 # Open to students at any school
 
-32,984 scholarships from 11,964 foundations and organizations · 6,551 open with a date · 24,211 with no date listed
+32,984 scholarships from 11,964 foundations and organizations · 6,544 open with a date · 24,211 with no date listed
 
 Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F) to search for yours.
 
@@ -10,13 +10,6 @@ Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Dedicated Volunteer Scholarship](https://www.accesslex.org/databank) | Accesslex Institute |  | Dec 7, 2026 |
-| [CCCAT Community Service Scholarship](https://www.cccat.org/cccat-community-service-scholarship.html) | Cross Country Coaches Association of Texas |  | Dec 7, 2026 |
-| The Sal Gargiulo Local 12 Scholarship Fund | The Sal Gargiulo Local 12 Scholarship Fund |  | Dec 7, 2026 |
-| [Henley & Henley Law Scholarship](https://www.lsc.edu/foundation/scholarship-opportunities/external-scholarship-opportunities/) | Lake Superior College Foundation Inc |  | Dec 7, 2026 |
-| [Horticultural Scholarship](https://plantwny.com/scholarships/) | Western New York Nurserymen'S Association Foundation Inc |  | Dec 7, 2026 |
-| [LAFCA Ruth Batchelor Scholarship](https://www.moorparkcollege.edu/departments/student-services/scholarship-office/scholarship-search-databases) | Los Angeles Film Critics Association (LAFCA), with support from Rotten Tomatoes | $3,000 | Dec 7, 2026 |
-| [Tx.Milesplit Scholarship](https://www.cccat.org/txmilesplit-scholarship.html) | Cross Country Coaches Association of Texas |  | Dec 7, 2026 |
 | [North Carolina State Elks Association Nursing Scholarship](https://www.ncelks.org/nursing-scholarship) | North Carolina State Elks Association | $1,000 | Dec 8, 2026 |
 | [Thierry Rautureau Scholarship Fund](https://www.afseattle.org/learn-french/scholarships/) | Alliance Francaise De Seattle |  | Dec 8, 2026 |
 | [TAAC Hailey King Memorial Scholarship](https://www.lccc.edu/paying-for-college/scholarships/transfer-scholarships/) | Lehigh Carbon Community College Foundation | $1,000 | Dec 9, 2026 |

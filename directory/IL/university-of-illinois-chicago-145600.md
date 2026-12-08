@@ -1,12 +1,11 @@
 # University of Illinois Chicago scholarships
 
-Chicago, IL · 3 open · 10 with no date listed · 1 closed (not shown)
+Chicago, IL · 2 open · 10 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-illinois-chicago-145600)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [George Krambles Transportation Scholarship](https://utc.uic.edu/engage/scholarships-and-funding/krambles-award/) | $1,000 | Dec 7, 2026 |
 | [Chancellor's Fellows Award (AIM HIGH)](https://admissions.uic.edu/undergraduate/requirements-deadlines/deadlines/priority-scholarship-date) | $5,000–$7,500 | Nov 2, 2027 |
 | [President's Award Program](https://admissions.uic.edu/undergraduate/requirements-deadlines/deadlines/priority-scholarship-date) | $5,000 | Nov 2, 2027 |
 | [A scholarship for high achieving City Colleges of Chicago (CCC) students](https://admissions.uic.edu/undergraduate/requirements-deadlines/deadlines/priority-scholarship-date/transfer-chancellors-fellows-aim-high-star-scholarship) | $5,000 | not listed |

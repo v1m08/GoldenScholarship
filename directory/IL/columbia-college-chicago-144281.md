@@ -1,12 +1,11 @@
 # Columbia College Chicago scholarships
 
-Chicago, IL · 71 open · 42 with no date listed · 6 closed (not shown)
+Chicago, IL · 70 open · 42 with no date listed · 7 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/columbia-college-chicago-144281)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Columbia Internship Award](https://www.colum.edu/student-financial-services/scholarships/columbia-internship-award) | $2,500 | Dec 7, 2026 |
 | [Faculty Recognition Award](https://www.colum.edu/student-financial-services/scholarships/faculty-recognition-award) |  | Jan 15, 2027 |
 | [Aiko Nakane Fellowship](https://www.colum.edu/student-financial-services/scholarships/aiko-nakane-fellowship) | $5,000 | Feb 1, 2027 |
 | [Al Parker Excellence in Radio Scholarship](https://www.colum.edu/columbia-central/scholarships/al-parker) | $6,000 | Feb 1, 2027 |

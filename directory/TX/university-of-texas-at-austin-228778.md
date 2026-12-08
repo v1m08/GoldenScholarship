@@ -1,13 +1,11 @@
 # The University of Texas at Austin scholarships
 
-Austin, TX · 38 open · 1,272 with no date listed · 36 closed (not shown)
+Austin, TX · 36 open · 1,272 with no date listed · 38 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-texas-at-austin-228778)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [David M. Rosenberg Scholarship for Jewish Studies Majors](https://liberalarts.utexas.edu/scjs/undergraduate-studies/scholarships/majors-minors.html) | $2,000 | Dec 7, 2026 |
-| [David M. Rosenberg Scholarship for Jewish Studies Majors](https://liberalarts.utexas.edu/scjs/undergraduate-studies/scholarships/majors-minors.html) | $2,000 | Dec 7, 2026 |
 | [Adele Lorusso Memorial Scholarship Fund - BSW](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Jan 5, 2027 |
 | [Albert and Jessie Cudlipp Memorial Scholarship Endowment](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Jan 15, 2027 |
 | [Terry Foundation Scholarship](https://utexas.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Jan 15, 2027 |

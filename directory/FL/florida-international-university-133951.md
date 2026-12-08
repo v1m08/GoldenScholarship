@@ -1,15 +1,11 @@
 # Florida International University scholarships
 
-Miami, FL · 24 open · 27 with no date listed · 42 closed (not shown)
+Miami, FL · 20 open · 27 with no date listed · 46 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/florida-international-university-133951)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [B&N Book Scholarship](https://fiu.academicworks.com/opportunities/22843) | $300 | Dec 7, 2026 |
-| [John Bell Construction Scholarship](https://fiu.academicworks.com/opportunities/22722) |  | Dec 7, 2026 |
-| [Padron Family Foundation Scholarship](https://fiu.academicworks.com/opportunities/22982) | $1,600 | Dec 7, 2026 |
-| [Panorama Travel Scholarship](https://fiu.academicworks.com/opportunities/22923) |  | Dec 7, 2026 |
 | [MSIRE Jerome Bain Scholarship](https://fiu.academicworks.com/opportunities/22870) | $2,500 | Dec 11, 2026 |
 | [Undergraduate Ronald E. McNair Achievement Program](https://fiu.academicworks.com/opportunities/22786) |  | Dec 19, 2026 |
 | [The Florida Executive Forum "All in" Graduate Business Scholarship](https://fiu.academicworks.com/opportunities/22931) |  | Dec 20, 2026 |

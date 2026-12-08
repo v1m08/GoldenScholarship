@@ -1,12 +1,11 @@
 # Tennessee State University scholarships
 
-Nashville, TN · 9 open · 187 with no date listed · 127 closed (not shown)
+Nashville, TN · 8 open · 187 with no date listed · 128 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/tennessee-state-university-221838)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [The Lettie Pate Whitehead Scholarship](https://tnstate.academicworks.com/opportunities/22360) |  | Dec 7, 2026 |
 | [Tennessee State University Academic Higher Achiever Scholarship](https://tnstate.academicworks.com/opportunities/17017) |  | Jan 22, 2027 |
 | [Emmett H. Turner Scholarship](https://www.cfmt.org/funds/emmett-h-turner-scholarship-fund/) |  | Feb 1, 2027 |
 | [Raleigh Wilson Scholarship](https://tnstate.academicworks.com/opportunities/14754) | $1,738 | Mar 1, 2027 |

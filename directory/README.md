@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 46,963 scholarships open now · updated Dec 7, 2026
+2,258 schools · 46,937 scholarships open now · updated Dec 8, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
@@ -405,7 +405,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | --- | ---: | ---: |
 | [Florida State University](FL/florida-state-university-134097.md) | 662 | 37 |
 | [Eastern Florida State College](FL/eastern-florida-state-college-132693.md) | 230 | 23 |
-| [Florida International University](FL/florida-international-university-133951.md) | 24 | 27 |
+| [Florida International University](FL/florida-international-university-133951.md) | 20 | 27 |
 | [University of Florida](FL/university-of-florida-134130.md) | 16 | 85 |
 | [Florida Atlantic University](FL/florida-atlantic-university-133669.md) | 12 | 51 |
 | [Florida Gulf Coast University](FL/florida-gulf-coast-university-433660.md) | 7 | 13 |
@@ -636,7 +636,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Waubonsee Community College](IL/waubonsee-community-college-149727.md) | 179 | 8 |
 | [Southern Illinois University Edwardsville](IL/southern-illinois-university-edwardsville-149231.md) | 113 | 41 |
 | [Lutheran School of Theology at Chicago](IL/lutheran-school-of-theology-at-chicago-146728.md) | 89 | 0 |
-| [Columbia College Chicago](IL/columbia-college-chicago-144281.md) | 71 | 42 |
+| [Columbia College Chicago](IL/columbia-college-chicago-144281.md) | 70 | 42 |
 | [Shawnee Community College](IL/shawnee-community-college-148821.md) | 37 | 0 |
 | [DePaul University](IL/depaul-university-144740.md) | 31 | 65 |
 | [College of DuPage](IL/college-of-dupage-144865.md) | 13 | 4 |
@@ -654,11 +654,10 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [College of Lake County](IL/college-of-lake-county-146472.md) | 5 | 1 |
 | [Illinois Valley Community College](IL/illinois-valley-community-college-145831.md) | 5 | 4 |
 | [Lewis and Clark Community College](IL/lewis-and-clark-community-college-146603.md) | 4 | 0 |
-| [Augustana College](IL/augustana-college-143084.md) | 3 | 24 |
 | [Lakeview College of Nursing](IL/lakeview-college-of-nursing-146533.md) | 3 | 0 |
 | [Millikin University](IL/millikin-university-147244.md) | 3 | 8 |
 | [Quincy University](IL/quincy-university-148131.md) | 3 | 7 |
-| [University of Illinois Chicago](IL/university-of-illinois-chicago-145600.md) | 3 | 10 |
+| [Augustana College](IL/augustana-college-143084.md) | 2 | 24 |
 | [Benedictine University](IL/benedictine-university-145619.md) | 2 | 28 |
 | [Bradley University](IL/bradley-university-143358.md) | 2 | 532 |
 | [Carl Sandburg College](IL/carl-sandburg-college-143613.md) | 2 | 10 |
@@ -672,6 +671,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [School of the Art Institute of Chicago](IL/school-of-the-art-institute-of-chicago-143048.md) | 2 | 2 |
 | [Southeastern Illinois College](IL/southeastern-illinois-college-148937.md) | 2 | 6 |
 | [Southwestern Illinois College](IL/southwestern-illinois-college-143215.md) | 2 | 6 |
+| [University of Illinois Chicago](IL/university-of-illinois-chicago-145600.md) | 2 | 10 |
 | [University of Illinois Springfield](IL/university-of-illinois-springfield-148654.md) | 2 | 7 |
 | [VanderCook College of Music](IL/vandercook-college-of-music-149639.md) | 2 | 22 |
 | [William Rainey Harper College](IL/william-rainey-harper-college-149842.md) | 2 | 21 |
@@ -684,7 +684,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Kaskaskia College](IL/kaskaskia-college-146366.md) | 1 | 2 |
 | [Lewis University](IL/lewis-university-146612.md) | 1 | 93 |
 | [Meadville Theological School of Lombard College](IL/meadville-theological-school-of-lombard-college-147031.md) | 1 | 2 |
-| [Moraine Valley Community College](IL/moraine-valley-community-college-147378.md) | 1 | 0 |
 | [National Louis University](IL/national-louis-university-147536.md) | 1 | 5 |
 | [Rock Valley College](IL/rock-valley-college-148380.md) | 1 | 206 |
 | [Spertus College](IL/spertus-college-148982.md) | 1 | 3 |
@@ -711,6 +710,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Lincoln Land Community College](IL/lincoln-land-community-college-146685.md) | 0 | 2 |
 | [McHenry County College](IL/mchenry-county-college-147004.md) | 0 | 7 |
 | [Moody Bible Institute](IL/moody-bible-institute-147369.md) | 0 | 2 |
+| [Moraine Valley Community College](IL/moraine-valley-community-college-147378.md) | 0 | 0 |
 | [Morton College](IL/morton-college-147411.md) | 0 | 3 |
 | [National University of Health Sciences](IL/national-university-of-health-sciences-147590.md) | 0 | 6 |
 | [North Central College](IL/north-central-college-147660.md) | 0 | 1 |
@@ -908,7 +908,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [University of Massachusetts-Amherst](MA/university-of-massachusetts-amherst-166629.md) | 179 | 96 |
+| [University of Massachusetts-Amherst](MA/university-of-massachusetts-amherst-166629.md) | 176 | 96 |
 | [Salem State University](MA/salem-state-university-167729.md) | 131 | 62 |
 | [University of Massachusetts-Dartmouth](MA/university-of-massachusetts-dartmouth-167987.md) | 67 | 257 |
 | [Boston College](MA/boston-college-164924.md) | 12 | 6 |
@@ -991,7 +991,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [College of Southern Maryland](MD/college-of-southern-maryland-162122.md) | 87 | 2 |
 | [University of Baltimore](MD/university-of-baltimore-161873.md) | 67 | 10 |
 | [Frederick Community College](MD/frederick-community-college-162557.md) | 43 | 0 |
-| [Towson University](MD/towson-university-164076.md) | 28 | 83 |
+| [Towson University](MD/towson-university-164076.md) | 26 | 83 |
 | [University of Maryland-Baltimore County](MD/university-of-maryland-baltimore-county-163268.md) | 20 | 6 |
 | [University of Maryland-College Park](MD/university-of-maryland-college-park-163286.md) | 15 | 120 |
 | [Hagerstown Community College](MD/hagerstown-community-college-162690.md) | 7 | 11 |
@@ -1066,7 +1066,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Macomb Community College](MI/macomb-community-college-170790.md) | 110 | 1 |
 | [North Central Michigan College](MI/north-central-michigan-college-171395.md) | 100 | 2 |
 | [Monroe County Community College](MI/monroe-county-community-college-171225.md) | 92 | 3 |
-| [Concordia University Ann Arbor](MI/concordia-university-ann-arbor-169363.md) | 41 | 41 |
+| [Concordia University Ann Arbor](MI/concordia-university-ann-arbor-169363.md) | 40 | 41 |
 | [Bay Mills Community College](MI/bay-mills-community-college-380359.md) | 23 | 36 |
 | [Michigan Technological University](MI/michigan-technological-university-171128.md) | 14 | 26 |
 | [Wayne State University](MI/wayne-state-university-172644.md) | 10 | 126 |
@@ -1272,7 +1272,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | School | Open | No date |
 | --- | ---: | ---: |
 | [Mississippi State University](MS/mississippi-state-university-176080.md) | 190 | 90 |
-| [Mississippi College](MS/mississippi-college-176053.md) | 17 | 24 |
+| [Mississippi College](MS/mississippi-college-176053.md) | 16 | 24 |
 | [Mississippi University for Women](MS/mississippi-university-for-women-176035.md) | 8 | 34 |
 | [University of Mississippi](MS/university-of-mississippi-176017.md) | 7 | 34 |
 | [Holmes Community College](MS/holmes-community-college-175810.md) | 5 | 16 |
@@ -1571,7 +1571,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [SUNY Brockport](NY/suny-brockport-196121.md) | 360 | 23 |
 | [SUNY College of Technology at Canton](NY/suny-college-of-technology-at-canton-196015.md) | 259 | 0 |
 | [Suffolk County Community College](NY/suffolk-county-community-college-366395.md) | 191 | 4 |
-| [University at Buffalo](NY/university-at-buffalo-196088.md) | 152 | 11 |
+| [University at Buffalo](NY/university-at-buffalo-196088.md) | 145 | 11 |
 | [Ulster County Community College](NY/ulster-county-community-college-196699.md) | 132 | 0 |
 | [SUNY Maritime College](NY/suny-maritime-college-196291.md) | 62 | 16 |
 | [SUNY Buffalo State University](NY/suny-buffalo-state-university-196130.md) | 44 | 6 |
@@ -2124,7 +2124,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [The University of Tennessee-Knoxville](TN/university-of-tennessee-knoxville-221759.md) | 17 | 54 |
 | [The University of Tennessee-Chattanooga](TN/university-of-tennessee-chattanooga-221740.md) | 16 | 28 |
 | [East Tennessee State University](TN/east-tennessee-state-university-220075.md) | 10 | 49 |
-| [Tennessee State University](TN/tennessee-state-university-221838.md) | 9 | 187 |
+| [Tennessee State University](TN/tennessee-state-university-221838.md) | 8 | 187 |
 | [Southwest Tennessee Community College](TN/southwest-tennessee-community-college-221485.md) | 6 | 45 |
 | [Belmont University](TN/belmont-university-219709.md) | 5 | 18 |
 | [Bryan College-Dayton](TN/bryan-college-dayton-219790.md) | 4 | 12 |
@@ -2192,7 +2192,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [The University of Texas at San Antonio](TX/university-of-texas-at-san-antonio-229027.md) | 213 | 3 |
 | [Vernon College](TX/vernon-college-229504.md) | 145 | 0 |
 | [The University of Texas Medical Branch at Galveston](TX/university-of-texas-medical-branch-at-galveston-228653.md) | 53 | 32 |
-| [The University of Texas at Austin](TX/university-of-texas-at-austin-228778.md) | 38 | 1,272 |
+| [The University of Texas at Austin](TX/university-of-texas-at-austin-228778.md) | 36 | 1,272 |
 | [Wayland Baptist University](TX/wayland-baptist-university-229780.md) | 31 | 8 |
 | [Alvin Community College](TX/alvin-community-college-222567.md) | 28 | 4 |
 | [Baylor University](TX/baylor-university-223232.md) | 13 | 31 |
@@ -2474,7 +2474,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Waukesha County Technical College](WI/waukesha-county-technical-college-240125.md) | 77 | 0 |
 | [University of Wisconsin-Superior](WI/university-of-wisconsin-superior-240426.md) | 62 | 19 |
 | [Western Technical College](WI/western-technical-college-240170.md) | 45 | 25 |
-| [Concordia University-Wisconsin](WI/concordia-university-wisconsin-238616.md) | 25 | 39 |
+| [Concordia University-Wisconsin](WI/concordia-university-wisconsin-238616.md) | 24 | 39 |
 | [Marquette University](WI/marquette-university-239105.md) | 15 | 16 |
 | [Carthage College](WI/carthage-college-238476.md) | 8 | 19 |
 | [University of Wisconsin-Green Bay](WI/university-of-wisconsin-green-bay-240277.md) | 6 | 18 |

@@ -1,18 +1,11 @@
 # University at Buffalo scholarships
 
-Buffalo, NY · 152 open · 11 with no date listed · 871 closed (not shown)
+Buffalo, NY · 145 open · 11 with no date listed · 878 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-at-buffalo-196088)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Daniel and Gail Alexander Scholarships](https://buffalo.academicworks.com/opportunities/24199) |  | Dec 7, 2026 |
-| [David Paul Hughes, MD Memorial Scholarship](https://buffalo.academicworks.com/opportunities/24690) |  | Dec 7, 2026 |
-| [Dr. Romesh K. and Mrs. Neelam Kohli Medical Student Scholarship Fund](https://buffalo.academicworks.com/opportunities/25771) |  | Dec 7, 2026 |
-| [Palliative Medicine Excellence Fund for Medical Students](https://buffalo.academicworks.com/opportunities/24602) |  | Dec 7, 2026 |
-| [Robert F. Reed, MD '88 and Karen S. Reed, MD '88 Medical Student Scholarship](https://buffalo.academicworks.com/opportunities/26185) |  | Dec 7, 2026 |
-| [Vazquez Family Medical Student Scholarship](https://buffalo.academicworks.com/opportunities/25277) |  | Dec 7, 2026 |
-| [Walter S. Goodale Scholarship](https://buffalo.academicworks.com/opportunities/25362) |  | Dec 7, 2026 |
 | [Bugelski Fellowship Endowment Fund](https://buffalo.academicworks.com/opportunities/25910) |  | Dec 11, 2026 |
 | [Dr. Helen Lees Biomedical Sciences Award for Veterans](https://buffalo.academicworks.com/opportunities/25788) |  | Dec 15, 2026 |
 | [You Belong Scholars Program](https://buffalo.academicworks.com/opportunities/25868) | $500–$2,000 | Dec 15, 2026 |

@@ -1,12 +1,11 @@
 # Augustana College scholarships
 
-Rock Island, IL · 3 open · 24 with no date listed · 1 closed (not shown)
+Rock Island, IL · 2 open · 24 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/augustana-college-143084)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Mission and Meaning Scholarship](https://www.augustana.edu/admissions/scholarships) | $1,000 | Dec 7, 2026 |
 | [Lucken Environmental Geology Scholarship](https://www.augustana.edu/academics/areas-of-study/geology/lucken-scholarship) | $8,000 | Mar 1, 2027 |
 | [Campus Visit Grant](https://www.augustana.edu/admissions/scholarships) | $4,000 | May 1, 2027 |
 | [Alumni Scholarship](https://www.augustana.edu/admissions/scholarships) | $1,000 | not listed |
