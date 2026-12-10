@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 46,937 scholarships open now · updated Dec 8, 2026
+2,258 schools · 46,936 scholarships open now · updated Dec 9, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
@@ -1341,7 +1341,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Sampson Community College](NC/sampson-community-college-199625.md) | 2 | 3 |
 | [University of North Carolina at Chapel Hill](NC/university-of-north-carolina-at-chapel-hill-199120.md) | 2 | 7 |
 | [Western Carolina University](NC/western-carolina-university-200004.md) | 2 | 648 |
-| [Winston-Salem State University](NC/winston-salem-state-university-199999.md) | 2 | 1 |
 | [Appalachian State University](NC/appalachian-state-university-197869.md) | 1 | 2 |
 | [Barton College](NC/barton-college-197911.md) | 1 | 1 |
 | [Belmont Abbey College](NC/belmont-abbey-college-197984.md) | 1 | 13 |
@@ -1370,6 +1369,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Wake Technical Community College](NC/wake-technical-community-college-199856.md) | 1 | 1 |
 | [Wayne Community College](NC/wayne-community-college-199892.md) | 1 | 1 |
 | [Wilson Community College](NC/wilson-community-college-199953.md) | 1 | 8 |
+| [Winston-Salem State University](NC/winston-salem-state-university-199999.md) | 1 | 1 |
 | [Bladen Community College](NC/bladen-community-college-198011.md) | 0 | 60 |
 | [Blue Ridge Community College](NC/blue-ridge-community-college-198039.md) | 0 | 1 |
 | [Brunswick Community College](NC/brunswick-community-college-198084.md) | 0 | 2 |

@@ -1,6 +1,6 @@
 # Open to students at any school
 
-32,984 scholarships from 11,964 foundations and organizations · 6,544 open with a date · 24,211 with no date listed
+32,984 scholarships from 11,964 foundations and organizations · 6,542 open with a date · 24,211 with no date listed
 
 Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F) to search for yours.
 
@@ -10,8 +10,6 @@ Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [North Carolina State Elks Association Nursing Scholarship](https://www.ncelks.org/nursing-scholarship) | North Carolina State Elks Association | $1,000 | Dec 8, 2026 |
-| [Thierry Rautureau Scholarship Fund](https://www.afseattle.org/learn-french/scholarships/) | Alliance Francaise De Seattle |  | Dec 8, 2026 |
 | [TAAC Hailey King Memorial Scholarship](https://www.lccc.edu/paying-for-college/scholarships/transfer-scholarships/) | Lehigh Carbon Community College Foundation | $1,000 | Dec 9, 2026 |
 | [Undergraduate Transfer Scholarship](https://www.jkcf.org/our-scholarships/undergraduate-transfer-scholarship/how-to-apply/) | Jack Kent Cooke Foundation | $55,000 | Dec 9, 2026 |
 | [Burress Injury Law Scholarships](https://www.mytexasfirm.com/scholarship) | Burress Injury Law | $5,000 | Dec 9, 2026 |

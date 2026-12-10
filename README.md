@@ -28,11 +28,11 @@
       <td align="center"><b>151,331</b><br /><sub>scholarships</sub></td>
       <td align="center"><b>2,258</b><br /><sub>schools</sub></td>
       <td align="center"><b>11,964</b><br /><sub>foundations</sub></td>
-      <td align="center"><b>53,481</b><br /><sub>open right now</sub></td>
+      <td align="center"><b>53,478</b><br /><sub>open right now</sub></td>
     </tr>
   </table>
 
-  <sub>Listings updated Dec 8, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
+  <sub>Listings updated Dec 9, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
 </div>
 
 ## Contents
@@ -69,16 +69,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | School | Amount | Deadline |
 | --- | --- | --- | --- |
-| [UMBC Winter Session Scholarship](https://umbc.academicworks.com/opportunities/8592) | [University of Maryland-Baltimore County](directory/MD/university-of-maryland-baltimore-county-163268.md) |  | Dec 9, 2026 |
-| [Montgomery College's STEM Scholars Program](https://www.montgomerycollege.edu/academics/honors/stem-scholars-program.html) | [Montgomery College](directory/MD/montgomery-college-163426.md) | $5,400 | Dec 9, 2026 |
-| [Graduating Student and Transfer Scholarships](https://www.sunywcc.edu/apply-enroll/financial-aid/scholarships/graduating-student-and-transfer-scholarships/) | [SUNY Westchester Community College](directory/NY/suny-westchester-community-college-197294.md) | $55,000 | Dec 9, 2026 |
-| [Renaissance Scholar Honors Program](https://www.montgomerycollege.edu/academics/honors/renaissance-scholars.html) | [Montgomery College](directory/MD/montgomery-college-163426.md) | $5,400 | Dec 9, 2026 |
-| [Jack Kent Cooke Scholarship](https://www.cerrocoso.edu/enrollment-aid/scholarships/) | [Cerro Coso Community College](directory/CA/cerro-coso-community-college-111896.md) | $1,000 | Dec 9, 2026 |
-| [Jack Kent Cooke Undergraduate Transfer Scholarship](https://www.lbcc.edu/post/campus-scholarship-opportunities) | [Long Beach City College](directory/CA/long-beach-city-college-117645.md) | $55,000 | Dec 9, 2026 |
-| [Burress Injury Law Underdog Scholarship](https://www.cuaa.edu/admissions/financial-aid/scholarships-grants.html) | [Concordia University Ann Arbor](directory/MI/concordia-university-ann-arbor-169363.md) | $5,000 | Dec 9, 2026 |
-| [Montgomery Scholars Scholarship](https://www.montgomerycollege.edu/academics/honors/montgomery-scholars/index.html) | [Montgomery College](directory/MD/montgomery-college-163426.md) | $5,400 | Dec 9, 2026 |
-| [Burress Injury Law Underdog Scholarship](https://www.cuw.edu/admissions/financial-aid/scholarships-grants.html) | [Concordia University-Wisconsin](directory/WI/concordia-university-wisconsin-238616.md) | $5,000 | Dec 9, 2026 |
-| [Jack Kent Cooke Foundation Undergraduate Transfer Scholarship Program (opens in a new tab)](https://bmcc.scholarships.ngwebsolutions.com/Scholarships/Search) | [Bay Mills Community College](directory/MI/bay-mills-community-college-380359.md) | $30,000 | Dec 9, 2026 |
 | [Emergency Grant Application](https://ku.academicworks.com/opportunities/49837) | [University of Kansas](directory/KS/university-of-kansas-155317.md) | $500 | Dec 10, 2026 |
 | [Lee R. and Regina Aultice Steeneck Experiential Learning Scholarship](https://vt.academicworks.com/opportunities/73580) | [Virginia Polytechnic Institute and State University](directory/VA/virginia-polytechnic-institute-and-state-university-233921.md) |  | Dec 10, 2026 |
 | [Bridging the Gap Fall Scholarship](https://umassd.scholarships.ngwebsolutions.com/Scholarships/Search) | [University of Massachusetts-Dartmouth](directory/MA/university-of-massachusetts-dartmouth-167987.md) |  | Dec 10, 2026 |
@@ -169,6 +159,16 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [The Yarka Vendrinska Photojournalism Memorial Scholarship](https://cod.academicworks.com/opportunities/7310) | [College of DuPage](directory/IL/college-of-dupage-144865.md) | $3,000 | Dec 15, 2026 |
 | [Visit award](https://www.bluffton.edu/admissions/financialaid/scholarships/index.aspx) | [Bluffton University](directory/OH/bluffton-university-201371.md) | $1,000 | Dec 15, 2026 |
 | [Moreau Scholarship](https://www.stedwards.edu/cost-and-aid/scholarships) | [Saint Edward's University](directory/TX/saint-edward-s-university-227845.md) | $5,000 | Dec 15, 2026 |
+| [Spencer Scholarship for Engineering](https://www.hanover.edu/admission/financialaid/) | [Hanover College](directory/IN/hanover-college-150756.md) |  | Dec 15, 2026 |
+| [Combined Financial Need and Merit-Based Scholarships](https://osfa.uga.edu/types-of-aid/undergraduate/scholarships/academic-scholarships-2/) | [University of Georgia](directory/GA/university-of-georgia-139959.md) | $4,000 | Dec 15, 2026 |
+| [SD Critical Teaching Needs Scholarship](https://northern.edu/academics/school-education/scholarships) | [Northern State University](directory/SD/northern-state-university-219259.md) |  | Dec 15, 2026 |
+| [Wooster Visit Award](https://wooster.edu/scholarship-aid/merit-scholarships) | [The College of Wooster](directory/OH/college-of-wooster-206589.md) | $8,000 | Dec 15, 2026 |
+| [American Indian Scholarship of Southern California](https://nasp.ucr.edu/programs/scholarships-and-internships) | [University of California-Riverside](directory/CA/university-of-california-riverside-110671.md) | $250–$1,000 | Dec 15, 2026 |
+| [National Alumni Scholarship - NCAT](https://www.ncat.edu/admissions/financial-aid/types-of-aid/scholarships/chapter-scholarships.php) | [North Carolina A & T State University](directory/NC/north-carolina-a-and-t-state-university-199102.md) |  | Dec 15, 2026 |
+| [Community of Scholars Competitive Scholarships](https://morris.umn.edu/costs-aid/scholarships) | [University of Minnesota-Morris](directory/MN/university-of-minnesota-morris-174251.md) |  | Dec 15, 2026 |
+| [SAE Engineering Scholarships (opens in a new tab)](https://bmcc.scholarships.ngwebsolutions.com/Scholarships/Search) | [Bay Mills Community College](directory/MI/bay-mills-community-college-380359.md) |  | Dec 15, 2026 |
+| [Herbert Kohler Merit Scholarship](https://my.clevelandclinic.org/departments/education/school-health-professions/programs/cardiac-ultrasound-program) | [Cleveland Clinic Health System-School of Diagnostic Imaging](directory/OH/cleveland-clinic-health-system-school-of-diagnostic-imaging-411754.md) | $5,000 | Dec 15, 2026 |
+| [Education Access Endowment](https://cnm.academicworks.com/opportunities/454) | [Central New Mexico Community College](directory/NM/central-new-mexico-community-college-187532.md) | $500 | Dec 15, 2026 |
 
 </details>
 
@@ -177,9 +177,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [TAAC Hailey King Memorial Scholarship](https://www.lccc.edu/paying-for-college/scholarships/transfer-scholarships/) | Lehigh Carbon Community College Foundation | $1,000 | Dec 9, 2026 |
-| [Undergraduate Transfer Scholarship](https://www.jkcf.org/our-scholarships/undergraduate-transfer-scholarship/how-to-apply/) | Jack Kent Cooke Foundation | $55,000 | Dec 9, 2026 |
-| [Burress Injury Law Scholarships](https://www.mytexasfirm.com/scholarship) | Burress Injury Law | $5,000 | Dec 9, 2026 |
 | [Mescalero Apache Tribal Scholarship](https://mescaleroapachetribe.com/tribaledu/) | Mescalero Apache Tribe |  | Dec 10, 2026 |
 | [Charles K. Mruk Scholarship](https://www.nestma.org/page-18138) | New England Sports Turf Managers Association | $1,500 | Dec 10, 2026 |
 | [Ray Dale Memorial Scholarship](https://www.capanet.org/scholarships/ray-dale-award/) | California Academy of Physician Assistants |  | Dec 11, 2026 |
@@ -217,6 +214,9 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [The D Kim Foundation for the History of Science and Technology in East Asia Inc](https://dkimfoundation.org/) | The D Kim Foundation for the History of Science and Technology in East Asia Inc | $2,500–$60,000 | Dec 15, 2026 |
 | [Ohio CattleWomen's Association Scholarship](https://www.ohiocattlewomen.com/our-impact) | Ohio CattleWomen's Assocation | $1,000 | Dec 15, 2026 |
 | [Volunteer Service Scholarship](https://www.farmermorris.com/about/scholarship/) | Farmer & Morris Law, PLLC |  | Dec 15, 2026 |
+| Judith Peale Strattan Memorial CO CNB Wealth & Asset Management | Judith Peale Strattan Memorial CO CNB Wealth & Asset Management |  | Dec 15, 2026 |
+| [General Marketing Education Scholarship](https://sachsmarketinggroup.com/resources/general-marketing-education-scholarship-marketing-education/) | Sachs Marketing Group | $1,000 | Dec 15, 2026 |
+| [Law School Scholarship - Volunteer Service](https://www.farmermorris.com/about/scholarship/volunteer-service-scholarship/) | Farmer & Morris Law PLLC | $2,500 | Dec 15, 2026 |
 
 [All 32,984 open to any school →](directory/any-school.md)
 
