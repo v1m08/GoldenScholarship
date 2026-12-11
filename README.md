@@ -28,11 +28,11 @@
       <td align="center"><b>151,331</b><br /><sub>scholarships</sub></td>
       <td align="center"><b>2,258</b><br /><sub>schools</sub></td>
       <td align="center"><b>11,964</b><br /><sub>foundations</sub></td>
-      <td align="center"><b>53,478</b><br /><sub>open right now</sub></td>
+      <td align="center"><b>53,465</b><br /><sub>open right now</sub></td>
     </tr>
   </table>
 
-  <sub>Listings updated Dec 9, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
+  <sub>Listings updated Dec 10, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
 </div>
 
 ## Contents
@@ -69,12 +69,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | School | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Emergency Grant Application](https://ku.academicworks.com/opportunities/49837) | [University of Kansas](directory/KS/university-of-kansas-155317.md) | $500 | Dec 10, 2026 |
-| [Lee R. and Regina Aultice Steeneck Experiential Learning Scholarship](https://vt.academicworks.com/opportunities/73580) | [Virginia Polytechnic Institute and State University](directory/VA/virginia-polytechnic-institute-and-state-university-233921.md) |  | Dec 10, 2026 |
-| [Bridging the Gap Fall Scholarship](https://umassd.scholarships.ngwebsolutions.com/Scholarships/Search) | [University of Massachusetts-Dartmouth](directory/MA/university-of-massachusetts-dartmouth-167987.md) |  | Dec 10, 2026 |
-| [Greater Milwaukee Foundation Juney Foundation Scholarship](https://uwm.academicworks.com/opportunities/26202) | [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) |  | Dec 10, 2026 |
-| [The Stay Black and Gold Emergency Fund](https://umbc.academicworks.com/opportunities/8189) | [University of Maryland-Baltimore County](directory/MD/university-of-maryland-baltimore-county-163268.md) |  | Dec 10, 2026 |
-| [Bridges to Success](https://hostos.academicworks.com/opportunities/5555) | [CUNY Hostos Community College](directory/NY/cuny-hostos-community-college-190585.md) | $500 | Dec 10, 2026 |
 | [Mary Ellen Ridilla Memorial Nursing Scholarship](https://westmoreland.academicworks.com/opportunities/3334) | [Westmoreland County Community College](directory/PA/westmoreland-county-community-college-216825.md) |  | Dec 11, 2026 |
 | [Beverly Veterans Educational Support](https://ubalt.academicworks.com/opportunities/3974) | [University of Baltimore](directory/MD/university-of-baltimore-161873.md) |  | Dec 11, 2026 |
 | [Never Enough Boutique](https://westmoreland.academicworks.com/opportunities/3125) | [Westmoreland County Community College](directory/PA/westmoreland-county-community-college-216825.md) |  | Dec 11, 2026 |
@@ -96,6 +90,7 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Froedtert Scholarships](https://www.matc.edu/costs-scholarships-aid/froedtert-scholarship.html) | [Milwaukee Area Technical College](directory/WI/milwaukee-area-technical-college-239248.md) | $500 | Dec 11, 2026 |
 | [Spring 2027 Transfer Scholarships](https://uca.edu/scholarships/incoming-transfers/) | [University of Central Arkansas](directory/AR/university-of-central-arkansas-106704.md) | $4,000 | Dec 11, 2026 |
 | [West Suburban Irish Horticulture Study Abroad Scholarship](https://cod.academicworks.com/opportunities/7336) | [College of DuPage](directory/IL/college-of-dupage-144865.md) | $2,500 | Dec 11, 2026 |
+| [Ziegler Family Scholarship](https://uwm.academicworks.com/opportunities/25505) | [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) | $5,000 | Dec 11, 2026 |
 | [Chai Ho and F.Y. Chiu Scholarship](https://www.qcc.cuny.edu/scholarships/index.html) | [CUNY System Office](directory/NY/cuny-system-office-190035.md) |  | Dec 11, 2026 |
 | [Gene Haas Foundation Scholarship](https://www.chapman.edu/engineering/engineering-scholarships/gene-haas-foundation-scholarship.aspx) | [Chapman University](directory/CA/chapman-university-111948.md) | $2,500 | Dec 11, 2026 |
 | [Center for Photographic Art Scholarship](https://www.mpc.edu/admissions-financial-aid/paying-for-college/financial-aid/scholarships.html) | [Monterey Peninsula College](directory/CA/monterey-peninsula-college-119067.md) | $6,000 | Dec 12, 2026 |
@@ -169,6 +164,11 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [SAE Engineering Scholarships (opens in a new tab)](https://bmcc.scholarships.ngwebsolutions.com/Scholarships/Search) | [Bay Mills Community College](directory/MI/bay-mills-community-college-380359.md) |  | Dec 15, 2026 |
 | [Herbert Kohler Merit Scholarship](https://my.clevelandclinic.org/departments/education/school-health-professions/programs/cardiac-ultrasound-program) | [Cleveland Clinic Health System-School of Diagnostic Imaging](directory/OH/cleveland-clinic-health-system-school-of-diagnostic-imaging-411754.md) | $5,000 | Dec 15, 2026 |
 | [Education Access Endowment](https://cnm.academicworks.com/opportunities/454) | [Central New Mexico Community College](directory/NM/central-new-mexico-community-college-187532.md) | $500 | Dec 15, 2026 |
+| [Muhammad Ali Center Scholarship](https://www.hanover.edu/admission/financialaid/) | [Hanover College](directory/IN/hanover-college-150756.md) |  | Dec 15, 2026 |
+| [A New, First-Ever, Fully Funded Scholarship](https://www.gmercyu.edu/admissions-aid/financial-aid-tuition/types-aid/scholarships/) | [Gwynedd Mercy University](directory/PA/gwynedd-mercy-university-212832.md) |  | Dec 15, 2026 |
+| [Speech And Debate Scholarships](https://www.okcu.edu/paying-for-ocu/scholarships-and-assistance/first-year-scholarships/competitive-scholarships/speech-and-debate-scholarships) | [Oklahoma City University](directory/OK/oklahoma-city-university-207458.md) | $3,000 | Dec 15, 2026 |
+| [Bomberger Leadership Scholarship](https://www.ursinus.edu/offices/financial-aid-and-scholarships/scholarship-opportunities/specialty-scholarships/bomberger-leadership-scholarship/) | [Ursinus College](directory/PA/ursinus-college-216524.md) |  | Dec 15, 2026 |
+| [Medical/Health Sciences Library School Scholarships](https://infosci.arizona.edu/admissions/scholarships) | [University of Arizona](directory/AZ/university-of-arizona-104179.md) | $1,500 | Dec 15, 2026 |
 
 </details>
 
@@ -177,8 +177,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Mescalero Apache Tribal Scholarship](https://mescaleroapachetribe.com/tribaledu/) | Mescalero Apache Tribe |  | Dec 10, 2026 |
-| [Charles K. Mruk Scholarship](https://www.nestma.org/page-18138) | New England Sports Turf Managers Association | $1,500 | Dec 10, 2026 |
 | [Ray Dale Memorial Scholarship](https://www.capanet.org/scholarships/ray-dale-award/) | California Academy of Physician Assistants |  | Dec 11, 2026 |
 | [Nebraska Poultry Industries Scholarships](https://www.nepoultry.org/scholarships) | Nebraska Poultry Industries Inc |  | Dec 11, 2026 |
 | [Educational Scholarships Applications Open](https://www.aotf.org/funding/funding-overview/) | AOTF |  | Dec 11, 2026 |
@@ -217,6 +215,8 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | Judith Peale Strattan Memorial CO CNB Wealth & Asset Management | Judith Peale Strattan Memorial CO CNB Wealth & Asset Management |  | Dec 15, 2026 |
 | [General Marketing Education Scholarship](https://sachsmarketinggroup.com/resources/general-marketing-education-scholarship-marketing-education/) | Sachs Marketing Group | $1,000 | Dec 15, 2026 |
 | [Law School Scholarship - Volunteer Service](https://www.farmermorris.com/about/scholarship/volunteer-service-scholarship/) | Farmer & Morris Law PLLC | $2,500 | Dec 15, 2026 |
+| [Avacare Medical Scholarship](https://avacaremedical.com/scholarship) | Avacare Medical | $1,000 | Dec 15, 2026 |
+| [William "Bill" Moffit NCHFMA Scholarship](https://www.hfma.org/chapters/region-4/north-carolina/awards-and-scholarships/) | Healthcare Financial Management Association-North Carolina Chapter | $2,000 | Dec 15, 2026 |
 
 [All 32,984 open to any school →](directory/any-school.md)
 
@@ -256,9 +256,9 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [San Mateo County Community College District Office](directory/CA/san-mateo-county-community-college-district-office-122782.md) | CA | 495 |
 | [North Carolina State University at Raleigh](directory/NC/north-carolina-state-university-at-raleigh-199193.md) | NC | 482 |
 | [Arkansas State University](directory/AR/arkansas-state-university-106458.md) | AR | 456 |
-| [Montgomery College](directory/MD/montgomery-college-163426.md) | MD | 453 |
 | [Wayne State College](directory/NE/wayne-state-college-181783.md) | NE | 453 |
 | [Radford University](directory/VA/radford-university-233277.md) | VA | 453 |
+| [Montgomery College](directory/MD/montgomery-college-163426.md) | MD | 450 |
 | [Frostburg State University](directory/MD/frostburg-state-university-162584.md) | MD | 419 |
 | [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | WI | 418 |
 | [State University of New York at Cortland](directory/NY/state-university-of-new-york-at-cortland-196149.md) | NY | 411 |

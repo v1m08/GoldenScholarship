@@ -1,12 +1,11 @@
 # University of Maryland-Baltimore County scholarships
 
-Baltimore, MD · 20 open · 6 with no date listed · 73 closed (not shown)
+Baltimore, MD · 19 open · 6 with no date listed · 74 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-maryland-baltimore-county-163268)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [UMBC Winter Session Scholarship](https://umbc.academicworks.com/opportunities/8592) |  | Dec 9, 2026 |
 | [The Stay Black and Gold Emergency Fund](https://umbc.academicworks.com/opportunities/8189) |  | Dec 10, 2026 |
 | [Rada Scholarship in AI and Healthcare](https://umbc.academicworks.com/opportunities/9218) | $1,000 | Dec 11, 2026 |
 | [Graduate Student Emergency Fund](https://umbc.academicworks.com/opportunities/8815) | $100 | Dec 18, 2026 |

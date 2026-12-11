@@ -1,12 +1,11 @@
 # SUNY Westchester Community College scholarships
 
-Valhalla, NY · 2 open · 16 with no date listed · 2 closed (not shown)
+Valhalla, NY · 1 open · 16 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/suny-westchester-community-college-197294)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Graduating Student and Transfer Scholarships](https://www.sunywcc.edu/apply-enroll/financial-aid/scholarships/graduating-student-and-transfer-scholarships/) | $55,000 | Dec 9, 2026 |
 | [WCC Foundation Robert R. Wiener Cybersecurity Scholarship](https://www.sunywcc.edu/apply-enroll/financial-aid/scholarships/application-based-scholarships/) |  | Jul 1, 2027 |
 | [Alpha Group Scholarship - WCC](https://www.sunywcc.edu/apply-enroll/financial-aid/scholarships/automatic-scholarship-awards/) |  | not listed |
 | [Angelo Delgrosso Alumni Scholarship - WCC](https://www.sunywcc.edu/apply-enroll/financial-aid/scholarships/automatic-scholarship-awards/) |  | not listed |

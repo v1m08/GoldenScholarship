@@ -1,14 +1,11 @@
 # Montgomery College scholarships
 
-Rockville, MD · 453 open · 5 with no date listed · 0 closed (not shown)
+Rockville, MD · 450 open · 5 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/montgomery-college-163426)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Montgomery College's STEM Scholars Program](https://www.montgomerycollege.edu/academics/honors/stem-scholars-program.html) | $5,400 | Dec 9, 2026 |
-| [Montgomery Scholars Scholarship](https://www.montgomerycollege.edu/academics/honors/montgomery-scholars/index.html) | $5,400 | Dec 9, 2026 |
-| [Renaissance Scholar Honors Program](https://www.montgomerycollege.edu/academics/honors/renaissance-scholars.html) | $5,400 | Dec 9, 2026 |
 | [A. and J. Glick Endowed Scholarship](https://montgomerycollege.academicworks.com/opportunities/22593) | $250 | Jan 1, 2027 |
 | [A. James and Alice B. Clark Foundation ACES Endowed Scholarship](https://montgomerycollege.academicworks.com/opportunities/23521) |  | Jan 1, 2027 |
 | [A. James Clark Engineering Scholarship](https://montgomerycollege.academicworks.com/opportunities/22638) |  | Jan 1, 2027 |

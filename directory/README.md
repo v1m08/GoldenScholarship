@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 46,936 scholarships open now · updated Dec 9, 2026
+2,258 schools · 46,926 scholarships open now · updated Dec 10, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
@@ -153,9 +153,9 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [California State University-Northridge](CA/california-state-university-northridge-110608.md) | 12 | 7 |
 | [San Diego Miramar College](CA/san-diego-miramar-college-122384.md) | 9 | 0 |
 | [University of California-Riverside](CA/university-of-california-riverside-110671.md) | 9 | 35 |
-| [Cerro Coso Community College](CA/cerro-coso-community-college-111896.md) | 8 | 15 |
 | [University of California-Santa Barbara](CA/university-of-california-santa-barbara-110705.md) | 8 | 15 |
 | [California State University-Fullerton](CA/california-state-university-fullerton-110565.md) | 7 | 45 |
+| [Cerro Coso Community College](CA/cerro-coso-community-college-111896.md) | 7 | 15 |
 | [University of California-Santa Cruz](CA/university-of-california-santa-cruz-110714.md) | 7 | 105 |
 | [Vanguard University of Southern California](CA/vanguard-university-of-southern-california-123651.md) | 7 | 11 |
 | [California Lutheran University](CA/california-lutheran-university-110413.md) | 6 | 22 |
@@ -167,7 +167,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [The Master's University and Seminary](CA/master-s-university-and-seminary-117751.md) | 4 | 17 |
 | [William Jessup University](CA/william-jessup-university-122728.md) | 4 | 9 |
 | [California College of the Arts](CA/california-college-of-the-arts-110370.md) | 3 | 7 |
-| [Long Beach City College](CA/long-beach-city-college-117645.md) | 3 | 20 |
 | [Moreno Valley College](CA/moreno-valley-college-460394.md) | 3 | 2 |
 | [Otis College of Art and Design](CA/otis-college-of-art-and-design-120403.md) | 3 | 2 |
 | [Santa Clara University](CA/santa-clara-university-122931.md) | 3 | 20 |
@@ -177,6 +176,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Fresno Pacific University](CA/fresno-pacific-university-114813.md) | 2 | 0 |
 | [Harvey Mudd College](CA/harvey-mudd-college-115409.md) | 2 | 4 |
 | [Humphreys University-Stockton and Modesto Campuses](CA/humphreys-university-stockton-and-modesto-campuses-115773.md) | 2 | 1 |
+| [Long Beach City College](CA/long-beach-city-college-117645.md) | 2 | 20 |
 | [Monterey Peninsula College](CA/monterey-peninsula-college-119067.md) | 2 | 13 |
 | [Palo Alto University](CA/palo-alto-university-120698.md) | 2 | 2 |
 | [San Diego State University](CA/san-diego-state-university-122409.md) | 2 | 4 |
@@ -983,7 +983,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Montgomery College](MD/montgomery-college-163426.md) | 453 | 5 |
+| [Montgomery College](MD/montgomery-college-163426.md) | 450 | 5 |
 | [Frostburg State University](MD/frostburg-state-university-162584.md) | 419 | 1 |
 | [Allegany College of Maryland](MD/allegany-college-of-maryland-161688.md) | 341 | 56 |
 | [Salisbury University](MD/salisbury-university-163851.md) | 238 | 8 |
@@ -992,7 +992,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [University of Baltimore](MD/university-of-baltimore-161873.md) | 67 | 10 |
 | [Frederick Community College](MD/frederick-community-college-162557.md) | 43 | 0 |
 | [Towson University](MD/towson-university-164076.md) | 26 | 83 |
-| [University of Maryland-Baltimore County](MD/university-of-maryland-baltimore-county-163268.md) | 20 | 6 |
+| [University of Maryland-Baltimore County](MD/university-of-maryland-baltimore-county-163268.md) | 19 | 6 |
 | [University of Maryland-College Park](MD/university-of-maryland-college-park-163286.md) | 15 | 120 |
 | [Hagerstown Community College](MD/hagerstown-community-college-162690.md) | 7 | 11 |
 | [Stevenson University](MD/stevenson-university-164173.md) | 7 | 7 |
@@ -1066,8 +1066,8 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Macomb Community College](MI/macomb-community-college-170790.md) | 110 | 1 |
 | [North Central Michigan College](MI/north-central-michigan-college-171395.md) | 100 | 2 |
 | [Monroe County Community College](MI/monroe-county-community-college-171225.md) | 92 | 3 |
-| [Concordia University Ann Arbor](MI/concordia-university-ann-arbor-169363.md) | 40 | 41 |
-| [Bay Mills Community College](MI/bay-mills-community-college-380359.md) | 23 | 36 |
+| [Concordia University Ann Arbor](MI/concordia-university-ann-arbor-169363.md) | 39 | 41 |
+| [Bay Mills Community College](MI/bay-mills-community-college-380359.md) | 22 | 36 |
 | [Michigan Technological University](MI/michigan-technological-university-171128.md) | 14 | 26 |
 | [Wayne State University](MI/wayne-state-university-172644.md) | 10 | 126 |
 | [Western Michigan University](MI/western-michigan-university-172699.md) | 9 | 18 |
@@ -1604,7 +1604,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Niagara University](NY/niagara-university-193973.md) | 2 | 6 |
 | [Pace University](NY/pace-university-194310.md) | 2 | 7 |
 | [Rockland Community College](NY/rockland-community-college-195058.md) | 2 | 0 |
-| [SUNY Westchester Community College](NY/suny-westchester-community-college-197294.md) | 2 | 16 |
 | [Albany College of Pharmacy and Health Sciences](NY/albany-college-of-pharmacy-and-health-sciences-188526.md) | 1 | 82 |
 | [Colgate University](NY/colgate-university-190099.md) | 1 | 3 |
 | [Cornell University](NY/cornell-university-190415.md) | 1 | 7 |
@@ -1625,6 +1624,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [State University of New York at New Paltz](NY/state-university-of-new-york-at-new-paltz-196176.md) | 1 | 1 |
 | [SUNY at Purchase College](NY/suny-at-purchase-college-196219.md) | 1 | 5 |
 | [SUNY Downstate Health Sciences University](NY/suny-downstate-health-sciences-university-196255.md) | 1 | 5 |
+| [SUNY Westchester Community College](NY/suny-westchester-community-college-197294.md) | 1 | 16 |
 | [The Cooper Union for the Advancement of Science and Art](NY/cooper-union-for-the-advancement-of-science-and-art-190372.md) | 1 | 17 |
 | [University of Mount Saint Vincent](NY/university-of-mount-saint-vincent-193399.md) | 1 | 12 |
 | [Yeshiva University](NY/yeshiva-university-197708.md) | 1 | 13 |
@@ -2474,7 +2474,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Waukesha County Technical College](WI/waukesha-county-technical-college-240125.md) | 77 | 0 |
 | [University of Wisconsin-Superior](WI/university-of-wisconsin-superior-240426.md) | 62 | 19 |
 | [Western Technical College](WI/western-technical-college-240170.md) | 45 | 25 |
-| [Concordia University-Wisconsin](WI/concordia-university-wisconsin-238616.md) | 24 | 39 |
+| [Concordia University-Wisconsin](WI/concordia-university-wisconsin-238616.md) | 23 | 39 |
 | [Marquette University](WI/marquette-university-239105.md) | 15 | 16 |
 | [Carthage College](WI/carthage-college-238476.md) | 8 | 19 |
 | [University of Wisconsin-Green Bay](WI/university-of-wisconsin-green-bay-240277.md) | 6 | 18 |

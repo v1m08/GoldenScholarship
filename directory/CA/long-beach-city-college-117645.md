@@ -1,12 +1,11 @@
 # Long Beach City College scholarships
 
-Long Beach, CA · 3 open · 20 with no date listed · 0 closed (not shown)
+Long Beach, CA · 2 open · 20 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/long-beach-city-college-117645)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Jack Kent Cooke Undergraduate Transfer Scholarship](https://www.lbcc.edu/post/campus-scholarship-opportunities) | $55,000 | Dec 9, 2026 |
 | [Website: Los Angeles Tutoring - Innovation in Education Scholarship](https://www.lbcc.edu/post/campus-scholarship-opportunities) | $500 | Apr 20, 2027 |
 | [Elevate Mental Health Awareness Scholarship](https://www.lbcc.edu/post/campus-scholarship-opportunities) |  | Apr 30, 2027 |
 | [Cochran Family Scholarship](https://lbrsf.org/scholarships/high-school-seniors/) | $2,500 | not listed |
