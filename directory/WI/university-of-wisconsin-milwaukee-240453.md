@@ -1,12 +1,11 @@
 # University of Wisconsin-Milwaukee scholarships
 
-Milwaukee, WI · 1,055 open · 19 with no date listed · 26 closed (not shown)
+Milwaukee, WI · 1,054 open · 19 with no date listed · 27 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-wisconsin-milwaukee-240453)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Greater Milwaukee Foundation Juney Foundation Scholarship](https://uwm.academicworks.com/opportunities/26202) |  | Dec 10, 2026 |
 | [Edward & Diane Zore Honors College Scholarship](https://uwm.academicworks.com/opportunities/26604) |  | Dec 11, 2026 |
 | [Honors College Study Abroad Scholarship](https://uwm.academicworks.com/opportunities/26537) |  | Dec 11, 2026 |
 | [Tabak Law Excellence Scholarship](https://uwm.academicworks.com/opportunities/25807) |  | Dec 11, 2026 |

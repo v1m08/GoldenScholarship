@@ -1,12 +1,11 @@
 # University of Kansas scholarships
 
-Lawrence, KS · 28 open · 73 with no date listed · 7 closed (not shown)
+Lawrence, KS · 27 open · 73 with no date listed · 8 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-kansas-155317)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Emergency Grant Application](https://ku.academicworks.com/opportunities/49837) | $500 | Dec 10, 2026 |
 | [School of Journalism and Mass Communications Incoming Student Scholarship Application](https://ku.academicworks.com/opportunities/49068) |  | Dec 15, 2026 |
 | [Mentored Scholars Program (MSP) Education](https://ku.academicworks.com/opportunities/49064) | $1,000–$2,000 | Dec 31, 2026 |
 | [FIRST Robotics Scholarship](https://ku.academicworks.com/opportunities/48926) | $1,000 | Jan 1, 2027 |

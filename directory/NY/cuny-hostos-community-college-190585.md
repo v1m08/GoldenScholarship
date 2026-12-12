@@ -1,12 +1,11 @@
 # CUNY Hostos Community College scholarships
 
-Bronx, NY · 5 open · 0 with no date listed · 19 closed (not shown)
+Bronx, NY · 4 open · 0 with no date listed · 20 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/cuny-hostos-community-college-190585)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Bridges to Success](https://hostos.academicworks.com/opportunities/5555) | $500 | Dec 10, 2026 |
 | [The Student Government Association -Hardship Scholarship Fund](https://hostos.academicworks.com/opportunities/5562) | $700 | Dec 15, 2026 |
 | [The Student Government Association Merit Scholarship Award](https://hostos.academicworks.com/opportunities/5564) | $700 | Dec 15, 2026 |
 | [The Student Government Association NEED BASED Scholarship](https://hostos.academicworks.com/opportunities/5566) | $700 | Dec 15, 2026 |

@@ -1,6 +1,6 @@
 # Open to students at any school
 
-32,984 scholarships from 11,964 foundations and organizations · 6,539 open with a date · 24,211 with no date listed
+32,984 scholarships from 11,964 foundations and organizations · 6,537 open with a date · 24,211 with no date listed
 
 Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F) to search for yours.
 
@@ -10,8 +10,6 @@ Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Mescalero Apache Tribal Scholarship](https://mescaleroapachetribe.com/tribaledu/) | Mescalero Apache Tribe |  | Dec 10, 2026 |
-| [Charles K. Mruk Scholarship](https://www.nestma.org/page-18138) | New England Sports Turf Managers Association | $1,500 | Dec 10, 2026 |
 | [Ray Dale Memorial Scholarship](https://www.capanet.org/scholarships/ray-dale-award/) | California Academy of Physician Assistants |  | Dec 11, 2026 |
 | [Nebraska Poultry Industries Scholarships](https://www.nepoultry.org/scholarships) | Nebraska Poultry Industries Inc |  | Dec 11, 2026 |
 | [Educational Scholarships Applications Open](https://www.aotf.org/funding/funding-overview/) | AOTF |  | Dec 11, 2026 |

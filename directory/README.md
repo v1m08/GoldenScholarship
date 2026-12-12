@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 46,926 scholarships open now · updated Dec 10, 2026
+2,258 schools · 46,920 scholarships open now · updated Dec 11, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
@@ -792,7 +792,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [University of Kansas](KS/university-of-kansas-155317.md) | 28 | 73 |
+| [University of Kansas](KS/university-of-kansas-155317.md) | 27 | 73 |
 | [Johnson County Community College](KS/johnson-county-community-college-155210.md) | 16 | 246 |
 | [Wichita State University](KS/wichita-state-university-156125.md) | 16 | 19 |
 | [Kansas State University](KS/kansas-state-university-155399.md) | 8 | 36 |
@@ -910,7 +910,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | --- | ---: | ---: |
 | [University of Massachusetts-Amherst](MA/university-of-massachusetts-amherst-166629.md) | 176 | 96 |
 | [Salem State University](MA/salem-state-university-167729.md) | 131 | 62 |
-| [University of Massachusetts-Dartmouth](MA/university-of-massachusetts-dartmouth-167987.md) | 67 | 257 |
+| [University of Massachusetts-Dartmouth](MA/university-of-massachusetts-dartmouth-167987.md) | 66 | 257 |
 | [Boston College](MA/boston-college-164924.md) | 12 | 6 |
 | [Gordon College](MA/gordon-college-165936.md) | 8 | 9 |
 | [Anna Maria College](MA/anna-maria-college-164492.md) | 6 | 3 |
@@ -992,7 +992,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [University of Baltimore](MD/university-of-baltimore-161873.md) | 67 | 10 |
 | [Frederick Community College](MD/frederick-community-college-162557.md) | 43 | 0 |
 | [Towson University](MD/towson-university-164076.md) | 26 | 83 |
-| [University of Maryland-Baltimore County](MD/university-of-maryland-baltimore-county-163268.md) | 19 | 6 |
+| [University of Maryland-Baltimore County](MD/university-of-maryland-baltimore-county-163268.md) | 18 | 6 |
 | [University of Maryland-College Park](MD/university-of-maryland-college-park-163286.md) | 15 | 120 |
 | [Hagerstown Community College](MD/hagerstown-community-college-162690.md) | 7 | 11 |
 | [Stevenson University](MD/stevenson-university-164173.md) | 7 | 7 |
@@ -1580,8 +1580,8 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [CUNY System Office](NY/cuny-system-office-190035.md) | 9 | 58 |
 | [St. John's University-New York](NY/st-john-s-university-new-york-195809.md) | 8 | 39 |
 | [Canisius University](NY/canisius-university-189705.md) | 6 | 20 |
-| [CUNY Hostos Community College](NY/cuny-hostos-community-college-190585.md) | 5 | 0 |
 | [Hofstra University](NY/hofstra-university-191649.md) | 5 | 5 |
+| [CUNY Hostos Community College](NY/cuny-hostos-community-college-190585.md) | 4 | 0 |
 | [St. John Fisher University](NY/st-john-fisher-university-195720.md) | 4 | 11 |
 | [State University of New York at Plattsburgh](NY/state-university-of-new-york-at-plattsburgh-196246.md) | 4 | 9 |
 | [SUNY College of Environmental Science and Forestry](NY/suny-college-of-environmental-science-and-forestry-196103.md) | 4 | 12 |
@@ -2332,7 +2332,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | --- | ---: | ---: |
 | [Radford University](VA/radford-university-233277.md) | 453 | 11 |
 | [Eastern Virginia Medical School](VA/eastern-virginia-medical-school-231970.md) | 102 | 8 |
-| [Virginia Polytechnic Institute and State University](VA/virginia-polytechnic-institute-and-state-university-233921.md) | 99 | 200 |
+| [Virginia Polytechnic Institute and State University](VA/virginia-polytechnic-institute-and-state-university-233921.md) | 98 | 200 |
 | [James Madison University](VA/james-madison-university-232423.md) | 21 | 659 |
 | [George Mason University](VA/george-mason-university-232186.md) | 10 | 204 |
 | [Virginia Commonwealth University](VA/virginia-commonwealth-university-234030.md) | 10 | 161 |
@@ -2467,7 +2467,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [University of Wisconsin-Milwaukee](WI/university-of-wisconsin-milwaukee-240453.md) | 1,055 | 19 |
+| [University of Wisconsin-Milwaukee](WI/university-of-wisconsin-milwaukee-240453.md) | 1,054 | 19 |
 | [University of Wisconsin-Platteville](WI/university-of-wisconsin-platteville-240462.md) | 561 | 6 |
 | [University of Wisconsin-Madison](WI/university-of-wisconsin-madison-240444.md) | 418 | 67 |
 | [University of Wisconsin-River Falls](WI/university-of-wisconsin-river-falls-240471.md) | 383 | 0 |
