@@ -1,12 +1,11 @@
 # Liberty University scholarships
 
-Lynchburg, VA · 5 open · 30 with no date listed · 2 closed (not shown)
+Lynchburg, VA · 4 open · 30 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/liberty-university-232557)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Missions Programs & Scholarships](https://www.liberty.edu/student-financial-services/scholarships/missionary-scholarships/) |  | Dec 11, 2026 |
 | [Liberty Local Private School Scholarship](https://www.liberty.edu/student-financial-services/scholarships/) | $3,000 | Jan 1, 2027 |
 | [National Merit Scholarship - Liberty University](https://www.liberty.edu/honors-program/about/) | $4,000 | Mar 1, 2027 |
 | [Valedictorian/Salutatorian Scholarship](https://www.liberty.edu/student-financial-services/scholarships/) |  | Apr 1, 2027 |

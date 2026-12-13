@@ -1,17 +1,11 @@
 # University of Wisconsin-Madison scholarships
 
-Madison, WI · 418 open · 67 with no date listed · 512 closed (not shown)
+Madison, WI · 412 open · 67 with no date listed · 518 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-wisconsin-madison-240444)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [American Family Insurance Scholarship](https://wisc.academicworks.com/opportunities/114548) | $2,500 | Dec 11, 2026 |
-| [Epic Systems Scholarship](https://wisc.academicworks.com/opportunities/114542) | $2,500 | Dec 11, 2026 |
-| [GE Healthcare Scholarship](https://wisc.academicworks.com/opportunities/114539) | $2,500 | Dec 11, 2026 |
-| [Oshkosh Corp Scholarship](https://wisc.academicworks.com/opportunities/114554) | $5,000 | Dec 11, 2026 |
-| [Realta Fusion Scholarship](https://wisc.academicworks.com/opportunities/114551) | $5,000 | Dec 11, 2026 |
-| [Schneider National Scholarship](https://wisc.academicworks.com/opportunities/114545) | $2,500 | Dec 11, 2026 |
 | [1903 Dissertation/Project/Thesis Fellowship](https://wisc.academicworks.com/opportunities/114228) |  | Dec 15, 2026 |
 | [Civil Society & Community Research Conference Travel/Professional Development Support Scholarship (CSCR)](https://wisc.academicworks.com/opportunities/114236) | $1,000 | Dec 15, 2026 |
 | [Cochran Fund (Design Studies - Textiles & Clothing)](https://wisc.academicworks.com/opportunities/114461) |  | Dec 15, 2026 |

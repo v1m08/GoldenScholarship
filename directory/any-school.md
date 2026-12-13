@@ -1,6 +1,6 @@
 # Open to students at any school
 
-32,984 scholarships from 11,964 foundations and organizations · 6,537 open with a date · 24,211 with no date listed
+32,984 scholarships from 11,964 foundations and organizations · 6,527 open with a date · 24,211 with no date listed
 
 Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F) to search for yours.
 
@@ -10,16 +10,6 @@ Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Ray Dale Memorial Scholarship](https://www.capanet.org/scholarships/ray-dale-award/) | California Academy of Physician Assistants |  | Dec 11, 2026 |
-| [Nebraska Poultry Industries Scholarships](https://www.nepoultry.org/scholarships) | Nebraska Poultry Industries Inc |  | Dec 11, 2026 |
-| [Educational Scholarships Applications Open](https://www.aotf.org/funding/funding-overview/) | AOTF |  | Dec 11, 2026 |
-| [SECO Energy's Scholarship](https://secoenergy.com/youth-programs) | SECO Energy | $4,000 | Dec 11, 2026 |
-| [Sief Khafagi Scholarship](https://www.accesslex.org/databank) | Accesslex Institute |  | Dec 11, 2026 |
-| [MCC offers scholarships ranging between $1,000](https://mnconcretecouncil.com/scholarships-grants/) | Minnesota Concrete Council | $4,000 | Dec 11, 2026 |
-| [Home > Educational Scholarships](https://www.aotf.org/educational-scholarships/) | AOTF | $250–$10,000 | Dec 11, 2026 |
-| [Lois Britt Memorial Pork Industry Scholarship](https://nppc.org/britt-scholarship/) | National Pork Producers Council | $150 | Dec 11, 2026 |
-| [Educational Scholarships](https://www.aotf.org/fund/educational-scholarships/) | American Occupational Therapy Foundation | $1,000 | Dec 11, 2026 |
-| [#CaliforniansForAll College Corps Program](https://www.californiavolunteers.ca.gov/californiansforall-college-corps/) | State of California | $10,000 | Dec 11, 2026 |
 | [Future Of The Law Scholarship](https://www.accesslex.org/databank) | Talkov Law Corp. |  | Dec 13, 2026 |
 | [Delaware-District of Columbia-Maryland ASFAA Scholarship](https://www.dedcmdasfaa.org/Awards-&-Scholarships) | Delaware-District of Columbia-Maryland Association of Student Financial Aid Administrators | $1,000 | Dec 13, 2026 |
 | [Beedie Luminaries Single Parent Award](https://beedieluminaries.ca/spark-program/) | Beedie Luminaries | $12,500 | Dec 14, 2026 |

@@ -1,12 +1,11 @@
 # University of Central Arkansas scholarships
 
-Conway, AR · 338 open · 25 with no date listed · 0 closed (not shown)
+Conway, AR · 337 open · 25 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-central-arkansas-106704)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Spring 2027 Transfer Scholarships](https://uca.edu/scholarships/incoming-transfers/) | $4,000 | Dec 11, 2026 |
 | [Aaron B. Mackey Scholarship](https://uca.academicworks.com/opportunities/5740) |  | Jan 25, 2027 |
 | [Adam L. Brown Memorial Scholarship](https://uca.academicworks.com/opportunities/6083) |  | Jan 25, 2027 |
 | [Adams, Lindsay, Webb Home Economics Scholarship](https://uca.academicworks.com/opportunities/6021) |  | Jan 25, 2027 |

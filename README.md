@@ -28,11 +28,11 @@
       <td align="center"><b>151,331</b><br /><sub>scholarships</sub></td>
       <td align="center"><b>2,258</b><br /><sub>schools</sub></td>
       <td align="center"><b>11,964</b><br /><sub>foundations</sub></td>
-      <td align="center"><b>53,457</b><br /><sub>open right now</sub></td>
+      <td align="center"><b>53,290</b><br /><sub>open right now</sub></td>
     </tr>
   </table>
 
-  <sub>Listings updated Dec 11, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
+  <sub>Listings updated Dec 12, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
 </div>
 
 ## Contents
@@ -69,9 +69,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | School | Amount | Deadline |
 | --- | --- | --- | --- |
-| [John E. Brown Scholarship Fund](https://ubalt.academicworks.com/opportunities/4000) | [University of Baltimore](directory/MD/university-of-baltimore-161873.md) |  | Dec 12, 2026 |
-| [Robert E Krommes Scholarship](https://ubalt.academicworks.com/opportunities/4104) | [University of Baltimore](directory/MD/university-of-baltimore-161873.md) |  | Dec 12, 2026 |
-| [Center for Photographic Art Scholarship](https://www.mpc.edu/admissions-financial-aid/paying-for-college/financial-aid/scholarships.html) | [Monterey Peninsula College](directory/CA/monterey-peninsula-college-119067.md) | $6,000 | Dec 12, 2026 |
 | [A Bright Start Scholarship](https://www.csn.edu/csn-bright-star-scholarship) | [College of Southern Nevada](directory/NV/college-of-southern-nevada-182005.md) |  | Dec 13, 2026 |
 | [Michella McMaster Endowed Scholarship](https://depaul.academicworks.com/opportunities/57499) | [DePaul University](directory/IL/depaul-university-144740.md) |  | Dec 13, 2026 |
 | [CSN Bright Start Scholarship](https://www.csn.edu/csn-bright-star-scholarship) | [College of Southern Nevada](directory/NV/college-of-southern-nevada-182005.md) |  | Dec 13, 2026 |
@@ -169,6 +166,9 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [First Year Engineering Scholarship - University of Oklahoma](https://www.ou.edu/coe/academics/scholarships) | [University of Oklahoma-Norman Campus](directory/OK/university-of-oklahoma-norman-campus-207500.md) |  | Dec 15, 2026 |
 | [Sr. Mary Glennon '62 Scholarships](https://www.misericordia.edu/financial-aid/scholarship/sr-mary-glennon-scholarships) | [Misericordia University](directory/PA/misericordia-university-214069.md) |  | Dec 15, 2026 |
 | [Foreclosure.com Scholarship Program](https://www.cerrocoso.edu/enrollment-aid/scholarships/) | [Cerro Coso Community College](directory/CA/cerro-coso-community-college-111896.md) | $4,000 | Dec 15, 2026 |
+| [Special Scholarships](https://www.otterbein.edu/financial-aid/scholarships/) | [Otterbein University](directory/OH/otterbein-university-204936.md) | $500 | Dec 15, 2026 |
+| [Annexstad Family Leaders for Tomorrow Scholarship Program](https://osfa.uga.edu/types-of-aid/undergraduate/scholarships/academic-scholarships-2/) | [University of Georgia](directory/GA/university-of-georgia-139959.md) | $5,000 | Dec 15, 2026 |
+| [Sokol Internship Fund](https://umass.academicworks.com/opportunities/27416) | [University of Massachusetts-Amherst](directory/MA/university-of-massachusetts-amherst-166629.md) | $500 | Dec 15, 2026 |
 
 </details>
 
@@ -234,7 +234,7 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Western Kentucky University](directory/KY/western-kentucky-university-157951.md) | KY | 1,258 |
 | [Montana State University](directory/MT/montana-state-university-180461.md) | MT | 1,227 |
 | [East Carolina University](directory/NC/east-carolina-university-198464.md) | NC | 1,165 |
-| [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) | WI | 1,054 |
+| [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) | WI | 1,050 |
 | [Southern Illinois University-Carbondale](directory/IL/southern-illinois-university-carbondale-149222.md) | IL | 997 |
 | [University of Missouri-Kansas City](directory/MO/university-of-missouri-kansas-city-178402.md) | MO | 910 |
 | [Calvin University](directory/MI/calvin-university-169080.md) | MI | 885 |
@@ -260,7 +260,7 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Radford University](directory/VA/radford-university-233277.md) | VA | 453 |
 | [Montgomery College](directory/MD/montgomery-college-163426.md) | MD | 450 |
 | [Frostburg State University](directory/MD/frostburg-state-university-162584.md) | MD | 419 |
-| [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | WI | 418 |
+| [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | WI | 412 |
 | [State University of New York at Cortland](directory/NY/state-university-of-new-york-at-cortland-196149.md) | NY | 411 |
 | [Minot State University](directory/ND/minot-state-university-200253.md) | ND | 402 |
 | [Lander University](directory/SC/lander-university-218229.md) | SC | 397 |
@@ -274,8 +274,8 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [South Plains College](directory/TX/south-plains-college-228158.md) | TX | 347 |
 | [Allegany College of Maryland](directory/MD/allegany-college-of-maryland-161688.md) | MD | 341 |
 | [Saginaw Valley State University](directory/MI/saginaw-valley-state-university-172051.md) | MI | 341 |
-| [University of Central Arkansas](directory/AR/university-of-central-arkansas-106704.md) | AR | 338 |
 | [Vance-Granville Community College](directory/NC/vance-granville-community-college-199838.md) | NC | 338 |
+| [University of Central Arkansas](directory/AR/university-of-central-arkansas-106704.md) | AR | 337 |
 | [Tyler Junior College](directory/TX/tyler-junior-college-229355.md) | TX | 318 |
 | [Bemidji State University](directory/MN/bemidji-state-university-173124.md) | MN | 317 |
 | [Northern Illinois University](directory/IL/northern-illinois-university-147703.md) | IL | 309 |

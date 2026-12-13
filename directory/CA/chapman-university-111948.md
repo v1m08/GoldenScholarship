@@ -1,12 +1,11 @@
 # Chapman University scholarships
 
-Orange, CA · 4 open · 20 with no date listed · 2 closed (not shown)
+Orange, CA · 3 open · 20 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/chapman-university-111948)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Gene Haas Foundation Scholarship](https://www.chapman.edu/engineering/engineering-scholarships/gene-haas-foundation-scholarship.aspx) | $2,500 | Dec 11, 2026 |
 | [Cal Grant](https://www.chapman.edu/students/tuition-and-aid/financial-aid/undergraduate/scholarships-and-grants/federal-and-state-grants.aspx) |  | Mar 2, 2027 |
 | [Disciples of Christ and United Church of Christ Scholarships](https://www.chapman.edu/campus-life/fish-interfaith-center/christian-students/scholarships/index.aspx) |  | Mar 20, 2027 |
 | [DOC - DYER Education Fund Scholarship:](https://www.chapman.edu/campus-life/church-relations/dyer-education-fund-application.aspx) | $2,000 | Mar 20, 2027 |

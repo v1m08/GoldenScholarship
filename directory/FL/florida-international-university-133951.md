@@ -1,12 +1,11 @@
 # Florida International University scholarships
 
-Miami, FL · 20 open · 27 with no date listed · 46 closed (not shown)
+Miami, FL · 19 open · 27 with no date listed · 47 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/florida-international-university-133951)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [MSIRE Jerome Bain Scholarship](https://fiu.academicworks.com/opportunities/22870) | $2,500 | Dec 11, 2026 |
 | [Undergraduate Ronald E. McNair Achievement Program](https://fiu.academicworks.com/opportunities/22786) |  | Dec 19, 2026 |
 | [The Florida Executive Forum "All in" Graduate Business Scholarship](https://fiu.academicworks.com/opportunities/22931) |  | Dec 20, 2026 |
 | [Fostering the Future Scholarship](https://fiu.academicworks.com/opportunities/21843) |  | Dec 31, 2026 |

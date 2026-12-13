@@ -1,12 +1,11 @@
 # University of Maryland-Baltimore County scholarships
 
-Baltimore, MD · 18 open · 6 with no date listed · 75 closed (not shown)
+Baltimore, MD · 17 open · 6 with no date listed · 76 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-maryland-baltimore-county-163268)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Rada Scholarship in AI and Healthcare](https://umbc.academicworks.com/opportunities/9218) | $1,000 | Dec 11, 2026 |
 | [Graduate Student Emergency Fund](https://umbc.academicworks.com/opportunities/8815) | $100 | Dec 18, 2026 |
 | [SFS Cybercorps + AI](https://umbc.academicworks.com/opportunities/8229) | $27,000–$37,000 | Dec 31, 2026 |
 | [Cyber Scholars Program](https://cybersecurity.umbc.edu/cyberscholars/) | $15,000 | Jan 1, 2027 |
