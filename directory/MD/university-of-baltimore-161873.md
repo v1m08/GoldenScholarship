@@ -1,13 +1,11 @@
 # University of Baltimore scholarships
 
-Baltimore, MD · 9 open · 10 with no date listed · 60 closed (not shown)
+Baltimore, MD · 7 open · 10 with no date listed · 62 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-baltimore-161873)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [John E. Brown Scholarship Fund](https://ubalt.academicworks.com/opportunities/4000) |  | Dec 12, 2026 |
-| [Robert E Krommes Scholarship](https://ubalt.academicworks.com/opportunities/4104) |  | Dec 12, 2026 |
 | [Stanley S Cissell Scholarship](https://ubalt.academicworks.com/opportunities/3926) |  | Dec 23, 2026 |
 | [Kahlert Active Duty Scholarship](https://ubalt.academicworks.com/opportunities/4381) |  | Jan 27, 2027 |
 | [Maryland State Scholarships](https://www.ubalt.edu/admission-and-aid/financial-aid/types-of-aid/scholarships-and-grants/index.cfm) |  | Mar 1, 2027 |

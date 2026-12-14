@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 46,763 scholarships open now · updated Dec 12, 2026
+2,258 schools · 46,760 scholarships open now · updated Dec 13, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
@@ -177,7 +177,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Harvey Mudd College](CA/harvey-mudd-college-115409.md) | 2 | 4 |
 | [Humphreys University-Stockton and Modesto Campuses](CA/humphreys-university-stockton-and-modesto-campuses-115773.md) | 2 | 1 |
 | [Long Beach City College](CA/long-beach-city-college-117645.md) | 2 | 20 |
-| [Monterey Peninsula College](CA/monterey-peninsula-college-119067.md) | 2 | 13 |
 | [Palo Alto University](CA/palo-alto-university-120698.md) | 2 | 2 |
 | [San Diego State University](CA/san-diego-state-university-122409.md) | 2 | 4 |
 | [University of California-San Diego](CA/university-of-california-san-diego-110680.md) | 2 | 104 |
@@ -198,6 +197,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Merritt College](CA/merritt-college-118772.md) | 1 | 2 |
 | [Middlebury Institute of International Studies at Monterey](CA/middlebury-institute-of-international-studies-at-monterey-119058.md) | 1 | 14 |
 | [MiraCosta College](CA/miracosta-college-118912.md) | 1 | 0 |
+| [Monterey Peninsula College](CA/monterey-peninsula-college-119067.md) | 1 | 13 |
 | [Mt San Antonio College](CA/mt-san-antonio-college-119164.md) | 1 | 4 |
 | [Occidental College](CA/occidental-college-120254.md) | 1 | 5 |
 | [Pacific Oaks College](CA/pacific-oaks-college-120768.md) | 1 | 5 |
@@ -993,9 +993,9 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Towson University](MD/towson-university-164076.md) | 26 | 83 |
 | [University of Maryland-Baltimore County](MD/university-of-maryland-baltimore-county-163268.md) | 17 | 6 |
 | [University of Maryland-College Park](MD/university-of-maryland-college-park-163286.md) | 15 | 120 |
-| [University of Baltimore](MD/university-of-baltimore-161873.md) | 9 | 10 |
 | [Hagerstown Community College](MD/hagerstown-community-college-162690.md) | 7 | 11 |
 | [Stevenson University](MD/stevenson-university-164173.md) | 7 | 7 |
+| [University of Baltimore](MD/university-of-baltimore-161873.md) | 7 | 10 |
 | [Coppin State University](MD/coppin-state-university-162283.md) | 5 | 4 |
 | [Capitol Technology University](MD/capitol-technology-university-162061.md) | 4 | 29 |
 | [Garrett College](MD/garrett-college-162609.md) | 3 | 11 |

@@ -28,11 +28,11 @@
       <td align="center"><b>151,331</b><br /><sub>scholarships</sub></td>
       <td align="center"><b>2,258</b><br /><sub>schools</sub></td>
       <td align="center"><b>11,964</b><br /><sub>foundations</sub></td>
-      <td align="center"><b>53,290</b><br /><sub>open right now</sub></td>
+      <td align="center"><b>53,287</b><br /><sub>open right now</sub></td>
     </tr>
   </table>
 
-  <sub>Listings updated Dec 12, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
+  <sub>Listings updated Dec 13, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
 </div>
 
 ## Contents
@@ -69,14 +69,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | School | Amount | Deadline |
 | --- | --- | --- | --- |
-| [A Bright Start Scholarship](https://www.csn.edu/csn-bright-star-scholarship) | [College of Southern Nevada](directory/NV/college-of-southern-nevada-182005.md) |  | Dec 13, 2026 |
-| [Michella McMaster Endowed Scholarship](https://depaul.academicworks.com/opportunities/57499) | [DePaul University](directory/IL/depaul-university-144740.md) |  | Dec 13, 2026 |
-| [CSN Bright Start Scholarship](https://www.csn.edu/csn-bright-star-scholarship) | [College of Southern Nevada](directory/NV/college-of-southern-nevada-182005.md) |  | Dec 13, 2026 |
-| [Medill Local Travel Reimbursement](https://northwestern.academicworks.com/opportunities/2785) | [Northwestern University](directory/IL/northwestern-university-147767.md) | $150 | Dec 13, 2026 |
-| [Vincent de Paul Ministry of Service Endowed Scholarship](https://depaul.academicworks.com/opportunities/57586) | [DePaul University](directory/IL/depaul-university-144740.md) |  | Dec 13, 2026 |
-| [Jacob F. Opel Memorial Scholarship](https://www.grandview.edu/admissions/financial-aid/scholarships-grants) | [Grand View University](directory/IA/grand-view-university-153375.md) | $2,000 | Dec 13, 2026 |
-| [Dr. H. Woods Bowman Endowed Award](https://depaul.academicworks.com/opportunities/56992) | [DePaul University](directory/IL/depaul-university-144740.md) |  | Dec 13, 2026 |
-| [Iron Range Engineering S-STEM Scholarship](https://mnsu.academicworks.com/opportunities/26170) | [Minnesota State University-Mankato](directory/MN/minnesota-state-university-mankato-173920.md) | $10,000 | Dec 13, 2026 |
 | [Gumpertz and Paumier Master's Scholarship](https://graduate.oregonstate.edu/awards/gumpertz-and-paumier-masters-scholarship) | [Oregon State University](directory/OR/oregon-state-university-209542.md) | $2,000 | Dec 14, 2026 |
 | [Challenge Yourself Scholarship](https://financialaid.uoregon.edu/scholarship-bulletin-board) | [University of Oregon](directory/OR/university-of-oregon-209551.md) |  | Dec 14, 2026 |
 | [Gold Law firm Scholarship](https://www.mckendree.edu/offices/financial-aid/undergraduate/first-year/additional-scholarships.php) | [McKendree University](directory/IL/mckendree-university-147013.md) | $1,000 | Dec 14, 2026 |
@@ -169,6 +161,14 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Special Scholarships](https://www.otterbein.edu/financial-aid/scholarships/) | [Otterbein University](directory/OH/otterbein-university-204936.md) | $500 | Dec 15, 2026 |
 | [Annexstad Family Leaders for Tomorrow Scholarship Program](https://osfa.uga.edu/types-of-aid/undergraduate/scholarships/academic-scholarships-2/) | [University of Georgia](directory/GA/university-of-georgia-139959.md) | $5,000 | Dec 15, 2026 |
 | [Sokol Internship Fund](https://umass.academicworks.com/opportunities/27416) | [University of Massachusetts-Amherst](directory/MA/university-of-massachusetts-amherst-166629.md) | $500 | Dec 15, 2026 |
+| [Wolfpact unleashed scholarship](https://northern.edu/financial-aid/scholarships/freshmen) | [Northern State University](directory/SD/northern-state-university-219259.md) | $16,000 | Dec 15, 2026 |
+| [North American Van Lines Military Scholarship](https://veterans.uiowa.edu/scholarships/scholarships-list) | [University of Iowa](directory/IA/university-of-iowa-153658.md) | $1,000 | Dec 15, 2026 |
+| [SBS Senior Completion Scholarship](https://umass.academicworks.com/opportunities/27183) | [University of Massachusetts-Amherst](directory/MA/university-of-massachusetts-amherst-166629.md) |  | Dec 15, 2026 |
+| [Moses Broyles Scholarship](https://www.hanover.edu/admission/financialaid/) | [Hanover College](directory/IN/hanover-college-150756.md) |  | Dec 15, 2026 |
+| [Edna Berg Scholarship](https://montana.academicworks.com/opportunities/27207) | [Montana State University](directory/MT/montana-state-university-180461.md) |  | Dec 15, 2026 |
+| [Provost Scholarship](https://onestop.utk.edu/scholarships-financial-aid/scholarships/provost-scholarship/) | [The University of Tennessee-Knoxville](directory/TN/university-of-tennessee-knoxville-221759.md) | $2,000 | Dec 15, 2026 |
+| [North American Military Scholarship](https://und.edu/student-life/military/scholarship-opportunities.html) | [University of North Dakota](directory/ND/university-of-north-dakota-200280.md) |  | Dec 15, 2026 |
+| Merrill I & Grace Hanks Charitable Trust | [University of Mobile](directory/AL/university-of-mobile-101693.md) |  | Dec 15, 2026 |
 
 </details>
 
@@ -177,8 +177,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Future Of The Law Scholarship](https://www.accesslex.org/databank) | Talkov Law Corp. |  | Dec 13, 2026 |
-| [Delaware-District of Columbia-Maryland ASFAA Scholarship](https://www.dedcmdasfaa.org/Awards-&-Scholarships) | Delaware-District of Columbia-Maryland Association of Student Financial Aid Administrators | $1,000 | Dec 13, 2026 |
 | [Beedie Luminaries Single Parent Award](https://beedieluminaries.ca/spark-program/) | Beedie Luminaries | $12,500 | Dec 14, 2026 |
 | [Path2Success Scholarship](https://ncc-foundation.org/scholarships/) | Norwalk Community College Foundation Inc |  | Dec 14, 2026 |
 | [Goldwater Scholarship](https://scholarships.berkeley.edu/goldwater/) | The Friends of the Bancroft Library | $7,500 | Dec 14, 2026 |
@@ -217,6 +215,8 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [CSNO Scholarship](https://csno.memberclicks.net/csno-scholarship) | California School Nurses Organization | $1,000 | Dec 15, 2026 |
 | Mickey Graziani Memorial Inc | Mickey Graziani Memorial Inc |  | Dec 15, 2026 |
 | [First-Generation Student Scholarship](https://www.editorworld.com/scholarship) | Editor World | $500 | Dec 15, 2026 |
+| [Avacare Medical Scholarship](https://www.bartlesvillescholars.org/scholarship-lookup) | Young Scholars of Bartlesville Inc | $1,000 | Dec 15, 2026 |
+| [Details About the Scholarship](https://www.peointernational.org/educational-support/international-peace-scholarship-fund/eligibility-and-application-process/) | PEO Foundation | $12,500 | Dec 15, 2026 |
 
 [All 32,984 open to any school →](directory/any-school.md)
 

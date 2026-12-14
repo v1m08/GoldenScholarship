@@ -1,12 +1,11 @@
 # Monterey Peninsula College scholarships
 
-Monterey, CA · 2 open · 13 with no date listed · 0 closed (not shown)
+Monterey, CA · 1 open · 13 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/monterey-peninsula-college-119067)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Center for Photographic Art Scholarship](https://www.mpc.edu/admissions-financial-aid/paying-for-college/financial-aid/scholarships.html) | $6,000 | Dec 12, 2026 |
 | [MPC Scholarships](https://www.mpc.edu/admissions-financial-aid/paying-for-college/financial-aid/scholarships.html) |  | Feb 28, 2027 |
 | [American Bus Association (ABA) Scholarships](https://www.mpc.edu/admissions-financial-aid/paying-for-college/financial-aid/scholarships.html) |  | not listed |
 | [Bernice Campbell Memorial Scholarship](https://www.mpc.edu/admissions-financial-aid/paying-for-college/financial-aid/scholarships.html) | $2,000 | not listed |
