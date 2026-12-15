@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 46,760 scholarships open now · updated Dec 13, 2026
+2,258 schools · 46,752 scholarships open now · updated Dec 14, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
@@ -567,8 +567,8 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Iowa State University](IA/iowa-state-university-153603.md) | 52 | 731 |
 | [University of Iowa](IA/university-of-iowa-153658.md) | 36 | 86 |
 | [Waldorf University](IA/waldorf-university-154518.md) | 13 | 18 |
-| [Grand View University](IA/grand-view-university-153375.md) | 10 | 29 |
 | [Luther College](IA/luther-college-153834.md) | 10 | 16 |
+| [Grand View University](IA/grand-view-university-153375.md) | 9 | 29 |
 | [Drake University](IA/drake-university-153269.md) | 8 | 41 |
 | [Northwestern College](IA/northwestern-college-154101.md) | 7 | 3 |
 | [Saint Ambrose University](IA/saint-ambrose-university-154235.md) | 6 | 44 |
@@ -638,7 +638,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Lutheran School of Theology at Chicago](IL/lutheran-school-of-theology-at-chicago-146728.md) | 89 | 0 |
 | [Columbia College Chicago](IL/columbia-college-chicago-144281.md) | 70 | 42 |
 | [Shawnee Community College](IL/shawnee-community-college-148821.md) | 37 | 0 |
-| [DePaul University](IL/depaul-university-144740.md) | 31 | 65 |
+| [DePaul University](IL/depaul-university-144740.md) | 28 | 65 |
 | [College of DuPage](IL/college-of-dupage-144865.md) | 12 | 4 |
 | [McKendree University](IL/mckendree-university-147013.md) | 12 | 26 |
 | [Western Illinois University](IL/western-illinois-university-149772.md) | 12 | 3 |
@@ -646,11 +646,11 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Lake Forest College](IL/lake-forest-college-146481.md) | 9 | 17 |
 | [Dominican University](IL/dominican-university-148496.md) | 7 | 10 |
 | [Illinois State University](IL/illinois-state-university-145813.md) | 7 | 85 |
-| [Northwestern University](IL/northwestern-university-147767.md) | 7 | 9 |
 | [University of Illinois Urbana-Champaign](IL/university-of-illinois-urbana-champaign-145637.md) | 7 | 79 |
 | [Aurora University](IL/aurora-university-143118.md) | 6 | 10 |
 | [Illinois Institute of Technology](IL/illinois-institute-of-technology-145725.md) | 6 | 12 |
 | [Northeastern Illinois University](IL/northeastern-illinois-university-147776.md) | 6 | 57 |
+| [Northwestern University](IL/northwestern-university-147767.md) | 6 | 9 |
 | [College of Lake County](IL/college-of-lake-county-146472.md) | 5 | 1 |
 | [Illinois Valley Community College](IL/illinois-valley-community-college-145831.md) | 5 | 4 |
 | [Lewis and Clark Community College](IL/lewis-and-clark-community-college-146603.md) | 4 | 0 |
@@ -1130,7 +1130,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Minnesota State University-Mankato](MN/minnesota-state-university-mankato-173920.md) | 376 | 9 |
+| [Minnesota State University-Mankato](MN/minnesota-state-university-mankato-173920.md) | 375 | 9 |
 | [Bemidji State University](MN/bemidji-state-university-173124.md) | 317 | 3 |
 | [Hamline University](MN/hamline-university-173665.md) | 10 | 35 |
 | [Bethel University](MN/bethel-university-173160.md) | 9 | 11 |
@@ -1555,7 +1555,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | School | Open | No date |
 | --- | ---: | ---: |
 | [University of Nevada-Reno](NV/university-of-nevada-reno-182290.md) | 11 | 11 |
-| [College of Southern Nevada](NV/college-of-southern-nevada-182005.md) | 6 | 7 |
+| [College of Southern Nevada](NV/college-of-southern-nevada-182005.md) | 4 | 7 |
 | [Nevada State University](NV/nevada-state-university-441900.md) | 2 | 5 |
 | [University of Nevada-Las Vegas](NV/university-of-nevada-las-vegas-182281.md) | 2 | 6 |
 | [Great Basin College](NV/great-basin-college-182306.md) | 0 | 0 |

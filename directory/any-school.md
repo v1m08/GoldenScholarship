@@ -1,6 +1,6 @@
 # Open to students at any school
 
-32,984 scholarships from 11,964 foundations and organizations · 6,527 open with a date · 24,211 with no date listed
+32,984 scholarships from 11,964 foundations and organizations · 6,525 open with a date · 24,211 with no date listed
 
 Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F) to search for yours.
 
@@ -10,8 +10,6 @@ Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Future Of The Law Scholarship](https://www.accesslex.org/databank) | Talkov Law Corp. |  | Dec 13, 2026 |
-| [Delaware-District of Columbia-Maryland ASFAA Scholarship](https://www.dedcmdasfaa.org/Awards-&-Scholarships) | Delaware-District of Columbia-Maryland Association of Student Financial Aid Administrators | $1,000 | Dec 13, 2026 |
 | [Beedie Luminaries Single Parent Award](https://beedieluminaries.ca/spark-program/) | Beedie Luminaries | $12,500 | Dec 14, 2026 |
 | [Path2Success Scholarship](https://ncc-foundation.org/scholarships/) | Norwalk Community College Foundation Inc |  | Dec 14, 2026 |
 | [Goldwater Scholarship](https://scholarships.berkeley.edu/goldwater/) | The Friends of the Bancroft Library | $7,500 | Dec 14, 2026 |

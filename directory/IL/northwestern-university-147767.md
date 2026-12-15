@@ -1,12 +1,11 @@
 # Northwestern University scholarships
 
-Evanston, IL · 7 open · 9 with no date listed · 5 closed (not shown)
+Evanston, IL · 6 open · 9 with no date listed · 6 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/northwestern-university-147767)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Medill Local Travel Reimbursement](https://northwestern.academicworks.com/opportunities/2785) | $150 | Dec 13, 2026 |
 | [Passport Initiative](https://northwestern.academicworks.com/opportunities/2805) | $185 | Dec 31, 2026 |
 | [Mini Course Subsidy Fund](https://northwestern.academicworks.com/opportunities/3029) |  | Jan 8, 2027 |
 | [The Garage Opportunity Fund](https://northwestern.academicworks.com/opportunities/2829) | $1,000 | Apr 30, 2027 |

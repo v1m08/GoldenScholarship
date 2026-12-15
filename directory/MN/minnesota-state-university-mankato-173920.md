@@ -1,12 +1,11 @@
 # Minnesota State University-Mankato scholarships
 
-Mankato, MN · 376 open · 9 with no date listed · 9 closed (not shown)
+Mankato, MN · 375 open · 9 with no date listed · 10 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/minnesota-state-university-mankato-173920)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Iron Range Engineering S-STEM Scholarship](https://mnsu.academicworks.com/opportunities/26170) | $10,000 | Dec 13, 2026 |
 | [Presidential Scholarship](https://mnsu.academicworks.com/opportunities/25042) | $5,000–$20,000 | Jan 15, 2027 |
 | [Creative Writing Talent Grant](https://mnsu.academicworks.com/opportunities/25319) | $1,500 | Feb 1, 2027 |
 | [Music Talent Grant](https://mnsu.academicworks.com/opportunities/26073) |  | Feb 1, 2027 |
