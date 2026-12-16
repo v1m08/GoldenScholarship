@@ -1,13 +1,11 @@
 # Alvin Community College scholarships
 
-Alvin, TX · 28 open · 4 with no date listed · 84 closed (not shown)
+Alvin, TX · 26 open · 4 with no date listed · 86 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/alvin-community-college-222567)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [AC Foundation Diane Flatland Scholarship](https://alvincollege.academicworks.com/opportunities/2895) | $3,500 | Dec 14, 2026 |
-| [Alvin College Respiratory Care Program Scholarship](https://alvincollege.academicworks.com/opportunities/2693) |  | Dec 14, 2026 |
 | [Alvin College CEWD Biotechnology Program](https://alvincollege.academicworks.com/opportunities/2791) |  | Dec 31, 2026 |
 | [Alvin College CEWD Business & Industry Programs](https://alvincollege.academicworks.com/opportunities/2789) |  | Dec 31, 2026 |
 | [Alvin College CEWD Health Programs](https://alvincollege.academicworks.com/opportunities/2797) |  | Dec 31, 2026 |

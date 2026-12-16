@@ -1,12 +1,11 @@
 # Concordia University Ann Arbor scholarships
 
-Ann Arbor, MI · 39 open · 41 with no date listed · 6 closed (not shown)
+Ann Arbor, MI · 38 open · 41 with no date listed · 7 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/concordia-university-ann-arbor-169363)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Supporting Prisoners' Families Scholarship](https://www.cuaa.edu/admissions/financial-aid/scholarships-grants.html) | $3,000 | Dec 14, 2026 |
 | [Attorney Marketing Network Offering Opportunity to Win a $1,000 Scholarship](https://www.cuaa.edu/admissions/financial-aid/scholarships-grants.html) | $1,000 | Dec 15, 2026 |
 | [Hutchison & Foreman Committing to Justice Scholarship](https://www.cuaa.edu/admissions/financial-aid/scholarships-grants.html) |  | Dec 21, 2026 |
 | [Value CPR Foundation Scholarship](https://www.cuaa.edu/admissions/financial-aid/scholarships-grants.html) |  | Dec 27, 2026 |

@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 46,752 scholarships open now · updated Dec 14, 2026
+2,258 schools · 46,737 scholarships open now · updated Dec 15, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
@@ -640,8 +640,8 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Shawnee Community College](IL/shawnee-community-college-148821.md) | 37 | 0 |
 | [DePaul University](IL/depaul-university-144740.md) | 28 | 65 |
 | [College of DuPage](IL/college-of-dupage-144865.md) | 12 | 4 |
-| [McKendree University](IL/mckendree-university-147013.md) | 12 | 26 |
 | [Western Illinois University](IL/western-illinois-university-149772.md) | 12 | 3 |
+| [McKendree University](IL/mckendree-university-147013.md) | 11 | 26 |
 | [Loyola University Chicago](IL/loyola-university-chicago-146719.md) | 10 | 40 |
 | [Lake Forest College](IL/lake-forest-college-146481.md) | 9 | 17 |
 | [Dominican University](IL/dominican-university-148496.md) | 7 | 10 |
@@ -914,7 +914,6 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Boston College](MA/boston-college-164924.md) | 12 | 6 |
 | [Gordon College](MA/gordon-college-165936.md) | 8 | 9 |
 | [Anna Maria College](MA/anna-maria-college-164492.md) | 6 | 3 |
-| [Berkshire Community College](MA/berkshire-community-college-164775.md) | 5 | 1 |
 | [Bristol Community College](MA/bristol-community-college-165033.md) | 5 | 68 |
 | [Babson College](MA/babson-college-164580.md) | 4 | 10 |
 | [Boston University](MA/boston-university-164988.md) | 4 | 35 |
@@ -945,6 +944,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [William James College](MA/william-james-college-166717.md) | 1 | 8 |
 | [Worcester Polytechnic Institute](MA/worcester-polytechnic-institute-168421.md) | 1 | 20 |
 | [Bay Path University](MA/bay-path-university-164632.md) | 0 | 4 |
+| [Berkshire Community College](MA/berkshire-community-college-164775.md) | 0 | 1 |
 | [Boston Baptist College](MA/boston-baptist-college-164614.md) | 0 | 5 |
 | [Bridgewater State University](MA/bridgewater-state-university-165024.md) | 0 | 2 |
 | [Cambridge College](MA/cambridge-college-165167.md) | 0 | 3 |
@@ -1066,7 +1066,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Macomb Community College](MI/macomb-community-college-170790.md) | 110 | 1 |
 | [North Central Michigan College](MI/north-central-michigan-college-171395.md) | 100 | 2 |
 | [Monroe County Community College](MI/monroe-county-community-college-171225.md) | 92 | 3 |
-| [Concordia University Ann Arbor](MI/concordia-university-ann-arbor-169363.md) | 39 | 41 |
+| [Concordia University Ann Arbor](MI/concordia-university-ann-arbor-169363.md) | 38 | 41 |
 | [Bay Mills Community College](MI/bay-mills-community-college-380359.md) | 22 | 36 |
 | [Michigan Technological University](MI/michigan-technological-university-171128.md) | 14 | 26 |
 | [Wayne State University](MI/wayne-state-university-172644.md) | 10 | 126 |
@@ -1201,8 +1201,8 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Missouri Southern State University](MO/missouri-southern-state-university-178341.md) | 353 | 21 |
 | [Saint Louis Community College](MO/saint-louis-community-college-179308.md) | 126 | 2 |
 | [State Fair Community College](MO/state-fair-community-college-179539.md) | 97 | 0 |
-| [Saint Louis University](MO/saint-louis-university-179159.md) | 15 | 29 |
 | [Concordia Seminary](MO/concordia-seminary-177092.md) | 13 | 8 |
+| [Saint Louis University](MO/saint-louis-university-179159.md) | 12 | 29 |
 | [Bolivar Technical College](MO/bolivar-technical-college-490203.md) | 11 | 12 |
 | [Midwestern Baptist Theological Seminary](MO/midwestern-baptist-theological-seminary-178208.md) | 11 | 17 |
 | [Washington University in St Louis](MO/washington-university-in-st-louis-179867.md) | 7 | 4 |
@@ -1852,8 +1852,8 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [Oregon State University](OR/oregon-state-university-209542.md) | 26 | 203 |
-| [University of Oregon](OR/university-of-oregon-209551.md) | 24 | 40 |
+| [Oregon State University](OR/oregon-state-university-209542.md) | 25 | 203 |
+| [University of Oregon](OR/university-of-oregon-209551.md) | 23 | 40 |
 | [Pacific University](OR/pacific-university-209612.md) | 19 | 62 |
 | [George Fox University](OR/george-fox-university-208822.md) | 7 | 9 |
 | [Portland State University](OR/portland-state-university-209807.md) | 7 | 12 |
@@ -2194,7 +2194,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [The University of Texas Medical Branch at Galveston](TX/university-of-texas-medical-branch-at-galveston-228653.md) | 53 | 32 |
 | [The University of Texas at Austin](TX/university-of-texas-at-austin-228778.md) | 36 | 1,272 |
 | [Wayland Baptist University](TX/wayland-baptist-university-229780.md) | 31 | 8 |
-| [Alvin Community College](TX/alvin-community-college-222567.md) | 28 | 4 |
+| [Alvin Community College](TX/alvin-community-college-222567.md) | 26 | 4 |
 | [Baylor University](TX/baylor-university-223232.md) | 13 | 31 |
 | [Southwestern University](TX/southwestern-university-228343.md) | 10 | 33 |
 | [University of North Texas](TX/university-of-north-texas-227216.md) | 9 | 28 |
@@ -2467,7 +2467,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [University of Wisconsin-Milwaukee](WI/university-of-wisconsin-milwaukee-240453.md) | 1,050 | 19 |
+| [University of Wisconsin-Milwaukee](WI/university-of-wisconsin-milwaukee-240453.md) | 1,049 | 19 |
 | [University of Wisconsin-Platteville](WI/university-of-wisconsin-platteville-240462.md) | 561 | 6 |
 | [University of Wisconsin-Madison](WI/university-of-wisconsin-madison-240444.md) | 412 | 67 |
 | [University of Wisconsin-River Falls](WI/university-of-wisconsin-river-falls-240471.md) | 383 | 0 |

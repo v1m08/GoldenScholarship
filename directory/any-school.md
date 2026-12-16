@@ -1,6 +1,6 @@
 # Open to students at any school
 
-32,984 scholarships from 11,964 foundations and organizations · 6,525 open with a date · 24,211 with no date listed
+32,984 scholarships from 11,964 foundations and organizations · 6,520 open with a date · 24,211 with no date listed
 
 Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F) to search for yours.
 
@@ -10,11 +10,6 @@ Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Beedie Luminaries Single Parent Award](https://beedieluminaries.ca/spark-program/) | Beedie Luminaries | $12,500 | Dec 14, 2026 |
-| [Path2Success Scholarship](https://ncc-foundation.org/scholarships/) | Norwalk Community College Foundation Inc |  | Dec 14, 2026 |
-| [Goldwater Scholarship](https://scholarships.berkeley.edu/goldwater/) | The Friends of the Bancroft Library | $7,500 | Dec 14, 2026 |
-| [Switzer Environmental Fellowship](https://www.switzernetwork.org/become-fellow/how-apply) | Robert & Patricia Switzer Foundation | $60,000 | Dec 14, 2026 |
-| [SHINE Scholarship](https://beedieluminaries.ca/shine-scholarship/) | Beedie Luminaries | $12,500 | Dec 14, 2026 |
 | [Logistics Industry Scholarships](https://www.lancfound.org/grant/community-resources-and-scholarships-for-students/) | Lancaster County Community Foundation | $1,000 | Dec 15, 2026 |
 | [James W. McLamore WHOPPER Scholarship](https://burgerking.scholarsapply.org/information.php) | Burger King McLamore Foundation | $60,000 | Dec 15, 2026 |
 | [MdNect Medical Student Scholarship](https://www.mdnect.com/scholarship-information/) | MdNect |  | Dec 15, 2026 |

@@ -1,12 +1,11 @@
 # Oregon State University scholarships
 
-Corvallis, OR · 26 open · 203 with no date listed · 4 closed (not shown)
+Corvallis, OR · 25 open · 203 with no date listed · 5 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/oregon-state-university-209542)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Gumpertz and Paumier Master's Scholarship](https://graduate.oregonstate.edu/awards/gumpertz-and-paumier-masters-scholarship) | $2,000 | Dec 14, 2026 |
 | [Udall Undergraduate Scholarship](https://topscholars.oregonstate.edu/udall-scholarship) | $7,500 | Feb 1, 2027 |
 | [Bill Wick Marine Fisheries Award](https://hmsc.oregonstate.edu/students/scholarships) | $4,000 | Feb 15, 2027 |
 | [CEOAS Graduate Scholarships](https://ceoas.oregonstate.edu/ceoas-graduate-scholarships) |  | Feb 15, 2027 |

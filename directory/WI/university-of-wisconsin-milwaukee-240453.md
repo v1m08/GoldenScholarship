@@ -1,12 +1,11 @@
 # University of Wisconsin-Milwaukee scholarships
 
-Milwaukee, WI · 1,050 open · 19 with no date listed · 31 closed (not shown)
+Milwaukee, WI · 1,049 open · 19 with no date listed · 32 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-wisconsin-milwaukee-240453)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [UWM Emergency Grant](https://uwm.academicworks.com/opportunities/24679) | $1,000 | Dec 14, 2026 |
 | [Directions Scholarship](https://uwm.academicworks.com/opportunities/25635) | $2,000 | Dec 15, 2026 |
 | [Ronald E. McNair Post-Baccalaureate Achievement Program (McNair Scholars Program) Student Application](https://uwm.academicworks.com/opportunities/25430) | $2,800 | Dec 16, 2026 |
 | [Graduate Student Travel Award (GSTA) Application - Part A](https://uwm.academicworks.com/opportunities/24523) |  | Dec 18, 2026 |
