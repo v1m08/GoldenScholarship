@@ -1,13 +1,11 @@
 # University of Iowa scholarships
 
-Iowa City, IA · 36 open · 86 with no date listed · 451 closed (not shown)
+Iowa City, IA · 34 open · 86 with no date listed · 453 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-iowa-153658)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Allied Van Lines Military Scholarship](https://veterans.uiowa.edu/scholarships/scholarships-list) | $1,000 | Dec 15, 2026 |
-| [North American Van Lines Military Scholarship](https://veterans.uiowa.edu/scholarships/scholarships-list) | $1,000 | Dec 15, 2026 |
 | [John C. and Blanche Lee Lindsay Memorial Scholarship](https://veterans.uiowa.edu/scholarships/scholarships-list) | $13,600 | Jan 1, 2027 |
 | [Sarah A. Bonnifield Vietnam Veterans Scholarship Fund](https://veterans.uiowa.edu/scholarships/scholarships-list) | $5,000 | Jan 1, 2027 |
 | [Army ROTC Scholarship Program](https://veterans.uiowa.edu/army-rotc-scholarships) | $1,200 | Jan 10, 2027 |

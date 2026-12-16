@@ -1,15 +1,11 @@
 # Kansas State University scholarships
 
-Manhattan, KS · 8 open · 36 with no date listed · 2 closed (not shown)
+Manhattan, KS · 4 open · 36 with no date listed · 6 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/kansas-state-university-155399)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Edgerley-Franklin Leadership Scholarship](https://www.k-state.edu/sfa/scholarships-aid/awards/additional-opportunities/freshman/competitive/edgerley-franklin-leadership-scholarship.html) | $20,000 | Dec 15, 2026 |
-| [Four-year award](https://www.k-state.edu/sfa/scholarships-aid/awards/additional-opportunities/freshman/competitive/robert-e-campbell-scholarship.html) | $6,000 | Dec 15, 2026 |
-| [Kansas State University Presidential Scholarship - Manhattan Campus](https://www.k-state.edu/sfa/scholarships-aid/scholarships/future-students/additional-opportunities/freshman/competitive/presidential-scholarship.html) | $10,000 | Dec 15, 2026 |
-| [Robert E. Campbell Scholarship](https://www.k-state.edu/sfa/scholarships-aid/awards/additional-opportunities/freshman/competitive/robert-e-campbell-scholarship.html) | $6,000 | Dec 15, 2026 |
 | [Cannon Family Eagle Scout Scholarship](https://quivira.org/training/eagle-scout-resources/eagle-scout-scholarship/) |  | Dec 31, 2026 |
 | [Lester Crandall Memorial Scholarships (2 @ $500)](https://www.kfb.org/Foundation-for-Agriculture/Scholarships) |  | Mar 1, 2027 |
 | [Purple Pack Cat Backers Scholarship](https://winfieldfoundation.com/scholarships/community-scholarships/community-scholarships-for-whs-seniors/) | $500 | May 15, 2027 |

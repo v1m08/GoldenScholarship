@@ -1,12 +1,11 @@
 # Gwynedd Mercy University scholarships
 
-Gwynedd Valley, PA · 4 open · 18 with no date listed · 0 closed (not shown)
+Gwynedd Valley, PA · 3 open · 18 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/gwynedd-mercy-university-212832)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [A New, First-Ever, Fully Funded Scholarship](https://www.gmercyu.edu/admissions-aid/financial-aid-tuition/types-aid/scholarships/) |  | Dec 15, 2026 |
 | [Visit Grant](https://www.gmercyu.edu/admissions-aid/financial-aid-tuition/types-aid/scholarships/) | $1,000 | Feb 28, 2027 |
 | [American Association of University Women Scholarship](https://www.gmercyu.edu/admissions-aid/financial-aid-tuition/types-aid/scholarships/others) | $5,000 | Jul 31, 2027 |
 | [PNC Student Scholarships](https://www.gmercyu.edu/admissions-aid/financial-aid-tuition/types-aid/scholarships/others) | $10,000 | Sep 1, 2027 |

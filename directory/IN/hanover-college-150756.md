@@ -1,14 +1,11 @@
 # Hanover College scholarships
 
-Hanover, IN · 5 open · 9 with no date listed · 0 closed (not shown)
+Hanover, IN · 2 open · 9 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/hanover-college-150756)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Moses Broyles Scholarship](https://www.hanover.edu/admission/financialaid/) |  | Dec 15, 2026 |
-| [Muhammad Ali Center Scholarship](https://www.hanover.edu/admission/financialaid/) |  | Dec 15, 2026 |
-| [Spencer Scholarship for Engineering](https://www.hanover.edu/admission/financialaid/) |  | Dec 15, 2026 |
 | [First Scholarship](https://www.hanover.edu/admission/financialaid/) | $2,000 | Feb 1, 2027 |
 | [Campus Visit Awards](https://www.hanover.edu/admission/financialaid/) | $5,827 | May 1, 2027 |
 | [Austin E. Knowlton Memorial Scholarship](https://www.hanover.edu/admission/financialaid/) | $5,000 | not listed |

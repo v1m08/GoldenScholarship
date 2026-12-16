@@ -1,12 +1,11 @@
 # University of California-Riverside scholarships
 
-Riverside, CA · 9 open · 35 with no date listed · 1 closed (not shown)
+Riverside, CA · 8 open · 35 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-california-riverside-110671)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [American Indian Scholarship of Southern California](https://nasp.ucr.edu/programs/scholarships-and-internships) | $250–$1,000 | Dec 15, 2026 |
 | [USET Scholarships](https://nasp.ucr.edu/programs/scholarships-and-internships) | $500 | Apr 30, 2027 |
 | [Helen Gough Scholarship Foundation](https://nasp.ucr.edu/programs/scholarships-and-internships) | $100–$500 | Jun 1, 2027 |
 | [Zuni Higher Education Scholarships](https://nasp.ucr.edu/programs/scholarships-and-internships) |  | Jun 1, 2027 |

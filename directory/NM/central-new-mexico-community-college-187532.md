@@ -1,12 +1,11 @@
 # Central New Mexico Community College scholarships
 
-Albuquerque, NM · 1 open · 24 with no date listed · 63 closed (not shown)
+Albuquerque, NM · 0 open · 24 with no date listed · 64 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/central-new-mexico-community-college-187532)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Education Access Endowment](https://cnm.academicworks.com/opportunities/454) | $500 | Dec 15, 2026 |
 | [100 Miles for 100 Friends](https://cnm.academicworks.com/opportunities/3397) | $2,740 | not listed |
 | [Advantage](https://cnm.academicworks.com/opportunities/601) |  | not listed |
 | [Advantage and Book Connect Scholarships](https://www.cnm.edu/depts/financial-aid/scholarships/scholarship-information) |  | not listed |

@@ -1,12 +1,11 @@
 # Davidson College scholarships
 
-Davidson, NC · 2 open · 9 with no date listed · 0 closed (not shown)
+Davidson, NC · 1 open · 9 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/davidson-college-198385)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Charles Scholarship](https://www.davidson.edu/admission-and-financial-aid/financial-aid/types-financial-aid/scholarships/nomination-scholarships/charles-scholarship) |  | Dec 15, 2026 |
 | [Nomination Scholarships](https://www.davidson.edu/admission-and-financial-aid/financial-aid/types-financial-aid/scholarships/nomination-scholarships) |  | Nov 1, 2027 |
 | [Competition Scholarships](https://www.davidson.edu/admission-and-financial-aid/financial-aid/types-financial-aid/scholarships/competition-scholarships) |  | not listed |
 | [Dobson-Neely Latin Scholarship](https://www.davidson.edu/admission-and-financial-aid/financial-aid/types-financial-aid/scholarships/application-scholarships/dobson-neely-latin-scholarship) | $8,000 | not listed |

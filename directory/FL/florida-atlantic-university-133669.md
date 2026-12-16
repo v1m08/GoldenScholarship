@@ -1,12 +1,11 @@
 # Florida Atlantic University scholarships
 
-Boca Raton, FL · 12 open · 51 with no date listed · 0 closed (not shown)
+Boca Raton, FL · 11 open · 51 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/florida-atlantic-university-133669)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Wilkes Honors College Scholarships](https://www.fau.edu/honors/resources/scholarships/index.php) |  | Dec 15, 2026 |
 | [Charles Russell Massey Memorial Scholarship](https://www.fau.edu/sw-cj/resources/scholarships/) |  | Jan 25, 2027 |
 | [Heart of Social Work Essay Contest Award Scholarship](https://www.fau.edu/sw-cj/resources/scholarships/) | $1,000–$3,000 | Jan 31, 2027 |
 | [Nsep / David Boren Undergraduate Scholarships](https://www.fau.edu/honors/resources/scholarships/index.php) |  | Jan 31, 2027 |

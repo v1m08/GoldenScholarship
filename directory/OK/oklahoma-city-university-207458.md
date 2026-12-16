@@ -1,15 +1,11 @@
 # Oklahoma City University scholarships
 
-Oklahoma City, OK · 7 open · 543 with no date listed · 0 closed (not shown)
+Oklahoma City, OK · 3 open · 543 with no date listed · 4 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/oklahoma-city-university-207458)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [American Indian Scholarship](https://www.okcu.edu/paying-for-ocu/scholarships-and-assistance/first-year-scholarships/competitive-scholarships/american-indian-scholarship) |  | Dec 15, 2026 |
-| [Clara Luper Endowed Scholarship](https://okcu.academicworks.com/opportunities/1140) |  | Dec 15, 2026 |
-| [Speech And Debate Scholarships](https://www.okcu.edu/paying-for-ocu/scholarships-and-assistance/first-year-scholarships/competitive-scholarships/speech-and-debate-scholarships) | $3,000 | Dec 15, 2026 |
-| [United Methodist Scholarships](https://www.okcu.edu/paying-for-ocu/scholarships-and-assistance/first-year-scholarships/competitive-scholarships/united-methodist-scholarships) | $1,000 | Dec 15, 2026 |
 | [OCU Academic Merit Scholarship](https://www.okcu.edu/paying-for-ocu/scholarships-and-assistance/first-year-scholarships/automatic-merit-scholarships) | $8,000–$13,000 | Mar 1, 2027 |
 | [OKCPS Academic Success Scholarship](https://www.okcu.edu/paying-for-ocu/scholarships-and-assistance/first-year-scholarships/automatic-merit-scholarships) |  | Mar 1, 2027 |
 | [Phi Theta Kappa Scholarships](https://www.okcu.edu/paying-for-ocu/scholarships-and-assistance/transfer-scholarships/competitive-scholarships/phi-theta-kappa-scholarships) | $1,400–$2,500 | Aug 15, 2027 |

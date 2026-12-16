@@ -1,12 +1,11 @@
 # Gordon College scholarships
 
-Wenham, MA · 8 open · 9 with no date listed · 0 closed (not shown)
+Wenham, MA · 7 open · 9 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/gordon-college-165936)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Gordon Honors Institute Scholarships](https://www.gordon.edu/admissions/financial-aid/scholarships/honors) | $1,000 | Dec 15, 2026 |
 | [Department of Music Leadership Award and Music Education Honors Award](https://www.gordon.edu/admissions/financial-aid/scholarships) | $27,000 | Feb 16, 2027 |
 | [Music Leadership Award & Music Education Honors Award](https://www.gordon.edu/adams/scholarships) | $27,000 | Feb 20, 2027 |
 | [Theatre Major Scholarship](https://www.gordon.edu/admissions/financial-aid/scholarships) |  | Feb 28, 2027 |

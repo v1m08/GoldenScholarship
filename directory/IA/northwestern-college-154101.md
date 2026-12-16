@@ -1,13 +1,11 @@
 # Northwestern College scholarships
 
-Orange City, IA · 7 open · 3 with no date listed · 0 closed (not shown)
+Orange City, IA · 5 open · 3 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/northwestern-college-154101)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [McGilvra Music Scholars Program](https://www.nwciowa.edu/scholarships/music) | $1,000 | Dec 15, 2026 |
-| [Music scholarships](https://www.nwciowa.edu/scholarships/music) | $3,000 | Dec 15, 2026 |
 | [James L. Franken Servant Leadership Scholarship](https://www.nwciowa.edu/financial-aid/scholarships) |  | Dec 18, 2026 |
 | [Vogel Paint/Iowa State Bank Scholarship](https://www.nwciowa.edu/financial-aid/scholarships) | $1,500 | Jan 13, 2027 |
 | [Bridge Scholarships](https://www.nwciowa.edu/financial-aid/scholarships) | $10,000 | Feb 15, 2027 |

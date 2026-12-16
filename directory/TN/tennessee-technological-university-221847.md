@@ -1,20 +1,11 @@
 # Tennessee Technological University scholarships
 
-Cookeville, TN · 17 open · 725 with no date listed · 0 closed (not shown)
+Cookeville, TN · 8 open · 725 with no date listed · 9 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/tennessee-technological-university-221847)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Admissions scholarship](https://www.tntech.edu/scholarships/tntech-scholarships-grants/freshman-admissions-scholarships-grants.php) | $3,500 | Dec 15, 2026 |
-| [Flight to Tech Transfer Scholarship*^](https://www.tntech.edu/scholarships/tntech-scholarships-grants/transfer-admissions-scholarships.php) | $1,000–$3,000 | Dec 15, 2026 |
-| [Phi Theta Kappa Scholarship](https://www.tntech.edu/scholarships/tntech-scholarships-grants/transfer-admissions-scholarships.php) | $4,000 | Dec 15, 2026 |
-| [Presidential Scholars Scholarship](https://www.tntech.edu/scholarships/tntech-scholarships-grants/freshman-admissions-scholarships-grants.php) | $7,500–$15,500 | Dec 15, 2026 |
-| [Presidential Scholars Scholarship ($10,000)](https://tntech.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Dec 15, 2026 |
-| [Presidential Scholars Scholarship ($3,000)](https://tntech.scholarships.ngwebsolutions.com/Scholarships/Search) | $10,000 | Dec 15, 2026 |
-| [Presidential Scholars Scholarship ($4,000)](https://tntech.scholarships.ngwebsolutions.com/Scholarships/Search) | $10,000 | Dec 15, 2026 |
-| [Presidential Scholars Scholarship ($5,000)](https://tntech.scholarships.ngwebsolutions.com/Scholarships/Search) | $10,000 | Dec 15, 2026 |
-| [Presidential Scholars Scholarship ($8,000)](https://tntech.scholarships.ngwebsolutions.com/Scholarships/Search) | $10,000 | Dec 15, 2026 |
 | [Golden Opportunity Grant](https://www.tntech.edu/scholarships/tntech-scholarships-grants/freshman-admissions-scholarships-grants.php) | $2,500–$7,000 | Jan 15, 2027 |
 | [Upper Cumberland Valedictorian/Salutatorian Scholarship](https://www.tntech.edu/scholarships/tntech-scholarships-grants/freshman-admissions-scholarships-grants.php) | $3,500 | Jan 15, 2027 |
 | [Coca-Cola First Generation Endowed Scholarship for Current Students](https://tntech.scholarships.ngwebsolutions.com/Scholarships/Search) |  | Mar 15, 2027 |

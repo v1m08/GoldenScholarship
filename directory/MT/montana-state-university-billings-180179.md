@@ -1,12 +1,11 @@
 # Montana State University Billings scholarships
 
-Billings, MT · 266 open · 9 with no date listed · 5 closed (not shown)
+Billings, MT · 265 open · 9 with no date listed · 6 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/montana-state-university-billings-180179)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Eloise Cobell Scholarship](https://www.msubillings.edu/naac/native_scholarships.htm) |  | Dec 15, 2026 |
 | [Frances Crawford Marvin American Indian Scholarship (DAR)](https://www.msubillings.edu/naac/native_scholarships.htm) |  | Jan 31, 2027 |
 | [Catching the Dream Scholarship](https://www.msubillings.edu/naac/native_scholarships.htm) | $500–$5,000 | Mar 15, 2027 |
 | [AAUW Billings Endowed Scholarship](https://msubillings.academicworks.com/opportunities/10474) |  | Sep 30, 2027 |

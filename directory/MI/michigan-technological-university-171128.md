@@ -1,12 +1,11 @@
 # Michigan Technological University scholarships
 
-Houghton, MI · 14 open · 26 with no date listed · 1 closed (not shown)
+Houghton, MI · 13 open · 26 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/michigan-technological-university-171128)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Schmiedel Family Scholarship](https://www.mtu.edu/finaid/types/scholarships/) | $15,000 | Dec 15, 2026 |
 | [FIRST Scholarship](https://www.mtu.edu/finaid/types/scholarships/) | $4,000 | Feb 1, 2027 |
 | [Making a Difference Scholarships](https://www.mtu.edu/admissions/cschf/) |  | Feb 1, 2027 |
 | [Summer Youth Scholars Award](https://www.mtu.edu/finaid/types/scholarships/) | $15,000 | Feb 1, 2027 |

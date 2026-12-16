@@ -1,12 +1,11 @@
 # Hagerstown Community College scholarships
 
-Hagerstown, MD · 7 open · 11 with no date listed · 318 closed (not shown)
+Hagerstown, MD · 6 open · 11 with no date listed · 319 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/hagerstown-community-college-162690)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| Riggs-Conard Trust Fund 35h001014 |  | Dec 15, 2026 |
 | [Campus-Based Educational Assistance Grant](https://www.hagerstowncc.edu/state-scholarships) |  | Mar 1, 2027 |
 | [Educational Assistance Grant](https://www.hagerstowncc.edu/state-scholarships) |  | Mar 1, 2027 |
 | [Maryland Part-Time Grant](https://www.hagerstowncc.edu/state-scholarships) |  | Mar 1, 2027 |

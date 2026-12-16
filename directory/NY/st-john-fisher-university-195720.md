@@ -1,13 +1,11 @@
 # St. John Fisher University scholarships
 
-Rochester, NY · 4 open · 11 with no date listed · 0 closed (not shown)
+Rochester, NY · 2 open · 11 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/st-john-fisher-university-195720)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Fannie & Sam Constantino First-Generation Scholarship](https://www.sjf.edu/admissions-aid/first-year-admissions/scholarships/first-generation-scholarship/) |  | Dec 15, 2026 |
-| [St. John Fisher University Service Scholars Program](https://www.sjf.edu/admissions-aid/first-year-admissions/scholarships/service-scholars-program/) | $22,000 | Dec 15, 2026 |
 | [Fisher Grants](https://www.sjf.edu/admissions-aid/financial-aid/types-of-financial-aid/scholarships-and-grants/) |  | Jan 15, 2027 |
 | [St. John Fisher University Honors Program](https://www.sjf.edu/admissions-aid/first-year-admissions/scholarships/honors-program/) | $22,000 | Jan 15, 2027 |
 | [Boyce Family Nursing Scholarship](https://www.sjf.edu/schools/school-of-nursing/boyce-family-scholarship/) |  | not listed |

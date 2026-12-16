@@ -1,12 +1,11 @@
 # Ogeechee Technical College scholarships
 
-Statesboro, GA · 9 open · 56 with no date listed · 8 closed (not shown)
+Statesboro, GA · 8 open · 56 with no date listed · 9 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/ogeechee-technical-college-366465)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Environmental Litigation Group P.C. Scholarship](https://www.ogeecheetech.edu/foundation/other-scholar) | $2,000–$5,000 | Dec 15, 2026 |
 | [Meyer & Bowden Scholarship](https://www.ogeecheetech.edu/foundation/other-scholar) | $1,000 | Feb 1, 2027 |
 | [Blossom Law Scholarship](https://www.ogeecheetech.edu/foundation/other-scholar) | $1,000 | Feb 8, 2027 |
 | [Lewis Cenker Scholarship (Home Builders Association of Georgia)](https://www.ogeecheetech.edu/foundation/other-scholar) |  | Mar 15, 2027 |

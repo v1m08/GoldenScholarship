@@ -1,12 +1,11 @@
 # Ursinus College scholarships
 
-Collegeville, PA · 6 open · 17 with no date listed · 0 closed (not shown)
+Collegeville, PA · 5 open · 17 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/ursinus-college-216524)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Bomberger Leadership Scholarship](https://www.ursinus.edu/offices/financial-aid-and-scholarships/scholarship-opportunities/specialty-scholarships/bomberger-leadership-scholarship/) |  | Dec 15, 2026 |
 | [Creative Writing Award](https://www.ursinus.edu/offices/financial-aid-and-scholarships/scholarship-opportunities/specialty-scholarships/creative-writing-award/) |  | Jan 13, 2027 |
 | [PERSIST: Scholarships in STEM](https://www.ursinus.edu/offices/financial-aid-and-scholarships/scholarship-opportunities/specialty-scholarships/scholarships-in-stem-s-stem/) | $15,000 | Jan 13, 2027 |
 | [Creative & Performing Arts Scholarship](https://www.ursinus.edu/offices/financial-aid-and-scholarships/scholarship-opportunities/specialty-scholarships/creative-performing-arts-scholarship/) |  | Jan 15, 2027 |

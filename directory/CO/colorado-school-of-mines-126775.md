@@ -1,15 +1,11 @@
 # Colorado School of Mines scholarships
 
-Golden, CO · 6 open · 18 with no date listed · 2 closed (not shown)
+Golden, CO · 2 open · 18 with no date listed · 6 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/colorado-school-of-mines-126775)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Bliss First-Gen Scholarship](https://pascal.mines.edu/bliss-scholars/) | $6,000 | Dec 15, 2026 |
-| [Grewcock Presidential Scholars Program](https://pascal.mines.edu/grewcock-scholars/) |  | Dec 15, 2026 |
-| [Hope's Enduring Flame Scholarship](https://pascal.mines.edu/hopes-enduring-flame/) | $10,000 | Dec 15, 2026 |
-| [Starzer Service Scholarship Program](https://pascal.mines.edu/starzer-scholars/) | $10,000 | Dec 15, 2026 |
 | [Phi Theta Kappa Honor Society Scholarship](https://finaid.mines.edu/scholarships/) | $5,000 | May 1, 2027 |
 | [Daniels Fund Scholarship](https://pascal.mines.edu/daniels/) | $5,000–$25,000 | Sep 15, 2027 |
 | [Admissions Merit Scholarships](https://www.mines.edu/financial-aid/types-of-aid/scholarships/maintaining-scholarships/) |  | not listed |

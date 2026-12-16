@@ -28,11 +28,11 @@
       <td align="center"><b>151,331</b><br /><sub>scholarships</sub></td>
       <td align="center"><b>2,258</b><br /><sub>schools</sub></td>
       <td align="center"><b>11,964</b><br /><sub>foundations</sub></td>
-      <td align="center"><b>53,257</b><br /><sub>open right now</sub></td>
+      <td align="center"><b>52,871</b><br /><sub>open right now</sub></td>
     </tr>
   </table>
 
-  <sub>Listings updated Dec 15, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
+  <sub>Listings updated Dec 16, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
 </div>
 
 ## Contents
@@ -69,13 +69,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | School | Amount | Deadline |
 | --- | --- | --- | --- |
-| [John B. Ervin Scholars Program](https://admissions.washu.edu/john-b-ervin-scholars-program/) | [Washington University in St Louis](directory/MO/washington-university-in-st-louis-179867.md) | $2,500 | Dec 16, 2026 |
-| [Danforth Scholars Program](https://admissions.washu.edu/danforth-scholars-program/) | [Washington University in St Louis](directory/MO/washington-university-in-st-louis-179867.md) | $2,500 | Dec 16, 2026 |
-| [Ramona W. Cannon Award for Graduate Student Teaching](https://humanities.utah.edu/students/grad-scholarships.php) | [University of Utah](directory/UT/university-of-utah-230764.md) | $1,500 | Dec 16, 2026 |
-| [Steffensen Cannon Scholarship](https://gradschool.utah.edu/funding/fellowships-scholarships-awards/grad-school-administered/steffensen-cannon/how-to-apply.php) | [University of Utah](directory/UT/university-of-utah-230764.md) | $28,500 | Dec 16, 2026 |
-| [Ronald E. McNair Post-Baccalaureate Achievement Program (McNair Scholars Program) Student Application](https://uwm.academicworks.com/opportunities/25430) | [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) | $2,800 | Dec 16, 2026 |
-| [Marriner S. Eccles Graduate Fellowship in Political Economy](https://gradschool.utah.edu/funding/fellowships-scholarships-awards/grad-school-administered/marriner-eccles.php) | [University of Utah](directory/UT/university-of-utah-230764.md) | $12,000 | Dec 16, 2026 |
-| [Children of Injured Workers Scholarship](https://financialaid.uoregon.edu/scholarship-bulletin-board) | [University of Oregon](directory/OR/university-of-oregon-209551.md) | $1,000 | Dec 16, 2026 |
 | [Indiafest Scholarship](https://easternflorida.academicworks.com/opportunities/14222) | [Eastern Florida State College](directory/FL/eastern-florida-state-college-132693.md) | $1,000 | Dec 18, 2026 |
 | [Graduate Student Travel Award (GSTA) Post Travel Application - Part B](https://uwm.academicworks.com/opportunities/24649) | [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) |  | Dec 18, 2026 |
 | [McDonnell-Douglas Scholarship](https://easternflorida.academicworks.com/opportunities/14332) | [Eastern Florida State College](directory/FL/eastern-florida-state-college-132693.md) |  | Dec 18, 2026 |
@@ -111,6 +104,7 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Renewed Horizons Scholarship](https://www.zidelawgroup.com/scholarship) | [Midland College](directory/TX/midland-college-226806.md) | $1,000 | Dec 21, 2026 |
 | [Matthew Scarpati Scholarship Fund](https://buffalo.academicworks.com/opportunities/26378) | [University at Buffalo](directory/NY/university-at-buffalo-196088.md) | $3,240 | Dec 21, 2026 |
 | [Hutchison & Foreman Committing to Justice Scholarship](https://www.cuaa.edu/admissions/financial-aid/scholarships-grants.html) | [Concordia University Ann Arbor](directory/MI/concordia-university-ann-arbor-169363.md) |  | Dec 21, 2026 |
+| [Harry S. Truman Scholarship](https://uwm.academicworks.com/opportunities/24196) | [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) | $30,000 | Dec 21, 2026 |
 | [ACES Student Scholarships](https://aces.illinois.edu/student-opportunities/financial-aid-scholarships) | [University of Illinois Urbana-Champaign](directory/IL/university-of-illinois-urbana-champaign-145637.md) |  | Dec 22, 2026 |
 | [Sherry Wagner-Henry Scholarship in the Creative Arts and Entrepreneurship](https://wisc.academicworks.com/opportunities/109124) | [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | $100–$1,000 | Dec 22, 2026 |
 | [The Lyceum Scholars Program](https://www.clemson.edu/centers-institutes/capitalism/lyceum/scholars.html) | [Clemson University](directory/SC/clemson-university-217882.md) | $60,000 | Dec 22, 2026 |
@@ -139,6 +133,7 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [The Warsof Family Scholarship](https://evms.academicworks.com/opportunities/2635) | [Eastern Virginia Medical School](directory/VA/eastern-virginia-medical-school-231970.md) | $2,400 | Dec 31, 2026 |
 | [Virginia Oncology Associates Scholarship](https://evms.academicworks.com/opportunities/2646) | [Eastern Virginia Medical School](directory/VA/eastern-virginia-medical-school-231970.md) | $6,400 | Dec 31, 2026 |
 | [Frank Poole Memorial Cybersecurity Scholarship](https://csmd.academicworks.com/opportunities/7630) | [College of Southern Maryland](directory/MD/college-of-southern-maryland-162122.md) | $666 | Dec 31, 2026 |
+| [Military Spouse Scholarship](https://financialaid.uoregon.edu/scholarship-bulletin-board) | [University of Oregon](directory/OR/university-of-oregon-209551.md) | $1,000 | Dec 31, 2026 |
 | [SFS Cybercorps + AI](https://umbc.academicworks.com/opportunities/8229) | [University of Maryland-Baltimore County](directory/MD/university-of-maryland-baltimore-county-163268.md) | $27,000–$37,000 | Dec 31, 2026 |
 | [Tri-County (MD) Alumnae Chapter of Delta Sigma Theta Sorority Inc. Scholarship](https://csmd.academicworks.com/opportunities/7450) | [College of Southern Maryland](directory/MD/college-of-southern-maryland-162122.md) | $500 | Dec 31, 2026 |
 | [Supplemental Awards](https://www.wku.edu/financialaid/scholarships/awards/supplemental.php) | [Western Kentucky University](directory/KY/western-kentucky-university-157951.md) | $1,500 | Dec 31, 2026 |
@@ -169,6 +164,11 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Dr. Robert and Elaine Martin Study Abroad Travel Scholarship](https://westfield.academicworks.com/opportunities/3210) | [Westfield State University](directory/MA/westfield-state-university-168263.md) |  | Dec 31, 2026 |
 | [CSA Scholarship](https://tompkinscortland.academicworks.com/opportunities/631) | [Tompkins Cortland Community College](directory/NY/tompkins-cortland-community-college-196565.md) | $50–$150 | Dec 31, 2026 |
 | [The Virginia Tech Tribal Match Scholarship](https://vt.academicworks.com/opportunities/60463) | [Virginia Polytechnic Institute and State University](directory/VA/virginia-polytechnic-institute-and-state-university-233921.md) | $2,500 | Dec 31, 2026 |
+| [Joan Durham King Travel Abroad Scholarship](https://towson.academicworks.com/opportunities/9717) | [Towson University](directory/MD/towson-university-164076.md) |  | Dec 31, 2026 |
+| [Alvin College CEWD Health Programs](https://alvincollege.academicworks.com/opportunities/2797) | [Alvin Community College](directory/TX/alvin-community-college-222567.md) |  | Dec 31, 2026 |
+| [Mentored Scholars Program (MSP) Education](https://ku.academicworks.com/opportunities/49064) | [University of Kansas](directory/KS/university-of-kansas-155317.md) | $1,000–$2,000 | Dec 31, 2026 |
+| [Fostering the Future Scholarship](https://fiu.academicworks.com/opportunities/21843) | [Florida International University](directory/FL/florida-international-university-133951.md) |  | Dec 31, 2026 |
+| [Baptist Leadership Award](https://www.campbellsville.edu/admission-and-aid/scholarships-and-grants/index.html) | [Campbellsville University](directory/KY/campbellsville-university-156365.md) | $1,500 | Dec 31, 2026 |
 
 </details>
 
@@ -177,16 +177,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Truman Scholarship](https://scholarships.berkeley.edu/truman/) | Truman Foundation | $30,000 | Dec 16, 2026 |
-| [ARIEF Scholarship](https://personalizationpros.org/the-foundation/scholarship-program/) | Awards and Recognition Industry Education Foundation |  | Dec 16, 2026 |
-| [Wellroot Family Services Scholarship Program](https://learnmore.scholarsapply.org/wellrootscholarship/) | Wellroot | $3,000 | Dec 16, 2026 |
-| [Flight Training Scholarships](https://www.eaa.org/eaa/learn-to-fly/scholarships/eaa-flight-training-scholarships) | Experimental Aircraft Association (EAA) |  | Dec 16, 2026 |
-| [Post-Secondary Scholarships](https://www.eaa.org/eaa/learn-to-fly/scholarships/post-secondary-scholarships) | Experimental Aircraft Association (EAA) |  | Dec 16, 2026 |
-| [Children of Injured Workers Scholarship](https://www.miracosta.edu/student-services/financial-aid/types-of-aid/scholarships/outside-scholarship-resources.html) | Miracosta College Foundation | $1,000 | Dec 16, 2026 |
-| The Christina and John Anagnos Educational Foundation | The Christina and John Anagnos Educational Foundation |  | Dec 16, 2026 |
-| [Muriel T. Yang Surgical Education Award](https://wtsnet.org/trainee-resources/scholarships/yang-scholarship/) | Women in Thoracic Surgery | $4,000 | Dec 16, 2026 |
-| [ARIEF Scholarship Program](https://personalizationpros.org/the-foundation/scholarship-program/) | Awards and Recognition Industry Education Foundation |  | Dec 16, 2026 |
-| [Children of Injured Workers Scholarship](https://www.hoggattlaw.com/children-of-injured-workers-scholarship) | Hoggatt Injury Law | $1,000 | Dec 16, 2026 |
 | [Equitable Excellence Scholarship](https://www.bartlesvillescholars.org/scholarship-lookup) | Young Scholars of Bartlesville Inc | $2,500–$5,000 | Dec 17, 2026 |
 | [Yoseloff Scholarship-SABR Analytics Conference](https://sabr.org/scholarships) | Society for American Baseball Research Inc |  | Dec 18, 2026 |
 | [GFOA Scholarships](https://www.gfoa.org/gfoa-scholarships) | Government Finance Officers Association (GFOA) | $5,000–$30,000 | Dec 18, 2026 |
@@ -217,6 +207,16 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Value CPR Foundation Scholarship](https://www.valuecpr.com/value-cpr-scholarship-program/) | Value CPR Foundation | $1,500 | Dec 27, 2026 |
 | [Dreams Without Borders Scholarship](https://www.immigrationabogado.com/scholarship) | Immigration Legal Advisors | $1,000 | Dec 28, 2026 |
 | [Lawyers of Tomorrow Scholarship](https://www.diquattrolawoffices.com/scholarship) | The Law Offices of James F. DiQuattro | $1,000 | Dec 28, 2026 |
+| [EK Insurance Scholarship](https://ekinsurance.com/scholarship.html) | EK Insurance, LLC | $500 | Dec 30, 2026 |
+| [Elite Lawyer Scholarship](https://www.elitelawyer.com/elite-lawyer-scholarship) | Elite Lawyer | $1,000 | Dec 30, 2026 |
+| [Arthur M. & Berdena King Eagle Scout Scholarship](https://www.hernandoeducationfoundation.com/scholarships) | Hernando County Education Direct Support Organization Inc | $10,000 | Dec 30, 2026 |
+| [Blakemore Fellowships](https://www.blakemorefoundation.org/fellowships) | Blakemore Foundation |  | Dec 30, 2026 |
+| [Journalism Education Foundation of New England Scholarship](https://www.nenpa.com/students/scholarships/) | New England Newspaper and Press Association | $2,000 | Dec 30, 2026 |
+| [Dr. Juan Andrade Scholarship for Young Hispanic Leaders](https://www.ushli.org/dr-juan-andrade-jr-scholarship-for-young-hispanic-leaders/) | United States Hispanic Leadership Institute (USHLI) | $1,000 | Dec 30, 2026 |
+| [Financial Education PSA Scholarship](https://www.highriselegalfunding.com/financial-education-psa-scholarship/) | High Rise Financial | $1,500 | Dec 30, 2026 |
+| [Fort Worth Stock Show and Rodeo Equine IQ Contest](https://www.fwssr.com/p/competitions--contests/equineiqcontest) | Fort Worth Stock Show and Rodeo | $40,000 | Dec 30, 2026 |
+| [Locklizard Information Security Scholarship](https://www.locklizard.com/scholarship-overview/) | Locklizard | $750 | Dec 30, 2026 |
+| [Fort Worth Stock Show and Rodeo Equine Public Speaking Challenge](https://www.fwssr.com/p/competitions--contests/equine-public-speaking-challenge) | Fort Worth Stock Show and Rodeo | $20,000 | Dec 30, 2026 |
 
 [All 32,984 open to any school →](directory/any-school.md)
 
@@ -230,11 +230,11 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [The University of Alabama](directory/AL/university-of-alabama-100751.md) | AL | 2,451 |
 | [Colorado State University-Fort Collins](directory/CO/colorado-state-university-fort-collins-126818.md) | CO | 1,818 |
 | [North Dakota State University-Main Campus](directory/ND/north-dakota-state-university-main-campus-200332.md) | ND | 1,500 |
-| [University of North Dakota](directory/ND/university-of-north-dakota-200280.md) | ND | 1,385 |
+| [University of North Dakota](directory/ND/university-of-north-dakota-200280.md) | ND | 1,384 |
 | [Western Kentucky University](directory/KY/western-kentucky-university-157951.md) | KY | 1,258 |
-| [Montana State University](directory/MT/montana-state-university-180461.md) | MT | 1,227 |
+| [Montana State University](directory/MT/montana-state-university-180461.md) | MT | 1,226 |
 | [East Carolina University](directory/NC/east-carolina-university-198464.md) | NC | 1,165 |
-| [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) | WI | 1,049 |
+| [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) | WI | 1,048 |
 | [Southern Illinois University-Carbondale](directory/IL/southern-illinois-university-carbondale-149222.md) | IL | 997 |
 | [University of Missouri-Kansas City](directory/MO/university-of-missouri-kansas-city-178402.md) | MO | 910 |
 | [Calvin University](directory/MI/calvin-university-169080.md) | MI | 885 |
@@ -260,10 +260,10 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Radford University](directory/VA/radford-university-233277.md) | VA | 453 |
 | [Montgomery College](directory/MD/montgomery-college-163426.md) | MD | 450 |
 | [Frostburg State University](directory/MD/frostburg-state-university-162584.md) | MD | 419 |
-| [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | WI | 412 |
 | [State University of New York at Cortland](directory/NY/state-university-of-new-york-at-cortland-196149.md) | NY | 411 |
 | [Minot State University](directory/ND/minot-state-university-200253.md) | ND | 402 |
 | [Lander University](directory/SC/lander-university-218229.md) | SC | 397 |
+| [University of Wisconsin-Madison](directory/WI/university-of-wisconsin-madison-240444.md) | WI | 396 |
 | [University of Wisconsin-River Falls](directory/WI/university-of-wisconsin-river-falls-240471.md) | WI | 383 |
 | [Cape Fear Community College](directory/NC/cape-fear-community-college-198154.md) | NC | 382 |
 | [Colorado Mesa University](directory/CO/colorado-mesa-university-127556.md) | CO | 378 |
@@ -280,7 +280,7 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Bemidji State University](directory/MN/bemidji-state-university-173124.md) | MN | 317 |
 | [Northern Illinois University](directory/IL/northern-illinois-university-147703.md) | IL | 309 |
 | [North Carolina Central University](directory/NC/north-carolina-central-university-199157.md) | NC | 274 |
-| [Montana State University Billings](directory/MT/montana-state-university-billings-180179.md) | MT | 266 |
+| [Montana State University Billings](directory/MT/montana-state-university-billings-180179.md) | MT | 265 |
 | [Southeastern Oklahoma State University](directory/OK/southeastern-oklahoma-state-university-207847.md) | OK | 262 |
 | [SUNY College of Technology at Canton](directory/NY/suny-college-of-technology-at-canton-196015.md) | NY | 259 |
 | [Salisbury University](directory/MD/salisbury-university-163851.md) | MD | 238 |

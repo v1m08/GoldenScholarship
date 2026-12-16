@@ -1,12 +1,11 @@
 # James Madison University scholarships
 
-Harrisonburg, VA · 21 open · 659 with no date listed · 7 closed (not shown)
+Harrisonburg, VA · 20 open · 659 with no date listed · 8 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/james-madison-university-232423)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Hart School of Hospitality, Sport and Recreation Management Marrin and Pippert Scholarship Endowment for Study Abroad & Experiential Learning](https://jmu.academicworks.com/opportunities/17233) |  | Dec 15, 2026 |
 | [Kathleen G. Arthur Scholarship Endowment for International Study in Art History in Florence, Italy](https://jmu.academicworks.com/opportunities/16449) |  | Dec 29, 2026 |
 | [Second Century Scholarship](https://jmu.academicworks.com/opportunities/18651) |  | Jan 1, 2027 |
 | [Unpaid Internship Scholarship Spring Semester - PIV Funded](https://jmu.academicworks.com/opportunities/19551) |  | Jan 15, 2027 |

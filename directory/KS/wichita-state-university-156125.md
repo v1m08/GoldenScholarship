@@ -1,12 +1,11 @@
 # Wichita State University scholarships
 
-Wichita, KS · 16 open · 19 with no date listed · 2 closed (not shown)
+Wichita, KS · 15 open · 19 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/wichita-state-university-156125)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Lenora McGregor Academic Scholarship](https://www.wichita.edu/admissions/undergraduate/scholarship-competitions/mcgregor.php) |  | Dec 15, 2026 |
 | [Dorothy and Bill Cohen Honors College Scholarship](https://www.wichita.edu/academics/honors_college/Cohen_Honors_Scholarships/HonorsScholarships.php) |  | Mar 1, 2027 |
 | [National Merit Scholarship](https://www.wichita.edu/administration/financial_aid/scholarships/merit/National_merit.php) |  | Mar 1, 2027 |
 | [WSU National Merit Scholarship - WSU](https://www.wichita.edu/administration/financial_aid/scholarships/merit/National_merit.php) | $50,000 | Mar 1, 2027 |

@@ -1,12 +1,11 @@
 # Barry University scholarships
 
-Miami, FL · 2 open · 17 with no date listed · 0 closed (not shown)
+Miami, FL · 1 open · 17 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/barry-university-132471)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Barry Stamps Scholars Program](https://www.barry.edu/en/stamps-scholars-program/) | $20,500 | Dec 15, 2026 |
 | [Greene Scholarship](https://www.barry.edu/en/financial-aid/undergraduate/greene-scholarship/) |  | Apr 1, 2027 |
 | [Alumni Legacy Grant](https://www.barry.edu/en/financial-aid/undergraduate/barry-funded-scholarships-and-grants/) | $1,000 | not listed |
 | [Barry University Alumni Legacy Grant](https://www.barry.edu/en/financial-aid/undergraduate/barry-funded-scholarships-and-grants/) | $20,500 | not listed |

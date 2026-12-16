@@ -1,12 +1,11 @@
 # University of North Dakota scholarships
 
-Grand Forks, ND · 1,385 open · 68 with no date listed · 6 closed (not shown)
+Grand Forks, ND · 1,384 open · 68 with no date listed · 7 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-north-dakota-200280)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [North American Military Scholarship](https://und.edu/student-life/military/scholarship-opportunities.html) |  | Dec 15, 2026 |
 | [Bill Emerson National Hunger Fellowship](https://und.edu/academics/national-scholarships/public-service-and-leadership.html) |  | Jan 1, 2027 |
 | [Barry M. Goldwater Scholarship and Excellence in Education Program](https://und.edu/academics/national-scholarships/research.html) | $7,500 | Feb 1, 2027 |
 | [Receive Up to $14,000 in Freshman Scholarships](https://und.edu/one-stop/financial-aid/scholarships.html) |  | Feb 1, 2027 |

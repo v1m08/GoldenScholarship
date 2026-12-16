@@ -1,12 +1,11 @@
 # Alma College scholarships
 
-Alma, MI · 2 open · 6 with no date listed · 1 closed (not shown)
+Alma, MI · 1 open · 6 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/alma-college-168591)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Alma Scholarship](https://www.alma.edu/financial-aid/scholarships/) | $28,000 | Dec 15, 2026 |
 | [Distinguished Vocal Scholarships](https://www.alma.edu/academics/programs/music/scholarships/) | $2,000 | May 1, 2027 |
 | [Base Scholarship](https://www.alma.edu/financial-aid/scholarships/) | $1,500 | not listed |
 | [Distinguished Performance Scholarships](https://www.alma.edu/academics/programs/music/scholarships/) |  | not listed |

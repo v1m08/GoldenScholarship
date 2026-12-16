@@ -1,12 +1,11 @@
 # Corban University scholarships
 
-Salem, OR · 5 open · 11 with no date listed · 0 closed (not shown)
+Salem, OR · 4 open · 11 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/corban-university-210331)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Presidential Scholarship](https://www.corban.edu/scholarships/presidential-scholarship/) | $1,000 | Dec 15, 2026 |
 | [Church Matching Grant](https://www.corban.edu/scholarships/church-matching-grant/) | $1,000 | Mar 1, 2027 |
 | [Oregon Opportunity Grant](https://www.corban.edu/scholarships/oregon-opportunity-grant/) | $7,800 | Mar 1, 2027 |
 | [Corban Scholarships (choose one)](https://www.corban.edu/scholarships/graduate-online-scholarships/) | $500 | Sep 1, 2027 |

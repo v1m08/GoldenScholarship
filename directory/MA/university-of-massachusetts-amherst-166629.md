@@ -1,13 +1,11 @@
 # University of Massachusetts-Amherst scholarships
 
-Amherst, MA · 176 open · 96 with no date listed · 45 closed (not shown)
+Amherst, MA · 174 open · 96 with no date listed · 47 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-massachusetts-amherst-166629)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [SBS Senior Completion Scholarship](https://umass.academicworks.com/opportunities/27183) |  | Dec 15, 2026 |
-| [Sokol Internship Fund](https://umass.academicworks.com/opportunities/27416) | $500 | Dec 15, 2026 |
 | [Rute Avelar Scholarship](https://umass.academicworks.com/opportunities/26974) |  | Jan 15, 2027 |
 | [Bay State Fellowship Program](https://www.cics.umass.edu/academics/scholarships-and-fellowships/bay-state-scholarship-program) |  | Feb 15, 2027 |
 | [Bay State Scholarship Program](https://www.cics.umass.edu/academics/scholarships-and-fellowships/bay-state-scholarship-program) |  | Feb 15, 2027 |

@@ -1,13 +1,11 @@
 # Northern State University scholarships
 
-Aberdeen, SD · 9 open · 39 with no date listed · 1 closed (not shown)
+Aberdeen, SD · 7 open · 39 with no date listed · 3 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/northern-state-university-219259)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [SD Critical Teaching Needs Scholarship](https://northern.edu/academics/school-education/scholarships) |  | Dec 15, 2026 |
-| [Wolfpact unleashed scholarship](https://northern.edu/financial-aid/scholarships/freshmen) | $16,000 | Dec 15, 2026 |
 | [Music Scholarships](https://northern.edu/music-scholarships) | $500 | Jan 29, 2027 |
 | [Hollings Scholarship](https://northern.edu/academics/honors-program/scholarships) | $8,000 | Jan 31, 2027 |
 | [Arts and Sciences Scholarships](https://northern.edu/academics/college-of-arts-and-sciences/scholarships) | $2,500 | Mar 31, 2027 |

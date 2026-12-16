@@ -1,12 +1,11 @@
 # McDaniel College scholarships
 
-Westminster, MD · 2 open · 11 with no date listed · 0 closed (not shown)
+Westminster, MD · 1 open · 11 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/mcdaniel-college-164270)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [To be eligible for the Green Terror Marching Band Scholarship, a student must:](https://www.mcdaniel.edu/admissions-cost/cost-financial-aid/types-financial-aid/mcdaniel-scholarships/green-terror-marching) |  | Dec 15, 2026 |
 | [Tuition Benefit Scholarships](https://www.mcdaniel.edu/admissions-cost/cost-financial-aid/types-financial-aid/mcdaniel-scholarships/tuition-benefit) |  | Mar 1, 2027 |
 | [Educator Legacy Scholarship](https://www.mcdaniel.edu/admissions-cost/cost-financial-aid/types-financial-aid/transfer-student-scholarships) |  | not listed |
 | [Green Terror Impact Scholarship](https://www.mcdaniel.edu/admissions-cost/cost-financial-aid/types-financial-aid/mcdaniel-scholarships) | $40,000 | not listed |

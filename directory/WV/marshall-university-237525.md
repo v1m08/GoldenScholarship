@@ -1,12 +1,11 @@
 # Marshall University scholarships
 
-Huntington, WV · 2 open · 5 with no date listed · 0 closed (not shown)
+Huntington, WV · 1 open · 5 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/marshall-university-237525)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Society of Yeager Scholars](https://www.marshall.edu/yeager/) |  | Dec 15, 2026 |
 | [Gamma Eta Scholarship Award](https://alphachisigma.org/awards-scholarships/) |  | Apr 1, 2027 |
 | [Alumni Legacy Tuition Reduction Scholarship](https://www.marshall.edu/sfa/scholarships/) |  | not listed |
 | [Alumni Legacy Tuition Reduction Scholarship for Metro Students](https://www.marshall.edu/sfa/types-of-aid/merit-based-scholarships/) |  | not listed |

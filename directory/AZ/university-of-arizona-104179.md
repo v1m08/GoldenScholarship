@@ -1,12 +1,11 @@
 # University of Arizona scholarships
 
-Tucson, AZ · 7 open · 18 with no date listed · 1 closed (not shown)
+Tucson, AZ · 6 open · 18 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-arizona-104179)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Medical/Health Sciences Library School Scholarships](https://infosci.arizona.edu/admissions/scholarships) | $1,500 | Dec 15, 2026 |
 | [Arizona Native Scholars Grant - University of Arizona](https://financialaid.arizona.edu/types-of-aid/undergraduate-grants/arizona-native-scholars) | $11,000 | Jan 20, 2027 |
 | [Josephine and Benjamin Webber Trust Scholarship](https://cals.arizona.edu/webbertrusts) |  | Mar 1, 2027 |
 | [Baird Scholarship](https://frankehonors.arizona.edu/baird-scholarship) | $12,500 | May 1, 2027 |

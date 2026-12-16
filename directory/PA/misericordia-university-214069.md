@@ -1,12 +1,11 @@
 # Misericordia University scholarships
 
-Dallas, PA · 3 open · 4 with no date listed · 0 closed (not shown)
+Dallas, PA · 2 open · 4 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/misericordia-university-214069)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Sr. Mary Glennon '62 Scholarships](https://www.misericordia.edu/financial-aid/scholarship/sr-mary-glennon-scholarships) |  | Dec 15, 2026 |
 | [Pennsylvania State Grant (PA State Grant)](https://www.misericordia.edu/financial-aid/full-time-undergraduate-financial-aid) |  | May 1, 2027 |
 | [Traditional Full-time Institutional Scholarships](https://www.misericordia.edu/financial-aid/full-time-undergraduate-financial-aid) | $1,000 | May 1, 2027 |
 | [Charlotte W. Newcombe Foundation Scholarship](https://www.misericordia.edu/financial-aid/full-time-undergraduate-financial-aid) | $5,000 | not listed |

@@ -1,12 +1,11 @@
 # Montana State University scholarships
 
-Bozeman, MT · 1,227 open · 33 with no date listed · 34 closed (not shown)
+Bozeman, MT · 1,226 open · 33 with no date listed · 35 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/montana-state-university-180461)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Edna Berg Scholarship](https://montana.academicworks.com/opportunities/27207) |  | Dec 15, 2026 |
 | [Western Undergraduate Exchange (WUE)](https://montana.academicworks.com/opportunities/30740) |  | Jan 7, 2027 |
 | [Jabs Scholarships](https://www.montana.edu/business/scholarships/) |  | Jan 31, 2027 |
 | [1st Year Teaching Learning Community Fellowship](https://montana.academicworks.com/opportunities/31193) | $5,000 | Feb 1, 2027 |

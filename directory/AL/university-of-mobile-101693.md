@@ -1,12 +1,11 @@
 # University of Mobile scholarships
 
-Mobile, AL · 1 open · 98 with no date listed · 0 closed (not shown)
+Mobile, AL · 0 open · 98 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-mobile-101693)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| Merrill I & Grace Hanks Charitable Trust |  | Dec 15, 2026 |
 | [Alma Lewis Ministerial Scholarship](https://catalog.umobile.edu/content.php?catoid=10&navoid=734#Funded_and_Endowed_Scholarships) | $1,000 | not listed |
 | [Anderson / Graves Scholarship](https://catalog.umobile.edu/content.php?catoid=10&navoid=734#Funded_and_Endowed_Scholarships) | $1,000 | not listed |
 | [Ann Street Baptist Memorial Scholarship](https://catalog.umobile.edu/content.php?catoid=10&navoid=734#Funded_and_Endowed_Scholarships) | $1,000 | not listed |

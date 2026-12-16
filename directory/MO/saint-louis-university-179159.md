@@ -1,13 +1,11 @@
 # Saint Louis University scholarships
 
-Saint Louis, MO · 12 open · 29 with no date listed · 20 closed (not shown)
+Saint Louis, MO · 10 open · 29 with no date listed · 22 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/saint-louis-university-179159)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Amy King Scholarship](https://slu.academicworks.com/opportunities/23093) | $300 | Dec 15, 2026 |
-| [Robert Tieken and Cristina Acosta Madrid Study Abroad Scholarship](https://slu.academicworks.com/opportunities/23131) | $300 | Dec 15, 2026 |
 | [The Linda Vogt Cultural Exploration Scholarship](https://slu.academicworks.com/opportunities/23289) | $800 | Jan 24, 2027 |
 | [Access Academies Scholarship](https://www.slu.edu/financial-aid/types-of-aid/scholarships.php) |  | Feb 1, 2027 |
 | [Boys Hope Girls Hope Scholarship](https://www.slu.edu/financial-aid/types-of-aid/scholarships.php) |  | Feb 1, 2027 |

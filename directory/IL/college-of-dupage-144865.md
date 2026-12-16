@@ -1,14 +1,11 @@
 # College of DuPage scholarships
 
-Glen Ellyn, IL · 12 open · 4 with no date listed · 199 closed (not shown)
+Glen Ellyn, IL · 9 open · 4 with no date listed · 202 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/college-of-dupage-144865)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Book Scholarship](https://cod.academicworks.com/opportunities/7347) | $1,000 | Dec 15, 2026 |
-| [The Theatre Program Endowed Scholarship Fund](https://cod.academicworks.com/opportunities/7325) | $1,000 | Dec 15, 2026 |
-| [The Yarka Vendrinska Photojournalism Memorial Scholarship](https://cod.academicworks.com/opportunities/7310) | $3,000 | Dec 15, 2026 |
 | [TKDA/Cedar Street Architects](https://cod.academicworks.com/opportunities/7294) | $1,000 | Dec 20, 2026 |
 | [USDA/NIFA COD Forward](https://cod.academicworks.com/opportunities/7193) |  | Jan 12, 2027 |
 | [CRSS Success Grant (Certified Recovery Support Specialist)](https://cod.academicworks.com/opportunities/7305) |  | Jan 25, 2027 |

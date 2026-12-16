@@ -1,16 +1,11 @@
 # University of Oklahoma-Norman Campus scholarships
 
-Norman, OK · 13 open · 66 with no date listed · 2 closed (not shown)
+Norman, OK · 8 open · 66 with no date listed · 7 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-oklahoma-norman-campus-207500)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [First Year Engineering Scholarship - University of Oklahoma](https://www.ou.edu/coe/academics/scholarships) |  | Dec 15, 2026 |
-| [National Merit Semifinalist Scholarship](https://www.ou.edu/admissions/honors/scholarships/national-merit-semifinalist-scholarship) | $16,000–$70,000 | Dec 15, 2026 |
-| [Non-resident Scholarship](https://www.ou.edu/admissions/honors/scholarships/national-merit-finalist-scholarship/non-resident) | $5,532 | Dec 15, 2026 |
-| [OU General Scholarships](https://www.ou.edu/admissions/affordability/scholarships) | $70,000 | Dec 15, 2026 |
-| [Resident Scholarship](https://www.ou.edu/admissions/honors/scholarships/national-merit-finalist-scholarship/resident) | $24,000 | Dec 15, 2026 |
 | [George Gibson Scholarship](https://www.ou.edu/coe/ise/resources/scholarships) | $1,000 | Feb 1, 2027 |
 | [ISE Faculty/Staff Scholarship](https://www.ou.edu/coe/ise/resources/scholarships) |  | Feb 1, 2027 |
 | [William H. Barkow Scholarship](https://www.ou.edu/coe/cs/resources/scholarships) |  | Feb 1, 2027 |

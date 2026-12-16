@@ -1,13 +1,11 @@
 # University at Buffalo scholarships
 
-Buffalo, NY · 144 open · 11 with no date listed · 879 closed (not shown)
+Buffalo, NY · 142 open · 11 with no date listed · 881 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-at-buffalo-196088)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Dr. Helen Lees Biomedical Sciences Award for Veterans](https://buffalo.academicworks.com/opportunities/25788) |  | Dec 15, 2026 |
-| [You Belong Scholars Program](https://buffalo.academicworks.com/opportunities/25868) | $500–$2,000 | Dec 15, 2026 |
 | [Evelyn Rumsey Lord Travel Award - Part 1](https://buffalo.academicworks.com/opportunities/23623) |  | Dec 18, 2026 |
 | [Joseph W. and Kenneth P. Kogut Brothers of New York Mills Economic Development Award](https://buffalo.academicworks.com/opportunities/25359) | $7,340 | Dec 21, 2026 |
 | [Matthew Scarpati Scholarship Fund](https://buffalo.academicworks.com/opportunities/26378) | $3,240 | Dec 21, 2026 |

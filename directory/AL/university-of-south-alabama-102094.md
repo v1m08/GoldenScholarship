@@ -1,12 +1,11 @@
 # University of South Alabama scholarships
 
-Mobile, AL · 10 open · 17 with no date listed · 0 closed (not shown)
+Mobile, AL · 9 open · 17 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-south-alabama-102094)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Honors Book Scholarship](https://www.southalabama.edu/departments/financialaffairs/scholarships/freshscholarships/) | $400 | Dec 15, 2026 |
 | [Jaguar Dream Scholarship](https://www.southalabama.edu/departments/financialaffairs/scholarships/freshscholarships/) |  | Feb 1, 2027 |
 | [Jaguar Dream Scholarship - USA](https://www.southalabama.edu/departments/financialaffairs/scholarships/freshscholarships/) |  | Feb 1, 2027 |
 | [USA Freshman Admission Full-Tuition Scholarship](https://www.southalabama.edu/departments/financialaffairs/scholarships/freshscholarships/) | $2,500 | Feb 15, 2027 |

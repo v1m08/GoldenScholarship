@@ -1,13 +1,11 @@
 # The University of Tennessee-Knoxville scholarships
 
-Knoxville, TN · 17 open · 54 with no date listed · 0 closed (not shown)
+Knoxville, TN · 15 open · 54 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-tennessee-knoxville-221759)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Provost Scholarship](https://onestop.utk.edu/scholarships-financial-aid/scholarships/provost-scholarship/) | $2,000 | Dec 15, 2026 |
-| [UT Provost Scholarship](https://onestop.utk.edu/scholarships-financial-aid/scholarships/provost-scholarship/) | $2,000 | Dec 15, 2026 |
 | [Flagship Scholarship](https://onestop.utk.edu/scholarships-financial-aid/scholarships/tri-star-scholarships/) |  | Jan 5, 2027 |
 | [In-State Volunteer Scholarship](https://onestop.utk.edu/scholarships-financial-aid/scholarships/in-state-volunteer-scholarship/) | $9,000 | Jan 5, 2027 |
 | [Next Chapter AwardS](https://onestop.utk.edu/scholarships-financial-aid/scholarships/next-chapter-scholarship-next-chapter-scholar-of-the-year-award/) | $1,500 | Jan 5, 2027 |

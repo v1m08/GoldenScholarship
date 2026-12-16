@@ -1,12 +1,11 @@
 # Pennsylvania State University-Main Campus scholarships
 
-University Park, PA · 22 open · 306 with no date listed · 5 closed (not shown)
+University Park, PA · 21 open · 306 with no date listed · 6 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/pennsylvania-state-university-main-campus-214777)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [North American Van Lines Military Scholarship](https://equity.psu.edu/offices/veterans-programs/scholarships) | $1,000 | Dec 15, 2026 |
 | [Veterans Programs Scholarships](https://equity.psu.edu/offices/veterans-programs/scholarships) | $5,000 | Jan 15, 2027 |
 | [AAPG Military Veterans Scholarship Program](https://equity.psu.edu/offices/veterans-programs/scholarships) | $5,000 | Feb 1, 2027 |
 | [Clarence A. Smith and Eugenie Baumann Smith Endowed Scholarship](https://behrend.psu.edu/school-of-humanities-social-sciences/academic-programs/creative-writing/scholarships/clarence-a-and-eugenie-baumann-smith-scholarship-in-fiction) | $500 | Mar 1, 2027 |

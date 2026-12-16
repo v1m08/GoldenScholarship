@@ -1,12 +1,11 @@
 # Thomas College scholarships
 
-Waterville, ME · 1 open · 41 with no date listed · 0 closed (not shown)
+Waterville, ME · 0 open · 41 with no date listed · 1 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/thomas-college-161563)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Achieve a Promising Future with a Full Tuition Scholarship to Thomas College](https://www.thomas.edu/admissions-aid/financial-aid/scholarships/thomas-college-excellence-in-education-scholarship/) |  | Dec 15, 2026 |
 | [Agnes Lindsay Scholarship](https://www.thomas.edu/admissions-aid/financial-aid/scholarships/) | $500–$1,000 | not listed |
 | [Alpha Gamma Delta Endowed Scholarship Fund](https://www.thomas.edu/admissions-aid/financial-aid/scholarships/) |  | not listed |
 | [Alumni Scholarship](https://www.thomas.edu/admissions-aid/financial-aid/scholarships/) |  | not listed |

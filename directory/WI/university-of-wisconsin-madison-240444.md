@@ -1,27 +1,11 @@
 # University of Wisconsin-Madison scholarships
 
-Madison, WI · 412 open · 67 with no date listed · 518 closed (not shown)
+Madison, WI · 396 open · 67 with no date listed · 534 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-wisconsin-madison-240444)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [1903 Dissertation/Project/Thesis Fellowship](https://wisc.academicworks.com/opportunities/114228) |  | Dec 15, 2026 |
-| [Civil Society & Community Research Conference Travel/Professional Development Support Scholarship (CSCR)](https://wisc.academicworks.com/opportunities/114236) | $1,000 | Dec 15, 2026 |
-| [Cochran Fund (Design Studies - Textiles & Clothing)](https://wisc.academicworks.com/opportunities/114461) |  | Dec 15, 2026 |
-| [Conference Travel Scholarship](https://wisc.academicworks.com/opportunities/114167) | $1,000–$1,500 | Dec 15, 2026 |
-| [Dean's Emergency Assistance Fund](https://wisc.academicworks.com/opportunities/114215) | $500 | Dec 15, 2026 |
-| [Excellence in Data Science](https://wisc.academicworks.com/opportunities/114673) | $1,000 | Dec 15, 2026 |
-| [Frances J. Minch Scholarship Fund (Conference Travel)](https://wisc.academicworks.com/opportunities/114452) |  | Dec 15, 2026 |
-| [Graduate Assistance in Areas of National Need (GAANN) Fellowship - Incoming Students](https://wisc.academicworks.com/opportunities/107617) |  | Dec 15, 2026 |
-| [Graduate Student Research Mentoring Scholarship](https://wisc.academicworks.com/opportunities/114217) | $1,500 | Dec 15, 2026 |
-| [Graduate Student Scholarships for Research, Outreach, and Training on Cooperatives](https://wisc.academicworks.com/opportunities/114226) | $1,000–$4,000 | Dec 15, 2026 |
-| [Human Development & Family Studies Graduate Program Scholarship (HDFS)](https://wisc.academicworks.com/opportunities/114264) |  | Dec 15, 2026 |
-| [Kathryn Beach Memorial Scholarship Fund (Conference Travel)](https://wisc.academicworks.com/opportunities/114455) |  | Dec 15, 2026 |
-| [Marian Baldwin Schlicher Memorial Scholarships Fund (Conference Travel)](https://wisc.academicworks.com/opportunities/114458) |  | Dec 15, 2026 |
-| [Mora Himel Lincoln Trust (CBFE)](https://wisc.academicworks.com/opportunities/114248) | $1,150 | Dec 15, 2026 |
-| [PhD/MFA First Conference Travel Scholarship](https://wisc.academicworks.com/opportunities/114186) | $500 | Dec 15, 2026 |
-| [School of Human Ecology Masters Professional Development Scholarship](https://wisc.academicworks.com/opportunities/114268) | $800 | Dec 15, 2026 |
 | [Sherry Wagner-Henry Scholarship in the Creative Arts and Entrepreneurship](https://wisc.academicworks.com/opportunities/109124) | $100–$1,000 | Dec 22, 2026 |
 | [SoHE Career & Leadership Development](https://wisc.academicworks.com/opportunities/106630) | $1,000 | Dec 30, 2026 |
 | [Abdel-Morrey Orthopedic Surgery Award Fund](https://wisc.academicworks.com/opportunities/108414) |  | Jan 4, 2027 |

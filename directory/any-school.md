@@ -1,6 +1,6 @@
 # Open to students at any school
 
-32,984 scholarships from 11,964 foundations and organizations · 6,520 open with a date · 24,211 with no date listed
+32,984 scholarships from 11,964 foundations and organizations · 6,473 open with a date · 24,211 with no date listed
 
 Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F) to search for yours.
 
@@ -10,53 +10,6 @@ Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Logistics Industry Scholarships](https://www.lancfound.org/grant/community-resources-and-scholarships-for-students/) | Lancaster County Community Foundation | $1,000 | Dec 15, 2026 |
-| [James W. McLamore WHOPPER Scholarship](https://burgerking.scholarsapply.org/information.php) | Burger King McLamore Foundation | $60,000 | Dec 15, 2026 |
-| [MdNect Medical Student Scholarship](https://www.mdnect.com/scholarship-information/) | MdNect |  | Dec 15, 2026 |
-| [Golden Key Humanitarian/Service Response Award](https://scholarships.goldenkey.org/scholarship/golden-key-humanitarian-service-response-award/) | Golden Key International Honour Society Inc |  | Dec 15, 2026 |
-| [AgoraPulse Social Media Management Scholarship](https://www.thencshp.org/scholarships-1) | North Carolina Society of Hispanic Professionals Inc | $1,000 | Dec 15, 2026 |
-| [Legacy Scholarship](https://saafdn.org/legacy-scholarship/) | San Antonio Area Foundation | $10,000 | Dec 15, 2026 |
-| Latin American Law Enforcement Association Laley Educational Foundation | Latin American Law Enforcement Association Laley Educational Foundation |  | Dec 15, 2026 |
-| [Jenkins Memorial Scholarship for Teacher Education](https://www.nyspta.org/home/pta-leaders/awards-and-recognitions/jenkins-scholarship) | New York State PTA | $100 | Dec 15, 2026 |
-| [belairdirect Community Service Scholarship](https://scholarships.goldenkey.org/scholarship/johnson-insurance-community-service-scholarship/) | Golden Key International Honour Society Inc |  | Dec 15, 2026 |
-| [Salt Lake Mailing Scholarship](https://saltlakemailing.com/scholarship/) | Salt Lake Mailing and Printing | $1,000 | Dec 15, 2026 |
-| Michael P Rossi Scholarship Fund | Michael P Rossi Scholarship Fund |  | Dec 15, 2026 |
-| [Leadership in Building Safety Fellowship](https://www.iccsafe.org/membership/scholarships/emory-r-rodgers-leadership-in-building-safety-fellowship/) | International Code Council Inc | $20,000 | Dec 15, 2026 |
-| Harold M Skeets Heritage Foundation | Harold M Skeets Heritage Foundation |  | Dec 15, 2026 |
-| Marvin Boyer Memorial Scholarship Fund | Marvin Boyer Memorial Scholarship Fund | $10,000 | Dec 15, 2026 |
-| [Sally Roberts Scholarship Award](https://oagc.com/resources/scholarships/) | Ohio Association for Gifted Children |  | Dec 15, 2026 |
-| [The D Kim Foundation for the History of Science and Technology in East Asia Inc](https://dkimfoundation.org/) | The D Kim Foundation for the History of Science and Technology in East Asia Inc | $2,500–$60,000 | Dec 15, 2026 |
-| [Ohio CattleWomen's Association Scholarship](https://www.ohiocattlewomen.com/our-impact) | Ohio CattleWomen's Assocation | $1,000 | Dec 15, 2026 |
-| [Volunteer Service Scholarship](https://www.farmermorris.com/about/scholarship/) | Farmer & Morris Law, PLLC |  | Dec 15, 2026 |
-| Judith Peale Strattan Memorial CO CNB Wealth & Asset Management | Judith Peale Strattan Memorial CO CNB Wealth & Asset Management |  | Dec 15, 2026 |
-| [General Marketing Education Scholarship](https://sachsmarketinggroup.com/resources/general-marketing-education-scholarship-marketing-education/) | Sachs Marketing Group | $1,000 | Dec 15, 2026 |
-| [Law School Scholarship - Volunteer Service](https://www.farmermorris.com/about/scholarship/volunteer-service-scholarship/) | Farmer & Morris Law PLLC | $2,500 | Dec 15, 2026 |
-| [Avacare Medical Scholarship](https://avacaremedical.com/scholarship) | Avacare Medical | $1,000 | Dec 15, 2026 |
-| [William "Bill" Moffit NCHFMA Scholarship](https://www.hfma.org/chapters/region-4/north-carolina/awards-and-scholarships/) | Healthcare Financial Management Association-North Carolina Chapter | $2,000 | Dec 15, 2026 |
-| [STP/CTPVSS Student Award Procedures](https://www.toxpath.org/student_AwardInfo.asp) | Society of Toxicologic Pathology | $500 | Dec 15, 2026 |
-| [GSNEO Susan Allen Memorial Travel Scholarship](https://www.gsneo.org/en/members/for-girl-scouts/scholarships.html) | Girl Scouts of North East Ohio | $1,000 | Dec 15, 2026 |
-| [Dirk Derrick Car & Truck Accident Injury Scholarship](https://www.derricklawfirm.com/library/scholarship.cfm) | Derrick Law Firm | $1,000 | Dec 15, 2026 |
-| [KEF Scholarships](https://koniageducation.org/find-scholarships/) | Koniag Education Foundation |  | Dec 15, 2026 |
-| [North American Van Lines 2026 Logistics Scholarship Competition](https://www.northamerican.com/scholarship) | North American Van Lines | $3,000 | Dec 15, 2026 |
-| [Minnesota Business Aviation Association Scholarships and Professional Development](https://www.lsc.edu/foundation/scholarship-opportunities/external-scholarship-opportunities/) | Minnesota Business Aviation Association | $2,000 | Dec 15, 2026 |
-| [Raoul Teilhet Scholarships](https://www.cft.org/scholarships) | California Federation of Teachers | $3,000 | Dec 15, 2026 |
-| [CSNO Scholarship](https://csno.memberclicks.net/csno-scholarship) | California School Nurses Organization | $1,000 | Dec 15, 2026 |
-| Mickey Graziani Memorial Inc | Mickey Graziani Memorial Inc |  | Dec 15, 2026 |
-| [First-Generation Student Scholarship](https://www.editorworld.com/scholarship) | Editor World | $500 | Dec 15, 2026 |
-| [Avacare Medical Scholarship](https://www.bartlesvillescholars.org/scholarship-lookup) | Young Scholars of Bartlesville Inc | $1,000 | Dec 15, 2026 |
-| [Details About the Scholarship](https://www.peointernational.org/educational-support/international-peace-scholarship-fund/eligibility-and-application-process/) | PEO Foundation | $12,500 | Dec 15, 2026 |
-| [NHLA Scholarship](https://www.nhlaonline.org/nhla-scholarship) | New Hampshire Landscape Association |  | Dec 15, 2026 |
-| [Golden Key Outstanding Member Award](https://scholarships.goldenkey.org/scholarship/golden-key-outstanding-member-award/) | Golden Key International Honour Society Inc |  | Dec 15, 2026 |
-| [Criminal Defense Student Law School Scholarship](https://www.neymanlaw.com/scholarship.html) | The Law Offices of Stephen Neyman, P.C. | $2,500 | Dec 15, 2026 |
-| [Rubincam Youth Award](https://www.ngsgenealogy.org/competitions/rubincam-youth-award/) | National Genealogical Society | $500 | Dec 15, 2026 |
-| [Lynne Stype Empowerment Grant](https://maslonline.org/award/lynne-stype-empowerment-grant/) | Missouri Association of School Librarians | $1,000 | Dec 15, 2026 |
-| [NorthAmerican.com Military Scholarship Competition](https://www.northamerican.com/military-scholarship) | North American Van Lines, Inc. | $1,000 | Dec 15, 2026 |
-| [Magna Carta College Scholarship](https://www.thefllawfirm.com/whittel-melton-magna-carta-college-scholarship/) | Whittel & Melton | $1,215 | Dec 15, 2026 |
-| [Access Award](https://www.vafweb.org/Access-Award) | The Vernacular Architecture Forum | $300 | Dec 15, 2026 |
-| [Golden Key Professional Development Award](https://scholarships.goldenkey.org/scholarship/golden-key-professional-development-award/) | Golden Key International Honour Society Inc |  | Dec 15, 2026 |
-| [GSNEO Georgianna Bonds and Susan Allen Memorial Travel Scholarships](https://www.gsneo.org/en/members/for-girl-scouts/scholarships.html) | Girl Scouts of North East Ohio | $500 | Dec 15, 2026 |
-| [AATG Summer Study in Germany for High School Students Scholarship](https://www.aatg.org/summer-study-program-scholarships) | The Halle Foundation | $150 | Dec 15, 2026 |
-| [Allied.com Military Scholarship](https://www.allied.com/military-scholarship) | Allied Van Lines | $2,000 | Dec 15, 2026 |
 | [Truman Scholarship](https://scholarships.berkeley.edu/truman/) | Truman Foundation | $30,000 | Dec 16, 2026 |
 | [ARIEF Scholarship](https://personalizationpros.org/the-foundation/scholarship-program/) | Awards and Recognition Industry Education Foundation |  | Dec 16, 2026 |
 | [Wellroot Family Services Scholarship Program](https://learnmore.scholarsapply.org/wellrootscholarship/) | Wellroot | $3,000 | Dec 16, 2026 |

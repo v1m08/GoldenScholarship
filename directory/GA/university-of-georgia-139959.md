@@ -1,15 +1,11 @@
 # University of Georgia scholarships
 
-Athens, GA · 25 open · 52 with no date listed · 1 closed (not shown)
+Athens, GA · 21 open · 52 with no date listed · 5 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-georgia-139959)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Annexstad Family Leaders for Tomorrow Scholarship Program](https://osfa.uga.edu/types-of-aid/undergraduate/scholarships/academic-scholarships-2/) | $5,000 | Dec 15, 2026 |
-| [Combined Financial Need and Merit-Based Scholarships](https://osfa.uga.edu/types-of-aid/undergraduate/scholarships/academic-scholarships-2/) | $4,000 | Dec 15, 2026 |
-| [Georgia Access Scholarship](https://osfa.uga.edu/types-of-aid/undergraduate/scholarships/georgia-access-scholarship/) |  | Dec 15, 2026 |
-| [Georgia Access Scholarship Undergraduate](https://osfa.uga.edu/types-of-aid/undergraduate/scholarships/georgia-access-scholarship/) |  | Dec 15, 2026 |
 | [CURO Honors Scholarship](https://honors.uga.edu/scholarships/prospective-students/curo-honors-scholarship/) | $3,000 | Jan 15, 2027 |
 | [Visit Study Away Scholarships](https://www.fcs.uga.edu/ssac/scholarships-study-away) |  | Jan 29, 2027 |
 | [Best Student Paper Award](https://ecology.uga.edu/academics/graduate-school/graduate-awards-and-scholarships/) | $500 | Mar 1, 2027 |
