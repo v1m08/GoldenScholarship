@@ -28,11 +28,11 @@
       <td align="center"><b>151,331</b><br /><sub>scholarships</sub></td>
       <td align="center"><b>2,258</b><br /><sub>schools</sub></td>
       <td align="center"><b>11,964</b><br /><sub>foundations</sub></td>
-      <td align="center"><b>52,871</b><br /><sub>open right now</sub></td>
+      <td align="center"><b>52,853</b><br /><sub>open right now</sub></td>
     </tr>
   </table>
 
-  <sub>Listings updated Dec 16, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
+  <sub>Listings updated Dec 17, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
 </div>
 
 ## Contents
@@ -177,7 +177,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Equitable Excellence Scholarship](https://www.bartlesvillescholars.org/scholarship-lookup) | Young Scholars of Bartlesville Inc | $2,500–$5,000 | Dec 17, 2026 |
 | [Yoseloff Scholarship-SABR Analytics Conference](https://sabr.org/scholarships) | Society for American Baseball Research Inc |  | Dec 18, 2026 |
 | [GFOA Scholarships](https://www.gfoa.org/gfoa-scholarships) | Government Finance Officers Association (GFOA) | $5,000–$30,000 | Dec 18, 2026 |
 | [HSVMA Compassionate Care Veterinary Student Scholarships](https://www.hsvma.org/index.php?option=com_content&view=article&id=1020:hsvma-compassionate-care-veterinary-student-scholarships&catid=23:students&Itemid=203) | Humane Society Veterinary Medical Association | $5,000 | Dec 18, 2026 |
@@ -217,6 +216,7 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Fort Worth Stock Show and Rodeo Equine IQ Contest](https://www.fwssr.com/p/competitions--contests/equineiqcontest) | Fort Worth Stock Show and Rodeo | $40,000 | Dec 30, 2026 |
 | [Locklizard Information Security Scholarship](https://www.locklizard.com/scholarship-overview/) | Locklizard | $750 | Dec 30, 2026 |
 | [Fort Worth Stock Show and Rodeo Equine Public Speaking Challenge](https://www.fwssr.com/p/competitions--contests/equine-public-speaking-challenge) | Fort Worth Stock Show and Rodeo | $20,000 | Dec 30, 2026 |
+| [Emerging Athletes Program Scholarship](https://www.wshja.org/scholarships) | Washington State Hunters & Jumpers Association | $4,000 | Dec 30, 2026 |
 
 [All 32,984 open to any school →](directory/any-school.md)
 
@@ -234,7 +234,7 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Western Kentucky University](directory/KY/western-kentucky-university-157951.md) | KY | 1,258 |
 | [Montana State University](directory/MT/montana-state-university-180461.md) | MT | 1,226 |
 | [East Carolina University](directory/NC/east-carolina-university-198464.md) | NC | 1,165 |
-| [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) | WI | 1,048 |
+| [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) | WI | 1,047 |
 | [Southern Illinois University-Carbondale](directory/IL/southern-illinois-university-carbondale-149222.md) | IL | 997 |
 | [University of Missouri-Kansas City](directory/MO/university-of-missouri-kansas-city-178402.md) | MO | 910 |
 | [Calvin University](directory/MI/calvin-university-169080.md) | MI | 885 |

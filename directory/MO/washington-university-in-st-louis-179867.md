@@ -1,13 +1,11 @@
 # Washington University in St Louis scholarships
 
-St. Louis, MO · 7 open · 4 with no date listed · 0 closed (not shown)
+St. Louis, MO · 5 open · 4 with no date listed · 2 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/washington-university-in-st-louis-179867)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Danforth Scholars Program](https://admissions.washu.edu/danforth-scholars-program/) | $2,500 | Dec 16, 2026 |
-| [John B. Ervin Scholars Program](https://admissions.washu.edu/john-b-ervin-scholars-program/) | $2,500 | Dec 16, 2026 |
 | [Ampersand Scholarships](https://admissions.washu.edu/ampersand-scholarships/) | $3,000 | Jan 4, 2027 |
 | [Annika Rodriguez Scholars Program](https://admissions.washu.edu/annika-rodriguez-scholars-program/) | $2,500 | Jan 4, 2027 |
 | [Conway/Proetz Scholarship in Art](https://admissions.washu.edu/conway-proetz-scholarship-in-art/) |  | Jan 4, 2027 |

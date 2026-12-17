@@ -1,12 +1,11 @@
 # University of Oregon scholarships
 
-Eugene, OR · 22 open · 40 with no date listed · 13 closed (not shown)
+Eugene, OR · 21 open · 40 with no date listed · 14 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-oregon-209551)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Children of Injured Workers Scholarship](https://financialaid.uoregon.edu/scholarship-bulletin-board) | $1,000 | Dec 16, 2026 |
 | [Renewed Horizons Scholarship](https://financialaid.uoregon.edu/scholarship-bulletin-board) | $1,000 | Dec 21, 2026 |
 | [Lawyers of Tomorrow Scholarship](https://financialaid.uoregon.edu/scholarship-bulletin-board) | $1,000 | Dec 28, 2026 |
 | [Military Spouse Scholarship](https://financialaid.uoregon.edu/scholarship-bulletin-board) | $1,000 | Dec 31, 2026 |

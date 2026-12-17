@@ -1,15 +1,11 @@
 # University of Utah scholarships
 
-Salt Lake City, UT · 14 open · 40 with no date listed · 21 closed (not shown)
+Salt Lake City, UT · 10 open · 40 with no date listed · 25 closed (not shown)
 
 **[Filter and save these on the site](https://goldenscholarship.com/schools/university-of-utah-230764)**
 
 | Scholarship | Amount | Deadline |
 | --- | --- | --- |
-| [Marriner S. Eccles Graduate Fellowship in Political Economy](https://gradschool.utah.edu/funding/fellowships-scholarships-awards/grad-school-administered/marriner-eccles.php) | $12,000 | Dec 16, 2026 |
-| [Ramona W. Cannon Award for Graduate Student Teaching](https://humanities.utah.edu/students/grad-scholarships.php) | $1,500 | Dec 16, 2026 |
-| [Steffensen Cannon Scholarship](https://gradschool.utah.edu/funding/fellowships-scholarships-awards/grad-school-administered/steffensen-cannon/how-to-apply.php) | $28,500 | Dec 16, 2026 |
-| [Steffensen Cannon Scholarship & Fellowship:](https://gradschool.utah.edu/funding/fellowships-scholarships-awards/grad-school-administered/steffensen-cannon/how-to-apply.php) | $28,500 | Dec 16, 2026 |
 | [Army ROTC Scholarship - University of Utah](https://milsci.utah.edu/scholarship.php) | $1,300 | Jan 10, 2027 |
 | [Native Student Scholarship](https://financialaid.utah.edu/native-student-scholarship.php) |  | Feb 1, 2027 |
 | [Linguistics Department Scholarships and Fellowships](https://linguistics.utah.edu/resources/scholarships-and-awards.php) | $600 | Feb 15, 2027 |

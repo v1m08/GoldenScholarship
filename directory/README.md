@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 46,398 scholarships open now · updated Dec 16, 2026
+2,258 schools · 46,390 scholarships open now · updated Dec 17, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
@@ -1205,10 +1205,10 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | [Midwestern Baptist Theological Seminary](MO/midwestern-baptist-theological-seminary-178208.md) | 11 | 17 |
 | [Bolivar Technical College](MO/bolivar-technical-college-490203.md) | 10 | 12 |
 | [Saint Louis University](MO/saint-louis-university-179159.md) | 10 | 29 |
-| [Washington University in St Louis](MO/washington-university-in-st-louis-179867.md) | 7 | 4 |
 | [Rockhurst University](MO/rockhurst-university-179043.md) | 6 | 9 |
 | [Northwest Missouri State University](MO/northwest-missouri-state-university-178624.md) | 5 | 7 |
 | [University of Missouri-Columbia](MO/university-of-missouri-columbia-178396.md) | 5 | 12 |
+| [Washington University in St Louis](MO/washington-university-in-st-louis-179867.md) | 5 | 4 |
 | [East Central College](MO/east-central-college-177250.md) | 4 | 12 |
 | [Southeast Missouri State University](MO/southeast-missouri-state-university-179557.md) | 4 | 3 |
 | [Cottey College](MO/cottey-college-177117.md) | 3 | 5 |
@@ -1853,7 +1853,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | School | Open | No date |
 | --- | ---: | ---: |
 | [Oregon State University](OR/oregon-state-university-209542.md) | 25 | 203 |
-| [University of Oregon](OR/university-of-oregon-209551.md) | 22 | 40 |
+| [University of Oregon](OR/university-of-oregon-209551.md) | 21 | 40 |
 | [Pacific University](OR/pacific-university-209612.md) | 19 | 62 |
 | [George Fox University](OR/george-fox-university-208822.md) | 7 | 9 |
 | [Portland State University](OR/portland-state-university-209807.md) | 7 | 12 |
@@ -2312,9 +2312,9 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 | --- | ---: | ---: |
 | [Southern Utah University](UT/southern-utah-university-230603.md) | 209 | 222 |
 | [Rocky Mountain University of Health Professions](UT/rocky-mountain-university-of-health-professions-475495.md) | 15 | 12 |
-| [University of Utah](UT/university-of-utah-230764.md) | 14 | 40 |
 | [Brigham Young University](UT/brigham-young-university-230038.md) | 12 | 37 |
 | [Midwives College of Utah](UT/midwives-college-of-utah-480985.md) | 10 | 4 |
+| [University of Utah](UT/university-of-utah-230764.md) | 10 | 40 |
 | [Utah State University](UT/utah-state-university-230728.md) | 8 | 156 |
 | [Bridgerland Technical College](UT/bridgerland-technical-college-230010.md) | 2 | 7 |
 | [Salt Lake Community College](UT/salt-lake-community-college-230746.md) | 2 | 3 |
@@ -2467,7 +2467,7 @@ Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 
 | School | Open | No date |
 | --- | ---: | ---: |
-| [University of Wisconsin-Milwaukee](WI/university-of-wisconsin-milwaukee-240453.md) | 1,048 | 19 |
+| [University of Wisconsin-Milwaukee](WI/university-of-wisconsin-milwaukee-240453.md) | 1,047 | 19 |
 | [University of Wisconsin-Platteville](WI/university-of-wisconsin-platteville-240462.md) | 561 | 6 |
 | [University of Wisconsin-Madison](WI/university-of-wisconsin-madison-240444.md) | 396 | 67 |
 | [University of Wisconsin-River Falls](WI/university-of-wisconsin-river-falls-240471.md) | 383 | 0 |

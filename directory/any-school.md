@@ -1,6 +1,6 @@
 # Open to students at any school
 
-32,984 scholarships from 11,964 foundations and organizations · 6,473 open with a date · 24,211 with no date listed
+32,984 scholarships from 11,964 foundations and organizations · 6,463 open with a date · 24,211 with no date listed
 
 Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F) to search for yours.
 
@@ -10,16 +10,6 @@ Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Truman Scholarship](https://scholarships.berkeley.edu/truman/) | Truman Foundation | $30,000 | Dec 16, 2026 |
-| [ARIEF Scholarship](https://personalizationpros.org/the-foundation/scholarship-program/) | Awards and Recognition Industry Education Foundation |  | Dec 16, 2026 |
-| [Wellroot Family Services Scholarship Program](https://learnmore.scholarsapply.org/wellrootscholarship/) | Wellroot | $3,000 | Dec 16, 2026 |
-| [Flight Training Scholarships](https://www.eaa.org/eaa/learn-to-fly/scholarships/eaa-flight-training-scholarships) | Experimental Aircraft Association (EAA) |  | Dec 16, 2026 |
-| [Post-Secondary Scholarships](https://www.eaa.org/eaa/learn-to-fly/scholarships/post-secondary-scholarships) | Experimental Aircraft Association (EAA) |  | Dec 16, 2026 |
-| [Children of Injured Workers Scholarship](https://www.miracosta.edu/student-services/financial-aid/types-of-aid/scholarships/outside-scholarship-resources.html) | Miracosta College Foundation | $1,000 | Dec 16, 2026 |
-| The Christina and John Anagnos Educational Foundation | The Christina and John Anagnos Educational Foundation |  | Dec 16, 2026 |
-| [Muriel T. Yang Surgical Education Award](https://wtsnet.org/trainee-resources/scholarships/yang-scholarship/) | Women in Thoracic Surgery | $4,000 | Dec 16, 2026 |
-| [ARIEF Scholarship Program](https://personalizationpros.org/the-foundation/scholarship-program/) | Awards and Recognition Industry Education Foundation |  | Dec 16, 2026 |
-| [Children of Injured Workers Scholarship](https://www.hoggattlaw.com/children-of-injured-workers-scholarship) | Hoggatt Injury Law | $1,000 | Dec 16, 2026 |
 | [Equitable Excellence Scholarship](https://www.bartlesvillescholars.org/scholarship-lookup) | Young Scholars of Bartlesville Inc | $2,500–$5,000 | Dec 17, 2026 |
 | [Yoseloff Scholarship-SABR Analytics Conference](https://sabr.org/scholarships) | Society for American Baseball Research Inc |  | Dec 18, 2026 |
 | [GFOA Scholarships](https://www.gfoa.org/gfoa-scholarships) | Government Finance Officers Association (GFOA) | $5,000–$30,000 | Dec 18, 2026 |
