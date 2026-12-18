@@ -1,6 +1,6 @@
 # Every school we have
 
-2,258 schools · 46,390 scholarships open now · updated Dec 17, 2026
+2,258 schools · 46,390 scholarships open now · updated Dec 18, 2026
 
 Not tied to a school: **[32,984 open to students anywhere](any-school.md)**
 

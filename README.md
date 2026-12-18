@@ -28,11 +28,11 @@
       <td align="center"><b>151,331</b><br /><sub>scholarships</sub></td>
       <td align="center"><b>2,258</b><br /><sub>schools</sub></td>
       <td align="center"><b>11,964</b><br /><sub>foundations</sub></td>
-      <td align="center"><b>52,853</b><br /><sub>open right now</sub></td>
+      <td align="center"><b>52,852</b><br /><sub>open right now</sub></td>
     </tr>
   </table>
 
-  <sub>Listings updated Dec 17, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
+  <sub>Listings updated Dec 18, 2026. This page, the directory and the spreadsheet are rebuilt from the database every day.</sub>
 </div>
 
 ## Contents
@@ -69,22 +69,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | School | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Indiafest Scholarship](https://easternflorida.academicworks.com/opportunities/14222) | [Eastern Florida State College](directory/FL/eastern-florida-state-college-132693.md) | $1,000 | Dec 18, 2026 |
-| [Graduate Student Travel Award (GSTA) Post Travel Application - Part B](https://uwm.academicworks.com/opportunities/24649) | [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) |  | Dec 18, 2026 |
-| [McDonnell-Douglas Scholarship](https://easternflorida.academicworks.com/opportunities/14332) | [Eastern Florida State College](directory/FL/eastern-florida-state-college-132693.md) |  | Dec 18, 2026 |
-| [Bernie W. Simpkins Entrepreneurial Scholarship](https://easternflorida.academicworks.com/opportunities/14217) | [Eastern Florida State College](directory/FL/eastern-florida-state-college-132693.md) | $1,000 | Dec 18, 2026 |
-| [Evelyn Rumsey Lord Travel Award - Part 1](https://buffalo.academicworks.com/opportunities/23623) | [University at Buffalo](directory/NY/university-at-buffalo-196088.md) |  | Dec 18, 2026 |
-| [Graduate Student Emergency Fund](https://umbc.academicworks.com/opportunities/8815) | [University of Maryland-Baltimore County](directory/MD/university-of-maryland-baltimore-county-163268.md) | $100 | Dec 18, 2026 |
-| [James L. Franken Servant Leadership Scholarship](https://www.nwciowa.edu/financial-aid/scholarships) | [Northwestern College](directory/IA/northwestern-college-154101.md) |  | Dec 18, 2026 |
-| [Thaddeus Stevens Foundation Scholarship](https://www.stevenscollege.edu/admissions/financial-aid/grants-scholarships/) | [Thaddeus Stevens College of Technology](directory/PA/thaddeus-stevens-college-of-technology-216296.md) |  | Dec 18, 2026 |
-| [Section 702 Veterans Access, Choice, & Accountability Act for Non-Resident G.I.Bill¬Æ Students](https://isu.academicworks.com/opportunities/25748) | [Idaho State University](directory/ID/idaho-state-university-142276.md) |  | Dec 18, 2026 |
-| [Travel Abroad Scholarships](https://www.evergreen.edu/admissions-and-aid/financial-aid/scholarships) | [The Evergreen State College](directory/WA/evergreen-state-college-235167.md) |  | Dec 18, 2026 |
-| [Graduate Student Travel Award (GSTA) Application - Part A](https://uwm.academicworks.com/opportunities/24523) | [University of Wisconsin-Milwaukee](directory/WI/university-of-wisconsin-milwaukee-240453.md) |  | Dec 18, 2026 |
-| [National Science Foundation (NSF) STEM Scholarship (TRANSFER)](https://clcillinois.academicworks.com/opportunities/9257) | [College of Lake County](directory/IL/college-of-lake-county-146472.md) | $5,000 | Dec 18, 2026 |
-| [Charles & Dianna Colman Scholarship](https://www.rockford.edu/admission/financialaid/programs/) | [Rockford University](directory/IL/rockford-university-148405.md) |  | Dec 18, 2026 |
-| [Spring Beginnings Scholarship](https://www.njc.edu/scholarships/spring-beginnings-scholarship-0) | [Northeastern Junior College](directory/CO/northeastern-junior-college-127732.md) | $1,770 | Dec 18, 2026 |
-| [Trustee Scholarship](https://www.rockford.edu/admission/financialaid/programs/) | [Rockford University](directory/IL/rockford-university-148405.md) |  | Dec 18, 2026 |
-| [VA Education Benefits - Yellow Ribbon Non-Resident Tuition Grant](https://isu.academicworks.com/opportunities/25326) | [Idaho State University](directory/ID/idaho-state-university-142276.md) |  | Dec 18, 2026 |
 | [Undergraduate Ronald E. McNair Achievement Program](https://fiu.academicworks.com/opportunities/22786) | [Florida International University](directory/FL/florida-international-university-133951.md) |  | Dec 19, 2026 |
 | [Polly E. Sweyer Endowed Scholarship](https://cfcc.academicworks.com/opportunities/24158) | [Cape Fear Community College](directory/NC/cape-fear-community-college-198154.md) |  | Dec 20, 2026 |
 | [Richard Palmer Reagan Construction Management Endowed Scholarship](https://cfcc.academicworks.com/opportunities/24319) | [Cape Fear Community College](directory/NC/cape-fear-community-college-198154.md) |  | Dec 20, 2026 |
@@ -169,6 +153,22 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Mentored Scholars Program (MSP) Education](https://ku.academicworks.com/opportunities/49064) | [University of Kansas](directory/KS/university-of-kansas-155317.md) | $1,000–$2,000 | Dec 31, 2026 |
 | [Fostering the Future Scholarship](https://fiu.academicworks.com/opportunities/21843) | [Florida International University](directory/FL/florida-international-university-133951.md) |  | Dec 31, 2026 |
 | [Baptist Leadership Award](https://www.campbellsville.edu/admission-and-aid/scholarships-and-grants/index.html) | [Campbellsville University](directory/KY/campbellsville-university-156365.md) | $1,500 | Dec 31, 2026 |
+| Dikaia Foundation Inc | [Syracuse University](directory/NY/syracuse-university-196413.md) |  | Dec 31, 2026 |
+| [Top Ten List Scholarship](https://www.cerrocoso.edu/enrollment-aid/scholarships/) | [Cerro Coso Community College](directory/CA/cerro-coso-community-college-111896.md) | $1,500 | Dec 31, 2026 |
+| [Pohnpei State Scholarship](https://www.uog.edu/financial-aid/scholarships) | [University of Guam](directory/GU/university-of-guam-240754.md) |  | Dec 31, 2026 |
+| [Marc A. Adler Undergraduate Scholarship](https://buffalo.academicworks.com/opportunities/26818) | [University at Buffalo](directory/NY/university-at-buffalo-196088.md) |  | Dec 31, 2026 |
+| [Martin Achievement Scholarship](https://southseattle.edu/financial-aid/scholarships) | [South Seattle College](directory/WA/south-seattle-college-236504.md) |  | Dec 31, 2026 |
+| [ROTC Scholarships](https://nmu.edu/militaryscience/pay-college) | [Northern Michigan University](directory/MI/northern-michigan-university-171456.md) | $1,200 | Dec 31, 2026 |
+| [Alvin College CEWD Business & Industry Programs](https://alvincollege.academicworks.com/opportunities/2789) | [Alvin Community College](directory/TX/alvin-community-college-222567.md) |  | Dec 31, 2026 |
+| [Perdue ABLE Sustainability Fund](https://salisbury.academicworks.com/opportunities/6215) | [Salisbury University](directory/MD/salisbury-university-163851.md) | $1,000 | Dec 31, 2026 |
+| [Ownage Pranks Semi-Annual Scholarship](https://www.lsua.edu/admissions/scholarships/) | [Louisiana State University-Alexandria](directory/LA/louisiana-state-university-alexandria-159382.md) | $1,000 | Dec 31, 2026 |
+| [Cannon Family Eagle Scout Scholarship](https://quivira.org/training/eagle-scout-resources/eagle-scout-scholarship/) | [Kansas State University](directory/KS/kansas-state-university-155399.md) |  | Dec 31, 2026 |
+| [Governor's Scholar Scholarship](https://www.campbellsville.edu/admission-and-aid/scholarships-and-grants/index.html) | [Campbellsville University](directory/KY/campbellsville-university-156365.md) |  | Dec 31, 2026 |
+| [Alvin College CEWD Biotechnology Program](https://alvincollege.academicworks.com/opportunities/2791) | [Alvin Community College](directory/TX/alvin-community-college-222567.md) |  | Dec 31, 2026 |
+| [Curtis Institute of Music Full-Tuition Scholarship](https://www.curtis.edu/apply/financial-aid/#full-tuition-scholarship) | [Curtis Institute of Music](directory/PA/curtis-institute-of-music-211893.md) | $55,995–$69,527 | Dec 31, 2026 |
+| [Diriker Family Community-Based Internship Award](https://salisbury.academicworks.com/opportunities/6218) | [Salisbury University](directory/MD/salisbury-university-163851.md) | $1,000 | Dec 31, 2026 |
+| [Gwyneth Clifford Cox Early Childhood Education Award](https://westfield.academicworks.com/opportunities/3173) | [Westfield State University](directory/MA/westfield-state-university-168263.md) |  | Dec 31, 2026 |
+| [Unigo $10K Scholarship](https://www.cerrocoso.edu/enrollment-aid/scholarships/) | [Cerro Coso Community College](directory/CA/cerro-coso-community-college-111896.md) | $10,000 | Dec 31, 2026 |
 
 </details>
 
@@ -177,20 +177,6 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Yoseloff Scholarship-SABR Analytics Conference](https://sabr.org/scholarships) | Society for American Baseball Research Inc |  | Dec 18, 2026 |
-| [GFOA Scholarships](https://www.gfoa.org/gfoa-scholarships) | Government Finance Officers Association (GFOA) | $5,000–$30,000 | Dec 18, 2026 |
-| [HSVMA Compassionate Care Veterinary Student Scholarships](https://www.hsvma.org/index.php?option=com_content&view=article&id=1020:hsvma-compassionate-care-veterinary-student-scholarships&catid=23:students&Itemid=203) | Humane Society Veterinary Medical Association | $5,000 | Dec 18, 2026 |
-| [Autism Scholarship Contest](https://www.jkphoenixpersonalinjuryattorney.com/autism-scholarship-contest/) | Kelly Law Team |  | Dec 18, 2026 |
-| [AIERF PAREA Scholarship](https://aierf.org/scholarships/) | Appraisal Institute Education and Relief Foundation | $4,500 | Dec 18, 2026 |
-| [Angela Award](https://www.nsta.org/awards-and-recognition-program#angela) | National Science Teachers Association | $20,000 | Dec 18, 2026 |
-| [Michigan Council for Exceptional Children Scholarship](https://michigancec.org/michigan-cec-awards) | Michigan Council for Exceptional Children | $1,500 | Dec 18, 2026 |
-| [Jeffrey L. Esser Career Development Scholarship](https://www.gfoa.org/academic-scholarships) | Government Finance Officers Association | $5,000–$30,000 | Dec 18, 2026 |
-| [US Hydro 2027 Undergraduate Mentorship Program Scholarship](https://www.thsoa.org/scholarships) | The Hydrographic Society of America |  | Dec 18, 2026 |
-| [Sarah Langs Women in Baseball Analytics Scholarship](https://sabr.org/scholarships) | Society for American Baseball Research Inc |  | Dec 18, 2026 |
-| [Negro Leagues Committee High School Essay Contest](https://sabr.org/scholarships) | Negro Leagues Committee of the Society for American Baseball Research | $1,000 | Dec 18, 2026 |
-| [Neil Dierks Scholarship](https://nppc.org/get-involved/education-programs/) | National Pork Producers Council |  | Dec 18, 2026 |
-| [SoCal Filipinos Next Generation Leaders Scholarship](https://socalfilipinos.org/scholarship) | SoCal Filipinos | $2,500 | Dec 18, 2026 |
-| [Frank L. Greathouse Government Accounting Scholarship](https://www.gfoa.org/scholarships) | Government Finance Officers Association | $5,000–$30,000 | Dec 18, 2026 |
 | Pchs Volleyball Booster Club Scholarship | Pchs Volleyball Booster Club |  | Dec 19, 2026 |
 | [SOMOS Scholarship](https://www.somosfoundation.org/scholarship) | Utah Somos Foundation |  | Dec 19, 2026 |
 | [William Woods Scholarship](https://www.midamericahorseshow.com/williamwoodsscholarship) | William Woods University |  | Dec 19, 2026 |
@@ -217,6 +203,20 @@ GoldenScholarship collects those into one list, with deadlines, amounts and a di
 | [Locklizard Information Security Scholarship](https://www.locklizard.com/scholarship-overview/) | Locklizard | $750 | Dec 30, 2026 |
 | [Fort Worth Stock Show and Rodeo Equine Public Speaking Challenge](https://www.fwssr.com/p/competitions--contests/equine-public-speaking-challenge) | Fort Worth Stock Show and Rodeo | $20,000 | Dec 30, 2026 |
 | [Emerging Athletes Program Scholarship](https://www.wshja.org/scholarships) | Washington State Hunters & Jumpers Association | $4,000 | Dec 30, 2026 |
+| [Blakemore Freeman Fellowship for Advanced Asian Language Study](https://www.blakemorefoundation.org/blakemorefreeman) | Blakemore Foundation |  | Dec 30, 2026 |
+| [Vocational Scholarship](https://www.gh-cf.org/scholarships/vocational-scholarship) | Grays Harbor Community Foundation | $2,500 | Dec 31, 2026 |
+| [Community College Scholarship Program](https://www.fashionscholarshipfund.org/community-college-scholarship-program) | Fashion Scholarship Fund | $5,000 | Dec 31, 2026 |
+| [Express Medical Supply Scholarship](https://www.exmed.net/scholarships) | Express Medical Supply, Inc. | $500 | Dec 31, 2026 |
+| [Monterey Bay Ninety-Nines Scholarship](https://montereybay99s.org/#scholarship) | Monterey Bay Ninety-Nines | $3,000 | Dec 31, 2026 |
+| [Underwood-Smith Teaching Scholars Program](https://www.cfwv.com/financial-aid/underwood-smith-teaching-scholars/how-it-works/?utm_source=chatgpt.com) | West Virginia Higher Education Policy Commission | $10,000 | Dec 31, 2026 |
+| [Boland Injury Lawyers Scholarship](https://boland-injury-law.com/scholarship/) | Boland Injury Lawyers P.C. | $500 | Dec 31, 2026 |
+| [Richard F. Walsh/Alfred W. Di Tolla/Harold P. Spivak Foundation Scholarship](https://iatse.net/scholarship/) | Richard F. Walsh/Alfred W. Di Tolla/Harold P. Spivak Foundation | $3,000 | Dec 31, 2026 |
+| [Brooklyn Injury Attorneys P.C. Essay Competition Scholarship](https://brooklyn-injury-attorneys.com/scholarship/) | Brooklyn Injury Attorneys, P.C. | $500 | Dec 31, 2026 |
+| The Oyetunde Foundation Inc | The Oyetunde Foundation Inc |  | Dec 31, 2026 |
+| [Not Consumed Scholarship](https://www.notconsumed.com/scholarship/) | Not Consumed | $1,000 | Dec 31, 2026 |
+| [Peoplelytics Equality Scholarship](https://www.peoplelytics.co/scholarship/) | Peoplelytics | $250 | Dec 31, 2026 |
+| [Design Your Space, Design Your Future Scholarship](https://dundeedeco.com/pages/scholarship) | Dundee Deco | $1,000 | Dec 31, 2026 |
+| [BadCredit.org Scholarship](https://www.cfcrawford.org/additional-scholarship-resources) | The Community Foundation for Crawford County | $1,000 | Dec 31, 2026 |
 
 [All 32,984 open to any school →](directory/any-school.md)
 

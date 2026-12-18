@@ -1,6 +1,6 @@
 # Open to students at any school
 
-32,984 scholarships from 11,964 foundations and organizations · 6,463 open with a date · 24,211 with no date listed
+32,984 scholarships from 11,964 foundations and organizations · 6,462 open with a date · 24,211 with no date listed
 
 Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F) to search for yours.
 
@@ -10,7 +10,6 @@ Many are for one town, county or state. Use your browser's find (Ctrl or Cmd + F
 
 | Scholarship | From | Amount | Deadline |
 | --- | --- | --- | --- |
-| [Equitable Excellence Scholarship](https://www.bartlesvillescholars.org/scholarship-lookup) | Young Scholars of Bartlesville Inc | $2,500–$5,000 | Dec 17, 2026 |
 | [Yoseloff Scholarship-SABR Analytics Conference](https://sabr.org/scholarships) | Society for American Baseball Research Inc |  | Dec 18, 2026 |
 | [GFOA Scholarships](https://www.gfoa.org/gfoa-scholarships) | Government Finance Officers Association (GFOA) | $5,000–$30,000 | Dec 18, 2026 |
 | [HSVMA Compassionate Care Veterinary Student Scholarships](https://www.hsvma.org/index.php?option=com_content&view=article&id=1020:hsvma-compassionate-care-veterinary-student-scholarships&catid=23:students&Itemid=203) | Humane Society Veterinary Medical Association | $5,000 | Dec 18, 2026 |
